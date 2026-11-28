@@ -1,6 +1,6 @@
 {
  "9494361908": {
-  "checked_at": "2026-11-28T19:56+09:00",
+  "checked_at": "2026-11-29T07:57+09:00",
   "coupang_price_at_check": 151900,
   "danawa": {
    "pcode": "124568601",
@@ -74,7 +74,7 @@
     "delivery": 0,
     "total": 140140,
     "card_price": 133140,
-    "card_name": "KB국민카드",
+    "card_name": "현대카드",
     "member_price": null,
     "product_name": "필립스 에어프라이어 2000시리즈 NA230/10 화이트 6.2L 전면투명창",
     "match": "높음"
@@ -106,116 +106,9 @@
   "other_min": 128310,
   "other_min_shop": "옥션"
  },
- "9795251783": {
-  "checked_at": "2026-11-21T19:56+09:00",
-  "coupang_price_at_check": 176470,
-  "danawa": {
-   "pcode": "32156642",
-   "name": "CAF-E0810TW",
-   "cate": [
-    1,
-    28320,
-    221512,
-    0
-   ]
-  },
-  "malls": [
-   {
-    "shop": "옥션",
-    "price": 116290,
-    "delivery": 0,
-    "total": 116290,
-    "card_price": null,
-    "card_name": "",
-    "member_price": null,
-    "product_name": "쿠쿠 재고보유 CUCKOO CAF-E0810TW 8L 터치디스플레이 에어프라이기 미개봉새상품/택배발송 CUCKOO",
-    "match": "높음"
-   },
-   {
-    "shop": "G마켓",
-    "price": 116290,
-    "delivery": 0,
-    "total": 116290,
-    "card_price": 114290,
-    "card_name": "하나카드",
-    "member_price": null,
-    "product_name": "쿠쿠 재고보유 CUCKOO CAF-E0810TW 8L 터치디스플레이 에어프라이기 미개봉새상품/택배발송",
-    "match": "높음"
-   },
-   {
-    "shop": "11번가",
-    "price": 116300,
-    "delivery": 0,
-    "total": 116300,
-    "card_price": null,
-    "card_name": "",
-    "member_price": null,
-    "product_name": "CUCKOO CAF-E0810TW 8L 터치디스플레이 에어프라이기",
-    "match": "높음"
-   },
-   {
-    "shop": "롯데ON",
-    "price": 118580,
-    "delivery": 0,
-    "total": 118580,
-    "card_price": null,
-    "card_name": "",
-    "member_price": null,
-    "product_name": "에어프라이어 8L CAF-E0810TW",
-    "match": "높음"
-   },
-   {
-    "shop": "오늘의집",
-    "price": 120000,
-    "delivery": 0,
-    "total": 120000,
-    "card_price": null,
-    "card_name": "",
-    "member_price": null,
-    "product_name": "쿠쿠 투명 대용량 에어프라이어 8L CAF-E0810TW",
-    "match": "높음"
-   },
-   {
-    "shop": "GS SHOP",
-    "price": 124320,
-    "delivery": 0,
-    "total": 124320,
-    "card_price": 118110,
-    "card_name": "삼성카드",
-    "member_price": null,
-    "product_name": "본사직영) 쿠쿠 에어프라이어 8L CAF-E0810TW",
-    "match": "높음"
-   },
-   {
-    "shop": "이마트몰",
-    "price": 135000,
-    "delivery": 0,
-    "total": 135000,
-    "card_price": null,
-    "card_name": "",
-    "member_price": null,
-    "product_name": "에어프라이어 8L CAF-E0810TW",
-    "match": "높음"
-   },
-   {
-    "shop": "신세계몰",
-    "price": 135000,
-    "delivery": 0,
-    "total": 135000,
-    "card_price": null,
-    "card_name": "",
-    "member_price": null,
-    "product_name": "에어프라이어 8L CAF-E0810TW",
-    "match": "높음"
-   }
-  ],
-  "dropped": 3,
-  "other_min": 116290,
-  "other_min_shop": "옥션"
- },
  "7855749856": {
-  "checked_at": "2026-11-21T19:56+09:00",
-  "coupang_price_at_check": 328390,
+  "checked_at": "2026-11-29T07:57+09:00",
+  "coupang_price_at_check": 299000,
   "danawa": {
    "pcode": "108365732",
    "name": "스팀쿡 마스터 듀얼스팀 AV20F11",
@@ -239,7 +132,7 @@
     "match": "높음"
    },
    {
-    "shop": "이마트몰",
+    "shop": "신세계몰",
     "price": 329000,
     "delivery": 0,
     "total": 329000,
@@ -250,7 +143,18 @@
     "match": "높음"
    },
    {
-    "shop": "신세계몰",
+    "shop": "11번가",
+    "price": 329000,
+    "delivery": 0,
+    "total": 329000,
+    "card_price": null,
+    "card_name": "",
+    "member_price": null,
+    "product_name": "풀무원 20L 스팀쿡 마스터 듀얼스팀 오븐 에어프라이어 소이 코튼 AV20F11WG",
+    "match": "높음"
+   },
+   {
+    "shop": "이마트몰",
     "price": 329000,
     "delivery": 0,
     "total": 329000,
@@ -265,25 +169,14 @@
     "price": 338530,
     "delivery": 0,
     "total": 338530,
-    "card_price": 321610,
-    "card_name": "삼성카드",
+    "card_price": 314840,
+    "card_name": "KB국민카드",
     "member_price": null,
     "product_name": "풀무원 NEW 스팀쿡 마스터+ 듀얼스팀 오븐 에어프라이어 20L AV20F11WG (소이 코튼)",
     "match": "높음"
    },
    {
-    "shop": "11번가",
-    "price": 338530,
-    "delivery": 0,
-    "total": 338530,
-    "card_price": null,
-    "card_name": "",
-    "member_price": null,
-    "product_name": "풀무원 NEW 스팀쿡 마스터+ 듀얼스팀 오븐 에어프라이어 20L AV20F11WG (소이 코튼)",
-    "match": "높음"
-   },
-   {
-    "shop": "G마켓",
+    "shop": "옥션",
     "price": 349000,
     "delivery": 0,
     "total": 349000,
@@ -294,7 +187,7 @@
     "match": "높음"
    },
    {
-    "shop": "옥션",
+    "shop": "G마켓",
     "price": 349000,
     "delivery": 0,
     "total": 349000,
@@ -321,7 +214,7 @@
   "other_min_shop": "SSG.COM"
  },
  "9801631057": {
-  "checked_at": "2026-11-27T07:57+09:00",
+  "checked_at": "2026-11-29T07:57+09:00",
   "coupang_price_at_check": 593100,
   "danawa": {
    "pcode": "123774957",
@@ -335,43 +228,10 @@
   },
   "malls": [
    {
-    "shop": "주식회사 신세계라이브쇼핑",
-    "price": 579540,
-    "delivery": 0,
-    "total": 579540,
-    "card_price": null,
-    "card_name": "",
-    "member_price": null,
-    "product_name": "S][LG전자 직영] 코드제로 A7 Core 청소기 A720WA (흡입전용)",
-    "match": "높음"
-   },
-   {
     "shop": "SSG.COM",
-    "price": 582451,
+    "price": 579937,
     "delivery": 0,
-    "total": 582451,
-    "card_price": null,
-    "card_name": "",
-    "member_price": null,
-    "product_name": "[신세계백화점]S][LG전자 직영]_LG 코드제로 A7 Core 청소기 A720WA (흡입전용)",
-    "match": "높음"
-   },
-   {
-    "shop": "신세계몰",
-    "price": 597451,
-    "delivery": 0,
-    "total": 597451,
-    "card_price": null,
-    "card_name": "",
-    "member_price": null,
-    "product_name": "[신세계백화점]S][LG전자 직영]_LG 코드제로 A7 Core 청소기 A720WA (흡입전용)",
-    "match": "높음"
-   },
-   {
-    "shop": "이마트몰",
-    "price": 609627,
-    "delivery": 0,
-    "total": 609627,
+    "total": 579937,
     "card_price": null,
     "card_name": "",
     "member_price": null,
@@ -379,14 +239,36 @@
     "match": "높음"
    },
    {
-    "shop": "11번가",
-    "price": 618250,
+    "shop": "이마트몰",
+    "price": 594937,
     "delivery": 0,
-    "total": 618250,
+    "total": 594937,
     "card_price": null,
     "card_name": "",
     "member_price": null,
-    "product_name": "[LG] S][LG전자 직영]_LG 코드제로 A7 Core 청소기 A720WA (흡입전용)",
+    "product_name": "S][LG전자 직영] LG 코드제로 오브제컬렉션 A7 Core 청소기 A720WA",
+    "match": "높음"
+   },
+   {
+    "shop": "신세계몰",
+    "price": 594937,
+    "delivery": 0,
+    "total": 594937,
+    "card_price": null,
+    "card_name": "",
+    "member_price": null,
+    "product_name": "S][LG전자 직영] LG 코드제로 오브제컬렉션 A7 Core 청소기 A720WA",
+    "match": "높음"
+   },
+   {
+    "shop": "주식회사 신세계라이브쇼핑",
+    "price": 596340,
+    "delivery": 0,
+    "total": 596340,
+    "card_price": null,
+    "card_name": "",
+    "member_price": null,
+    "product_name": "S][LG전자 직영] LG 코드제로 A7 Core 청소기 A720WA (흡입전용)",
     "match": "높음"
    },
    {
@@ -395,37 +277,48 @@
     "delivery": 0,
     "total": 630000,
     "card_price": 598500,
-    "card_name": "삼성카드",
+    "card_name": "현대카드",
     "member_price": null,
     "product_name": "LG 코드제로 오브제 A7 Core 청소기 카밍베이지 [A720WA]",
     "match": "높음"
    },
    {
-    "shop": "G마켓",
-    "price": 631450,
+    "shop": "롯데백화점",
+    "price": 633600,
     "delivery": 0,
-    "total": 631450,
-    "card_price": null,
-    "card_name": "",
+    "total": 633600,
+    "card_price": 538560,
+    "card_name": "롯데카드",
     "member_price": null,
-    "product_name": "[신세계백화점]LG전자 (LG)SLG전자 직영 코드제로 A7 Core 청소기 A720WA (흡입전용)",
+    "product_name": "[롯데백화점] LG전자 [LG전자 직영] LG 코드제로 오브제컬렉션 A7 Core 청소기 A720WA",
+    "match": "높음"
+   },
+   {
+    "shop": "G마켓",
+    "price": 643000,
+    "delivery": 0,
+    "total": 643000,
+    "card_price": 597990,
+    "card_name": "KB국민카드",
+    "member_price": null,
+    "product_name": "LG전자 LG 코드제로 오브제컬렉션 A7 올인원타워 무선청소기 A720WA",
     "match": "높음"
    },
    {
     "shop": "옥션",
-    "price": 631450,
+    "price": 648000,
     "delivery": 0,
-    "total": 631450,
-    "card_price": null,
-    "card_name": "",
+    "total": 648000,
+    "card_price": 602640,
+    "card_name": "삼성카드",
     "member_price": null,
-    "product_name": "[신세계백화점](LG)SLG전자 직영 코드제로 A7 Core 청소기 A720WA (흡입전용)",
+    "product_name": "LG전자 LG 코드제로 오브제컬렉션 A7 올인원타워 무선청소기 A720WA",
     "match": "높음"
    }
   ],
   "dropped": 1,
-  "other_min": 579540,
-  "other_min_shop": "주식회사 신세계라이브쇼핑"
+  "other_min": 579937,
+  "other_min_shop": "SSG.COM"
  },
  "9724972673": {
   "checked_at": "2026-11-27T07:57+09:00",
@@ -1449,15 +1342,6 @@
   "dropped": 2,
   "other_min": 124170,
   "other_min_shop": "옥션"
- },
- "9507114885": {
-  "checked_at": "2026-11-22T07:56+09:00",
-  "coupang_price_at_check": 47320,
-  "danawa": null,
-  "malls": [],
-  "dropped": 0,
-  "other_min": null,
-  "other_min_shop": null
  },
  "9799386181": {
   "checked_at": "2026-11-22T19:57+09:00",
@@ -2693,8 +2577,8 @@
   "other_min_shop": "11번가"
  },
  "9036540204": {
-  "checked_at": "2026-11-27T07:57+09:00",
-  "coupang_price_at_check": 967900,
+  "checked_at": "2026-11-29T07:57+09:00",
+  "coupang_price_at_check": 703600,
   "danawa": {
    "pcode": "123436555",
    "name": "코드제로 A9 AX920BWE",
@@ -2708,9 +2592,9 @@
   "malls": [
    {
     "shop": "11번가",
-    "price": 697820,
+    "price": 694260,
     "delivery": 0,
-    "total": 697820,
+    "total": 694260,
     "card_price": null,
     "card_name": "",
     "member_price": null,
@@ -2719,9 +2603,9 @@
    },
    {
     "shop": "G마켓",
-    "price": 697830,
+    "price": 694270,
     "delivery": 0,
-    "total": 697830,
+    "total": 694270,
     "card_price": null,
     "card_name": "",
     "member_price": null,
@@ -2729,14 +2613,47 @@
     "match": "높음"
    },
    {
-    "shop": "주식회사 신세계라이브쇼핑",
-    "price": 704780,
+    "shop": "SSG.COM",
+    "price": 699105,
     "delivery": 0,
-    "total": 704780,
+    "total": 699105,
     "card_price": null,
     "card_name": "",
     "member_price": null,
-    "product_name": "S][LG전자 직영] LG 코드제로 오브제컬렉션 A9 청소기 AX920BWE",
+    "product_name": "TS][LG전자 직영] LG 코드제로 오브제컬렉션 A9 청소기 AX920BWE",
+    "match": "높음"
+   },
+   {
+    "shop": "이마트몰",
+    "price": 714105,
+    "delivery": 0,
+    "total": 714105,
+    "card_price": null,
+    "card_name": "",
+    "member_price": null,
+    "product_name": "TS][LG전자 직영] LG 코드제로 오브제컬렉션 A9 청소기 AX920BWE",
+    "match": "높음"
+   },
+   {
+    "shop": "신세계몰",
+    "price": 714105,
+    "delivery": 0,
+    "total": 714105,
+    "card_price": null,
+    "card_name": "",
+    "member_price": null,
+    "product_name": "TS][LG전자 직영] LG 코드제로 오브제컬렉션 A9 청소기 AX920BWE",
+    "match": "높음"
+   },
+   {
+    "shop": "주식회사 신세계라이브쇼핑",
+    "price": 715780,
+    "delivery": 0,
+    "total": 715780,
+    "card_price": null,
+    "card_name": "",
+    "member_price": null,
+    "product_name": "TS][LG전자 직영] LG 코드제로 오브제컬렉션 A9 청소기 AX920BWE-",
     "match": "높음"
    },
    {
@@ -2751,17 +2668,6 @@
     "match": "높음"
    },
    {
-    "shop": "SSG.COM",
-    "price": 716737,
-    "delivery": 0,
-    "total": 716737,
-    "card_price": null,
-    "card_name": "",
-    "member_price": null,
-    "product_name": "TS][LG전자 직영] LG 코드제로 오브제컬렉션 A9 청소기 AX920BWE",
-    "match": "높음"
-   },
-   {
     "shop": "옥션",
     "price": 729440,
     "delivery": 0,
@@ -2771,32 +2677,10 @@
     "member_price": null,
     "product_name": "LG전자 LG전자 오브제컬렉션 코드제로 A9 AX920BWE  포유",
     "match": "높음"
-   },
-   {
-    "shop": "신세계몰",
-    "price": 731737,
-    "delivery": 0,
-    "total": 731737,
-    "card_price": null,
-    "card_name": "",
-    "member_price": null,
-    "product_name": "TS][LG전자 직영] LG 코드제로 오브제컬렉션 A9 청소기 AX920BWE",
-    "match": "높음"
-   },
-   {
-    "shop": "이마트몰",
-    "price": 731737,
-    "delivery": 0,
-    "total": 731737,
-    "card_price": null,
-    "card_name": "",
-    "member_price": null,
-    "product_name": "TS][LG전자 직영] LG 코드제로 오브제컬렉션 A9 청소기 AX920BWE",
-    "match": "높음"
    }
   ],
   "dropped": 2,
-  "other_min": 697820,
+  "other_min": 694260,
   "other_min_shop": "11번가"
  },
  "8955812055": {
@@ -3461,12 +3345,244 @@
   "other_min_shop": null
  },
  "9089646537": {
-  "checked_at": "2026-11-28T19:56+09:00",
+  "checked_at": "2026-11-29T07:57+09:00",
   "coupang_price_at_check": 47530,
   "danawa": null,
   "malls": [],
   "dropped": 0,
   "other_min": null,
   "other_min_shop": null
+ },
+ "8452904827": {
+  "checked_at": "2026-11-29T07:57+09:00",
+  "coupang_price_at_check": 94050,
+  "danawa": null,
+  "malls": [],
+  "dropped": 0,
+  "other_min": null,
+  "other_min_shop": null
+ },
+ "9352340487": {
+  "checked_at": "2026-11-29T07:57+09:00",
+  "coupang_price_at_check": 79000,
+  "danawa": null,
+  "malls": [],
+  "dropped": 0,
+  "other_min": null,
+  "other_min_shop": null
+ },
+ "9847719611": {
+  "checked_at": "2026-11-29T07:57+09:00",
+  "coupang_price_at_check": 546300,
+  "danawa": {
+   "pcode": "108365732",
+   "name": "스팀쿡 마스터 듀얼스팀 AV20F11",
+   "cate": [
+    1,
+    28320,
+    221512,
+    0
+   ]
+  },
+  "malls": [
+   {
+    "shop": "SSG.COM",
+    "price": 325710,
+    "delivery": 0,
+    "total": 325710,
+    "card_price": null,
+    "card_name": "",
+    "member_price": null,
+    "product_name": "풀무원 스팀쿡 마스터 듀얼스팀오븐 에어프라이어 20L 소이코튼 AV20F11WG",
+    "match": "높음"
+   },
+   {
+    "shop": "신세계몰",
+    "price": 329000,
+    "delivery": 0,
+    "total": 329000,
+    "card_price": null,
+    "card_name": "",
+    "member_price": null,
+    "product_name": "풀무원 스팀쿡 마스터 듀얼스팀오븐 에어프라이어 20L 소이코튼 AV20F11WG",
+    "match": "높음"
+   },
+   {
+    "shop": "11번가",
+    "price": 329000,
+    "delivery": 0,
+    "total": 329000,
+    "card_price": null,
+    "card_name": "",
+    "member_price": null,
+    "product_name": "풀무원 20L 스팀쿡 마스터 듀얼스팀 오븐 에어프라이어 소이 코튼 AV20F11WG",
+    "match": "높음"
+   },
+   {
+    "shop": "이마트몰",
+    "price": 329000,
+    "delivery": 0,
+    "total": 329000,
+    "card_price": null,
+    "card_name": "",
+    "member_price": null,
+    "product_name": "풀무원 스팀쿡 마스터 듀얼스팀오븐 에어프라이어 20L 소이코튼 AV20F11WG",
+    "match": "높음"
+   },
+   {
+    "shop": "GS SHOP",
+    "price": 338530,
+    "delivery": 0,
+    "total": 338530,
+    "card_price": 314840,
+    "card_name": "KB국민카드",
+    "member_price": null,
+    "product_name": "풀무원 NEW 스팀쿡 마스터+ 듀얼스팀 오븐 에어프라이어 20L AV20F11WG (소이 코튼)",
+    "match": "높음"
+   },
+   {
+    "shop": "옥션",
+    "price": 349000,
+    "delivery": 0,
+    "total": 349000,
+    "card_price": null,
+    "card_name": "",
+    "member_price": null,
+    "product_name": "풀무원건강생활 풀무원 NEW 스팀쿡 마스터+ 듀얼스팀 오븐 에어프라이어 20L AV20F11WG (소이 코튼)",
+    "match": "높음"
+   },
+   {
+    "shop": "G마켓",
+    "price": 349000,
+    "delivery": 0,
+    "total": 349000,
+    "card_price": null,
+    "card_name": "",
+    "member_price": null,
+    "product_name": "풀무원건강생활 풀무원 NEW 스팀쿡 마스터+ 듀얼스팀 오븐 에어프라이어 20L AV20F11WG (소이 코튼)",
+    "match": "높음"
+   },
+   {
+    "shop": "오늘의집",
+    "price": 359000,
+    "delivery": 0,
+    "total": 359000,
+    "card_price": null,
+    "card_name": "",
+    "member_price": null,
+    "product_name": "풀무원 편백찜기 증정 20L 마스터+ 간편스팀세척 오븐형 에어프라이어",
+    "match": "높음"
+   }
+  ],
+  "dropped": 1,
+  "other_min": 325710,
+  "other_min_shop": "SSG.COM"
+ },
+ "9753794706": {
+  "checked_at": "2026-11-29T07:57+09:00",
+  "coupang_price_at_check": 119000,
+  "danawa": {
+   "pcode": "124469402",
+   "name": "KAEK-ST0604S",
+   "cate": [
+    1,
+    28320,
+    221512,
+    0
+   ]
+  },
+  "malls": [
+   {
+    "shop": "오늘의집",
+    "price": 119000,
+    "delivery": 0,
+    "total": 119000,
+    "card_price": null,
+    "card_name": "",
+    "member_price": null,
+    "product_name": "키친아트 대용량 에어프라이어 6L + 4L 2in1 글라스볼 KAEK-ST0604S",
+    "match": "높음"
+   },
+   {
+    "shop": "롯데ON",
+    "price": 138140,
+    "delivery": 0,
+    "total": 138140,
+    "card_price": null,
+    "card_name": "",
+    "member_price": null,
+    "product_name": "키친아트 라팔 KAEK-ST0604S 에어프라이어 에어오븐 멀티오븐 전기오븐 4L+6L용기2종",
+    "match": "높음"
+   },
+   {
+    "shop": "11번가",
+    "price": 139000,
+    "delivery": 0,
+    "total": 139000,
+    "card_price": null,
+    "card_name": "",
+    "member_price": null,
+    "product_name": "키친아트 라팔 에어프라이어 6리터 오븐 KAEK-ST0604S",
+    "match": "높음"
+   },
+   {
+    "shop": "옥션",
+    "price": 139000,
+    "delivery": 0,
+    "total": 139000,
+    "card_price": null,
+    "card_name": "",
+    "member_price": null,
+    "product_name": "키친아트 키친아트 라팔 에어프라이어 6리터 오븐 KAEK-ST0604S",
+    "match": "높음"
+   },
+   {
+    "shop": "G마켓",
+    "price": 139000,
+    "delivery": 0,
+    "total": 139000,
+    "card_price": null,
+    "card_name": "",
+    "member_price": null,
+    "product_name": "키친아트 키친아트 라팔 에어프라이어 6리터 오븐 KAEK-ST0604S",
+    "match": "높음"
+   },
+   {
+    "shop": "신세계몰",
+    "price": 151050,
+    "delivery": 0,
+    "total": 151050,
+    "card_price": null,
+    "card_name": "",
+    "member_price": null,
+    "product_name": "키친아트 라팔 KAEK-ST0604S 에어프라이어 에어오븐 멀티오븐 전기오븐 4L+6L용기2종",
+    "match": "높음"
+   },
+   {
+    "shop": "이마트몰",
+    "price": 151050,
+    "delivery": 0,
+    "total": 151050,
+    "card_price": null,
+    "card_name": "",
+    "member_price": null,
+    "product_name": "키친아트 라팔 KAEK-ST0604S 에어프라이어 에어오븐 멀티오븐 전기오븐 4L+6L용기2종",
+    "match": "높음"
+   },
+   {
+    "shop": "SSG.COM",
+    "price": 151050,
+    "delivery": 0,
+    "total": 151050,
+    "card_price": null,
+    "card_name": "",
+    "member_price": null,
+    "product_name": "키친아트 라팔 KAEK-ST0604S 에어프라이어 에어오븐 멀티오븐 전기오븐 4L+6L용기2종",
+    "match": "높음"
+   }
+  ],
+  "dropped": 1,
+  "other_min": 119000,
+  "other_min_shop": "오늘의집"
  }
 }
