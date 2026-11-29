@@ -321,7 +321,7 @@
   "other_min_shop": "SSG.COM"
  },
  "9724972673": {
-  "checked_at": "2026-11-29T10:57+09:00",
+  "checked_at": "2026-11-29T16:57+09:00",
   "coupang_price_at_check": 566480,
   "danawa": {
    "pcode": "124298640",
@@ -428,7 +428,7 @@
   "other_min_shop": "11번가"
  },
  "9609807293": {
-  "checked_at": "2026-11-29T10:57+09:00",
+  "checked_at": "2026-11-29T16:57+09:00",
   "coupang_price_at_check": 1690000,
   "danawa": {
    "pcode": "108367196",
@@ -464,7 +464,7 @@
     "match": "높음"
    },
    {
-    "shop": "신세계몰",
+    "shop": "이마트몰",
     "price": 1604650,
     "delivery": 0,
     "total": 1604650,
@@ -475,7 +475,7 @@
     "match": "높음"
    },
    {
-    "shop": "이마트몰",
+    "shop": "신세계몰",
     "price": 1604650,
     "delivery": 0,
     "total": 1604650,
@@ -535,7 +535,7 @@
   "other_min_shop": "롯데홈쇼핑"
  },
  "9445151005": {
-  "checked_at": "2026-11-29T10:57+09:00",
+  "checked_at": "2026-11-29T16:57+09:00",
   "coupang_price_at_check": 2900000,
   "danawa": {
    "pcode": "108367196",
@@ -2886,7 +2886,7 @@
   "other_min_shop": "SSG.COM"
  },
  "9794843242": {
-  "checked_at": "2026-11-29T10:57+09:00",
+  "checked_at": "2026-11-29T16:57+09:00",
   "coupang_price_at_check": 1740000,
   "danawa": {
    "pcode": "108229415",
@@ -2933,25 +2933,25 @@
     "match": "높음"
    },
    {
-    "shop": "옥션",
-    "price": 1527570,
+    "shop": "G마켓",
+    "price": 1527550,
     "delivery": 0,
-    "total": 1527570,
+    "total": 1527550,
     "card_price": null,
     "card_name": "",
     "member_price": null,
-    "product_name": "비스포크 VR90F01AAG o클릭o 삼성전자 Bespoke AI 로봇청소기 스팀 울트라 새틴그레이지 전국무료배송",
+    "product_name": "삼성전자 |H| 삼성전자 비스포크 AI 스팀 울트라 VR90F01AAG",
     "match": "높음"
    },
    {
-    "shop": "G마켓",
-    "price": 1527570,
+    "shop": "옥션",
+    "price": 1527550,
     "delivery": 0,
-    "total": 1527570,
+    "total": 1527550,
     "card_price": null,
     "card_name": "",
     "member_price": null,
-    "product_name": "삼성전자 VR90F01AAG o클릭o 삼성전자 Bespoke AI 로봇청소기 스팀 울트라 새틴그레이지 전국무료배송",
+    "product_name": "삼성전자 |H| 삼성전자 비스포크 AI 스팀 울트라 VR90F01AAG",
     "match": "높음"
    },
    {
@@ -3467,7 +3467,7 @@
   "other_min_shop": "SSG.COM"
  },
  "9753794706": {
-  "checked_at": "2026-11-29T07:57+09:00",
+  "checked_at": "2026-11-29T16:57+09:00",
   "coupang_price_at_check": 119000,
   "danawa": {
    "pcode": "124469402",
@@ -3503,17 +3503,6 @@
     "match": "높음"
    },
    {
-    "shop": "11번가",
-    "price": 139000,
-    "delivery": 0,
-    "total": 139000,
-    "card_price": null,
-    "card_name": "",
-    "member_price": null,
-    "product_name": "키친아트 라팔 에어프라이어 6리터 오븐 KAEK-ST0604S",
-    "match": "높음"
-   },
-   {
     "shop": "옥션",
     "price": 139000,
     "delivery": 0,
@@ -3536,7 +3525,18 @@
     "match": "높음"
    },
    {
-    "shop": "신세계몰",
+    "shop": "11번가",
+    "price": 139000,
+    "delivery": 0,
+    "total": 139000,
+    "card_price": null,
+    "card_name": "",
+    "member_price": null,
+    "product_name": "키친아트 라팔 에어프라이어 6리터 오븐 KAEK-ST0604S",
+    "match": "높음"
+   },
+   {
+    "shop": "이마트몰",
     "price": 151050,
     "delivery": 0,
     "total": 151050,
@@ -3547,7 +3547,7 @@
     "match": "높음"
    },
    {
-    "shop": "이마트몰",
+    "shop": "신세계몰",
     "price": 151050,
     "delivery": 0,
     "total": 151050,
@@ -3574,11 +3574,11 @@
   "other_min_shop": "오늘의집"
  },
  "2045552663": {
-  "checked_at": "2026-11-29T10:57+09:00",
+  "checked_at": "2026-11-29T16:57+09:00",
   "coupang_price_at_check": 50030,
   "danawa": {
    "pcode": "20834387",
-   "name": "베이블퓨어리 트라이크 유모차 T2",
+   "name": "트라이크 유모차 T2",
    "cate": [
     222154,
     223207,
@@ -3637,7 +3637,7 @@
   "other_min_shop": "롯데홈쇼핑"
  },
  "8703379509": {
-  "checked_at": "2026-11-29T10:57+09:00",
+  "checked_at": "2026-11-29T16:57+09:00",
   "coupang_price_at_check": 374290,
   "danawa": {
    "pcode": "123803664",
@@ -3662,7 +3662,7 @@
     "match": "높음"
    },
    {
-    "shop": "이마트몰",
+    "shop": "신세계몰",
     "price": 393369,
     "delivery": 0,
     "total": 393369,
@@ -3673,7 +3673,7 @@
     "match": "높음"
    },
    {
-    "shop": "신세계몰",
+    "shop": "이마트몰",
     "price": 393369,
     "delivery": 0,
     "total": 393369,
@@ -3717,17 +3717,6 @@
     "match": "높음"
    },
    {
-    "shop": "옥션",
-    "price": 420030,
-    "delivery": 0,
-    "total": 420030,
-    "card_price": null,
-    "card_name": "",
-    "member_price": null,
-    "product_name": "[신세계백화점](LG)SLG전자 직영 코드제로 A5 청소기 AS520HA (흡입전용)",
-    "match": "높음"
-   },
-   {
     "shop": "G마켓",
     "price": 420030,
     "delivery": 0,
@@ -3737,6 +3726,17 @@
     "member_price": null,
     "product_name": "[신세계백화점]LG전자 (LG)SLG전자 직영 코드제로 A5 청소기 AS520HA (흡입전용)",
     "match": "높음"
+   },
+   {
+    "shop": "옥션",
+    "price": 420030,
+    "delivery": 0,
+    "total": 420030,
+    "card_price": null,
+    "card_name": "",
+    "member_price": null,
+    "product_name": "[신세계백화점](LG)SLG전자 직영 코드제로 A5 청소기 AS520HA (흡입전용)",
+    "match": "높음"
    }
   ],
   "dropped": 1,
@@ -3744,7 +3744,7 @@
   "other_min_shop": "SSG.COM"
  },
  "6902113163": {
-  "checked_at": "2026-11-29T10:57+09:00",
+  "checked_at": "2026-11-29T16:57+09:00",
   "coupang_price_at_check": 118100,
   "danawa": null,
   "malls": [],
@@ -3753,7 +3753,7 @@
   "other_min_shop": null
  },
  "8032753967": {
-  "checked_at": "2026-11-29T10:57+09:00",
+  "checked_at": "2026-11-29T16:57+09:00",
   "coupang_price_at_check": 32630,
   "danawa": null,
   "malls": [],
@@ -3762,7 +3762,7 @@
   "other_min_shop": null
  },
  "8341292357": {
-  "checked_at": "2026-11-29T10:57+09:00",
+  "checked_at": "2026-11-29T16:57+09:00",
   "coupang_price_at_check": 44900,
   "danawa": null,
   "malls": [],
@@ -3771,7 +3771,7 @@
   "other_min_shop": null
  },
  "8574506645": {
-  "checked_at": "2026-11-29T10:57+09:00",
+  "checked_at": "2026-11-29T16:57+09:00",
   "coupang_price_at_check": 38220,
   "danawa": null,
   "malls": [],
@@ -3780,7 +3780,7 @@
   "other_min_shop": null
  },
  "7464911150": {
-  "checked_at": "2026-11-29T10:57+09:00",
+  "checked_at": "2026-11-29T16:57+09:00",
   "coupang_price_at_check": 63000,
   "danawa": null,
   "malls": [],
@@ -3789,7 +3789,7 @@
   "other_min_shop": null
  },
  "8288740329": {
-  "checked_at": "2026-11-29T10:57+09:00",
+  "checked_at": "2026-11-29T16:57+09:00",
   "coupang_price_at_check": 191040,
   "danawa": null,
   "malls": [],
@@ -3807,7 +3807,7 @@
   "other_min_shop": null
  },
  "8597796870": {
-  "checked_at": "2026-11-29T10:57+09:00",
+  "checked_at": "2026-11-29T16:57+09:00",
   "coupang_price_at_check": 100840,
   "danawa": null,
   "malls": [],
