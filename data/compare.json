@@ -321,8 +321,8 @@
   "other_min_shop": "SSG.COM"
  },
  "9724972673": {
-  "checked_at": "2026-11-27T07:57+09:00",
-  "coupang_price_at_check": 569000,
+  "checked_at": "2026-11-29T10:57+09:00",
+  "coupang_price_at_check": 566480,
   "danawa": {
    "pcode": "124298640",
    "name": "코드제로 A5 A520HC",
@@ -335,47 +335,47 @@
   },
   "malls": [
    {
-    "shop": "SSG.COM",
-    "price": 473326,
+    "shop": "11번가",
+    "price": 478990,
     "delivery": 0,
-    "total": 473326,
+    "total": 478990,
     "card_price": null,
     "card_name": "",
     "member_price": null,
-    "product_name": "LG전자 코드제로 A5 A520HC (SF) 택배발송",
+    "product_name": "LG전자 코드제로 A5 흡입전용 A520HC P.H",
     "match": "높음"
    },
    {
-    "shop": "롯데홈쇼핑",
-    "price": 475970,
+    "shop": "SSG.COM",
+    "price": 479180,
     "delivery": 0,
-    "total": 475970,
-    "card_price": 452170,
-    "card_name": "BC카드",
+    "total": 479180,
+    "card_price": null,
+    "card_name": "",
     "member_price": null,
-    "product_name": "LG전자 [엘지전자] LG전자 코드제로 A5 A520HC (S2)",
+    "product_name": "LG전자 코드제로 A5 흡입전용 A520HC P.H",
     "match": "높음"
    },
    {
     "shop": "옥션",
-    "price": 483150,
+    "price": 482980,
     "delivery": 0,
-    "total": 483150,
+    "total": 482980,
     "card_price": null,
     "card_name": "",
     "member_price": null,
-    "product_name": "LG전자 코드제로 무선청소기 A5 흡입전용 A520HC 자동 먼지 비움 에센스 화이트 (A+) 무료배송/택배빠른배송",
+    "product_name": "LG 코드제로 A5 A520HC (YM)",
     "match": "높음"
    },
    {
     "shop": "G마켓",
-    "price": 483150,
+    "price": 482990,
     "delivery": 0,
-    "total": 483150,
+    "total": 482990,
     "card_price": null,
     "card_name": "",
     "member_price": null,
-    "product_name": "LG전자 코드제로 무선청소기 A5 흡입전용 A520HC 자동 먼지 비움 에센스 화이트 (A+) 무료배송/택배빠른배송",
+    "product_name": "LG 코드제로 A5 A520HC (YM)",
     "match": "높음"
    },
    {
@@ -390,25 +390,25 @@
     "match": "높음"
    },
    {
-    "shop": "이마트몰",
-    "price": 487964,
+    "shop": "신세계몰",
+    "price": 494000,
     "delivery": 0,
-    "total": 487964,
+    "total": 494000,
     "card_price": null,
     "card_name": "",
     "member_price": null,
-    "product_name": "LG전자 코드제로 A5 A520HC (SF) 택배발송",
+    "product_name": "LG전자 코드제로 A5 흡입전용 A520HC P.H",
     "match": "높음"
    },
    {
-    "shop": "신세계몰",
-    "price": 487964,
+    "shop": "이마트몰",
+    "price": 494000,
     "delivery": 0,
-    "total": 487964,
+    "total": 494000,
     "card_price": null,
     "card_name": "",
     "member_price": null,
-    "product_name": "LG전자 코드제로 A5 A520HC (SF) 택배발송",
+    "product_name": "LG전자 코드제로 A5 흡입전용 A520HC P.H",
     "match": "높음"
    },
    {
@@ -423,16 +423,16 @@
     "match": "높음"
    }
   ],
-  "dropped": 3,
-  "other_min": 473326,
-  "other_min_shop": "SSG.COM"
+  "dropped": 2,
+  "other_min": 478990,
+  "other_min_shop": "11번가"
  },
  "9609807293": {
-  "checked_at": "2026-11-22T19:57+09:00",
+  "checked_at": "2026-11-29T10:57+09:00",
   "coupang_price_at_check": 1690000,
   "danawa": {
    "pcode": "108367196",
-   "name": "삼성전자 AI 스팀 울트라 직배수 VR90F01SAG",
+   "name": "AI 스팀 울트라 직배수 VR90F01SAG",
    "cate": [
     72,
     80,
@@ -442,43 +442,43 @@
   },
   "malls": [
    {
-    "shop": "G마켓",
-    "price": 1610080,
+    "shop": "롯데홈쇼핑",
+    "price": 1584000,
     "delivery": 0,
-    "total": 1610080,
-    "card_price": 1608080,
-    "card_name": "하나카드",
+    "total": 1584000,
+    "card_price": 1504800,
+    "card_name": "현대카드",
     "member_price": null,
-    "product_name": "삼성전자 |B| 삼성전자 비스포크 AI 스팀 울트라 직배수 VR90F01SAG",
-    "match": "높음"
-   },
-   {
-    "shop": "옥션",
-    "price": 1610080,
-    "delivery": 0,
-    "total": 1610080,
-    "card_price": null,
-    "card_name": "",
-    "member_price": null,
-    "product_name": "삼성전자 |H| 삼성전자 비스포크 AI 스팀 울트라 직배수 VR90F01SAG",
-    "match": "높음"
-   },
-   {
-    "shop": "11번가",
-    "price": 1610100,
-    "delivery": 0,
-    "total": 1610100,
-    "card_price": null,
-    "card_name": "",
-    "member_price": null,
-    "product_name": "삼성 AI 스팀 울트라 자동급배수 로봇청소기 VR90F01SAG (전국삼성물류설치)",
+    "product_name": "(급배수 / 프리스탠딩) 삼성 BESPOKE AI 스팀 울트라 로봇청소기 [VR90F01SAG]",
     "match": "높음"
    },
    {
     "shop": "SSG.COM",
-    "price": 1610640,
+    "price": 1589650,
     "delivery": 0,
-    "total": 1610640,
+    "total": 1589650,
+    "card_price": null,
+    "card_name": "",
+    "member_price": null,
+    "product_name": "삼성 비스포크 AI VR90F01SAG 로봇청소기 스팀 울트라 자동 급배수 / KN",
+    "match": "높음"
+   },
+   {
+    "shop": "신세계몰",
+    "price": 1604650,
+    "delivery": 0,
+    "total": 1604650,
+    "card_price": null,
+    "card_name": "",
+    "member_price": null,
+    "product_name": "삼성 비스포크 AI VR90F01SAG 로봇청소기 스팀 울트라 자동 급배수 / KN",
+    "match": "높음"
+   },
+   {
+    "shop": "이마트몰",
+    "price": 1604650,
+    "delivery": 0,
+    "total": 1604650,
     "card_price": null,
     "card_name": "",
     "member_price": null,
@@ -497,45 +497,45 @@
     "match": "높음"
    },
    {
-    "shop": "신세계몰",
+    "shop": "11번가",
     "price": 1625640,
     "delivery": 0,
     "total": 1625640,
     "card_price": null,
     "card_name": "",
     "member_price": null,
-    "product_name": "삼성 비스포크 AI VR90F01SAG 로봇청소기 스팀 울트라 자동 급배수 / KN",
+    "product_name": "[삼성] 비스포크 AI VR90F01SAG 로봇청소기 스팀 울트라 자동 급배수 / KN",
     "match": "높음"
    },
    {
-    "shop": "이마트몰",
-    "price": 1625640,
+    "shop": "옥션",
+    "price": 1627490,
     "delivery": 0,
-    "total": 1625640,
+    "total": 1627490,
     "card_price": null,
     "card_name": "",
     "member_price": null,
-    "product_name": "삼성 비스포크 AI VR90F01SAG 로봇청소기 스팀 울트라 자동 급배수  / KN",
+    "product_name": "비스포크 VR90F01SAG o클릭o 삼성전자 Bespoke 스팀 자동 급배수 로봇청소기 새틴그레이지",
     "match": "높음"
    },
    {
-    "shop": "롯데ON",
-    "price": 1659790,
+    "shop": "G마켓",
+    "price": 1627490,
     "delivery": 0,
-    "total": 1659790,
+    "total": 1627490,
     "card_price": null,
     "card_name": "",
     "member_price": null,
-    "product_name": "(현대Hmall) 삼성 비스포크 AI VR90F01SAG 로봇청소기 스팀 울트라 자동 급배수 / KN",
+    "product_name": "삼성전자 VR90F01SAG o클릭o 삼성전자 Bespoke 스팀 자동 급배수 로봇청소기 새틴그레이지",
     "match": "높음"
    }
   ],
   "dropped": 2,
-  "other_min": 1610080,
-  "other_min_shop": "G마켓"
+  "other_min": 1584000,
+  "other_min_shop": "롯데홈쇼핑"
  },
  "9445151005": {
-  "checked_at": "2026-11-27T07:57+09:00",
+  "checked_at": "2026-11-29T10:57+09:00",
   "coupang_price_at_check": 2900000,
   "danawa": {
    "pcode": "108367196",
@@ -2898,7 +2898,7 @@
   "other_min_shop": "SSG.COM"
  },
  "9794843242": {
-  "checked_at": "2026-11-27T07:57+09:00",
+  "checked_at": "2026-11-29T10:57+09:00",
   "coupang_price_at_check": 1740000,
   "danawa": {
    "pcode": "108229415",
@@ -2917,16 +2917,38 @@
     "delivery": 0,
     "total": 1431000,
     "card_price": 1359450,
-    "card_name": "NH농협카드",
+    "card_name": "현대카드",
     "member_price": null,
     "product_name": "(프리스탠딩) 삼성 BESPOKE AI 스팀 울트라 로봇청소기 [VR90F01AAG/ VR90F01AAH]",
     "match": "높음"
    },
    {
-    "shop": "옥션",
-    "price": 1542870,
+    "shop": "11번가",
+    "price": 1509810,
     "delivery": 0,
-    "total": 1542870,
+    "total": 1509810,
+    "card_price": null,
+    "card_name": "",
+    "member_price": null,
+    "product_name": "삼성 로봇청소기 VR90F01AAG 무료배송",
+    "match": "높음"
+   },
+   {
+    "shop": "주식회사 신세계라이브쇼핑",
+    "price": 1511090,
+    "delivery": 0,
+    "total": 1511090,
+    "card_price": null,
+    "card_name": "",
+    "member_price": null,
+    "product_name": "삼성 로봇청소기 VR90F01AAG 무료배송",
+    "match": "높음"
+   },
+   {
+    "shop": "옥션",
+    "price": 1527570,
+    "delivery": 0,
+    "total": 1527570,
     "card_price": null,
     "card_name": "",
     "member_price": null,
@@ -2935,9 +2957,9 @@
    },
    {
     "shop": "G마켓",
-    "price": 1542870,
+    "price": 1527570,
     "delivery": 0,
-    "total": 1542870,
+    "total": 1527570,
     "card_price": null,
     "card_name": "",
     "member_price": null,
@@ -2946,57 +2968,35 @@
    },
    {
     "shop": "SSG.COM",
-    "price": 1567039,
+    "price": 1543176,
     "delivery": 0,
-    "total": 1567039,
+    "total": 1543176,
     "card_price": null,
     "card_name": "",
     "member_price": null,
-    "product_name": "삼성 로봇청소기 VR90F01AAG 새틴그레이지",
+    "product_name": "(*)삼성전자 비스포크 AI 스팀 로봇청소기 VR90F01AAG 무료배송",
     "match": "높음"
    },
    {
-    "shop": "11번가",
-    "price": 1571200,
+    "shop": "현대Hmall",
+    "price": 1550000,
     "delivery": 0,
-    "total": 1571200,
-    "card_price": null,
-    "card_name": "",
+    "total": 1550000,
+    "card_price": 1472500,
+    "card_name": "현대카드",
     "member_price": null,
-    "product_name": "VR90F01AAG o클릭o 삼성전자 Bespoke AI 로봇청소기 스팀 울트라 새틴그레이지 전국무료배송",
+    "product_name": "삼성 비스포크 AI 스팀 울트라 물걸레로봇청소기 [VR90F01AAG/VR90F01AAH]",
     "match": "높음"
    },
    {
-    "shop": "주식회사 신세계라이브쇼핑",
-    "price": 1578370,
+    "shop": "롯데ON",
+    "price": 1551710,
     "delivery": 0,
-    "total": 1578370,
+    "total": 1551710,
     "card_price": null,
     "card_name": "",
     "member_price": null,
-    "product_name": "삼성 로봇청소기 VR90F01AAG 무료배송",
-    "match": "높음"
-   },
-   {
-    "shop": "신세계몰",
-    "price": 1582039,
-    "delivery": 0,
-    "total": 1582039,
-    "card_price": null,
-    "card_name": "",
-    "member_price": null,
-    "product_name": "삼성 로봇청소기 VR90F01AAG 새틴그레이지",
-    "match": "높음"
-   },
-   {
-    "shop": "이마트몰",
-    "price": 1582039,
-    "delivery": 0,
-    "total": 1582039,
-    "card_price": null,
-    "card_name": "",
-    "member_price": null,
-    "product_name": "삼성 로봇청소기 VR90F01AAG 새틴그레이지",
+    "product_name": "삼성전자 삼성 로봇청소기 VR90F01AAG 무료배송",
     "match": "높음"
    }
   ],
@@ -3584,5 +3584,247 @@
   "dropped": 1,
   "other_min": 119000,
   "other_min_shop": "오늘의집"
+ },
+ "2045552663": {
+  "checked_at": "2026-11-29T10:57+09:00",
+  "coupang_price_at_check": 50030,
+  "danawa": {
+   "pcode": "20834387",
+   "name": "베이블퓨어리 트라이크 유모차 T2",
+   "cate": [
+    222154,
+    223207,
+    223213,
+    223234
+   ]
+  },
+  "malls": [
+   {
+    "shop": "롯데홈쇼핑",
+    "price": 59980,
+    "delivery": 5000,
+    "total": 64980,
+    "card_price": 56980,
+    "card_name": "현대카드",
+    "member_price": null,
+    "product_name": "베이블퓨어리 베이블퓨어리 유아 트라이크 T2 휴대용 접이식 유모차",
+    "match": "보통"
+   },
+   {
+    "shop": "SSG.COM",
+    "price": 67070,
+    "delivery": 3000,
+    "total": 70070,
+    "card_price": null,
+    "card_name": "",
+    "member_price": null,
+    "product_name": "베이블퓨어리 유아 트라이크 T2 휴대용 접이식 유모차",
+    "match": "보통"
+   },
+   {
+    "shop": "신세계몰",
+    "price": 67070,
+    "delivery": 3000,
+    "total": 70070,
+    "card_price": null,
+    "card_name": "",
+    "member_price": null,
+    "product_name": "베이블퓨어리 유아 트라이크 T2 휴대용 접이식 유모차",
+    "match": "보통"
+   },
+   {
+    "shop": "옥션",
+    "price": 72800,
+    "delivery": 0,
+    "total": 72800,
+    "card_price": null,
+    "card_name": "",
+    "member_price": null,
+    "product_name": "베이블퓨어리 베이블퓨어리 유아 트라이크 T2 휴대용 접이식 유모차 양대면 휴대용",
+    "match": "보통"
+   }
+  ],
+  "dropped": 4,
+  "other_min": 64980,
+  "other_min_shop": "롯데홈쇼핑"
+ },
+ "8703379509": {
+  "checked_at": "2026-11-29T10:57+09:00",
+  "coupang_price_at_check": 374290,
+  "danawa": {
+   "pcode": "123803664",
+   "name": "코드제로 A5 AS520HA",
+   "cate": [
+    72,
+    80,
+    81,
+    0
+   ]
+  },
+  "malls": [
+   {
+    "shop": "SSG.COM",
+    "price": 381568,
+    "delivery": 0,
+    "total": 381568,
+    "card_price": null,
+    "card_name": "",
+    "member_price": null,
+    "product_name": "S][LG전자 직영] LG 코드제로 A5 청소기 AS520HA",
+    "match": "높음"
+   },
+   {
+    "shop": "이마트몰",
+    "price": 393369,
+    "delivery": 0,
+    "total": 393369,
+    "card_price": null,
+    "card_name": "",
+    "member_price": null,
+    "product_name": "S][LG전자 직영] LG 코드제로 A5 청소기 AS520HA",
+    "match": "높음"
+   },
+   {
+    "shop": "신세계몰",
+    "price": 393369,
+    "delivery": 0,
+    "total": 393369,
+    "card_price": null,
+    "card_name": "",
+    "member_price": null,
+    "product_name": "S][LG전자 직영] LG 코드제로 A5 청소기 AS520HA",
+    "match": "높음"
+   },
+   {
+    "shop": "주식회사 신세계라이브쇼핑",
+    "price": 394300,
+    "delivery": 0,
+    "total": 394300,
+    "card_price": null,
+    "card_name": "",
+    "member_price": null,
+    "product_name": "S][LG전자 직영] 코드제로 A5 청소기 AS520HA (흡입전용)",
+    "match": "높음"
+   },
+   {
+    "shop": "롯데ON",
+    "price": 400660,
+    "delivery": 0,
+    "total": 400660,
+    "card_price": null,
+    "card_name": "",
+    "member_price": null,
+    "product_name": "LG전자 [LG전자 직영]LG 코드제로 A5 AS520HA",
+    "match": "높음"
+   },
+   {
+    "shop": "롯데백화점",
+    "price": 417300,
+    "delivery": 0,
+    "total": 417300,
+    "card_price": 354710,
+    "card_name": "삼성카드",
+    "member_price": null,
+    "product_name": "[롯데백화점] LG전자 [LG전자 직영] LG 코드제로 A5 AS520HA",
+    "match": "높음"
+   },
+   {
+    "shop": "옥션",
+    "price": 420030,
+    "delivery": 0,
+    "total": 420030,
+    "card_price": null,
+    "card_name": "",
+    "member_price": null,
+    "product_name": "[신세계백화점](LG)SLG전자 직영 코드제로 A5 청소기 AS520HA (흡입전용)",
+    "match": "높음"
+   },
+   {
+    "shop": "G마켓",
+    "price": 420030,
+    "delivery": 0,
+    "total": 420030,
+    "card_price": null,
+    "card_name": "",
+    "member_price": null,
+    "product_name": "[신세계백화점]LG전자 (LG)SLG전자 직영 코드제로 A5 청소기 AS520HA (흡입전용)",
+    "match": "높음"
+   }
+  ],
+  "dropped": 1,
+  "other_min": 381568,
+  "other_min_shop": "SSG.COM"
+ },
+ "6902113163": {
+  "checked_at": "2026-11-29T10:57+09:00",
+  "coupang_price_at_check": 118100,
+  "danawa": null,
+  "malls": [],
+  "dropped": 0,
+  "other_min": null,
+  "other_min_shop": null
+ },
+ "8032753967": {
+  "checked_at": "2026-11-29T10:57+09:00",
+  "coupang_price_at_check": 32630,
+  "danawa": null,
+  "malls": [],
+  "dropped": 0,
+  "other_min": null,
+  "other_min_shop": null
+ },
+ "8341292357": {
+  "checked_at": "2026-11-29T10:57+09:00",
+  "coupang_price_at_check": 44900,
+  "danawa": null,
+  "malls": [],
+  "dropped": 0,
+  "other_min": null,
+  "other_min_shop": null
+ },
+ "8574506645": {
+  "checked_at": "2026-11-29T10:57+09:00",
+  "coupang_price_at_check": 38220,
+  "danawa": null,
+  "malls": [],
+  "dropped": 0,
+  "other_min": null,
+  "other_min_shop": null
+ },
+ "7464911150": {
+  "checked_at": "2026-11-29T10:57+09:00",
+  "coupang_price_at_check": 63000,
+  "danawa": null,
+  "malls": [],
+  "dropped": 0,
+  "other_min": null,
+  "other_min_shop": null
+ },
+ "8288740329": {
+  "checked_at": "2026-11-29T10:57+09:00",
+  "coupang_price_at_check": 191040,
+  "danawa": null,
+  "malls": [],
+  "dropped": 0,
+  "other_min": null,
+  "other_min_shop": null
+ },
+ "9063985817": {
+  "checked_at": "2026-11-29T10:57+09:00",
+  "coupang_price_at_check": 77260,
+  "danawa": null,
+  "malls": [],
+  "dropped": 0,
+  "other_min": null,
+  "other_min_shop": null
+ },
+ "8597796870": {
+  "checked_at": "2026-11-29T10:57+09:00",
+  "coupang_price_at_check": 100840,
+  "danawa": null,
+  "malls": [],
+  "dropped": 0,
+  "other_min": null,
+  "other_min_shop": null
  }
 }
