@@ -107,7 +107,7 @@
   "other_min_shop": "옥션"
  },
  "7855749856": {
-  "checked_at": "2026-11-29T07:57+09:00",
+  "checked_at": "2026-11-29T13:56+09:00",
   "coupang_price_at_check": 299000,
   "danawa": {
    "pcode": "108365732",
@@ -214,7 +214,7 @@
   "other_min_shop": "SSG.COM"
  },
  "9801631057": {
-  "checked_at": "2026-11-29T07:57+09:00",
+  "checked_at": "2026-11-29T13:56+09:00",
   "coupang_price_at_check": 593100,
   "danawa": {
    "pcode": "123774957",
@@ -268,7 +268,7 @@
     "card_price": null,
     "card_name": "",
     "member_price": null,
-    "product_name": "S][LG전자 직영] LG 코드제로 A7 Core 청소기 A720WA (흡입전용)",
+    "product_name": "S][LG전자 직영] 코드제로 A7 Core 청소기 A720WA (흡입전용)",
     "match": "높음"
    },
    {
@@ -553,7 +553,7 @@
   "other_min_shop": null
  },
  "9072150510": {
-  "checked_at": "2026-11-27T16:57+09:00",
+  "checked_at": "2026-11-29T13:56+09:00",
   "coupang_price_at_check": 262200,
   "danawa": null,
   "malls": [],
@@ -1100,11 +1100,11 @@
   "other_min_shop": null
  },
  "9309807812": {
-  "checked_at": "2026-11-27T16:57+09:00",
+  "checked_at": "2026-11-29T13:56+09:00",
   "coupang_price_at_check": 312970,
   "danawa": {
    "pcode": "106702589",
-   "name": "삼성전자 갤럭시 버즈4 프로 SM-R640",
+   "name": "갤럭시 버즈4 프로 SM-R640",
    "cate": [
     224,
     49729,
@@ -1112,22 +1112,10 @@
     0
    ]
   },
-  "malls": [
-   {
-    "shop": "이마트몰",
-    "price": 352800,
-    "delivery": 0,
-    "total": 352800,
-    "card_price": null,
-    "card_name": "",
-    "member_price": null,
-    "product_name": "삼성전자 갤럭시 버즈4 프로 SM-R640N",
-    "match": "높음"
-   }
-  ],
+  "malls": [],
   "dropped": 14,
-  "other_min": 352800,
-  "other_min_shop": "이마트몰"
+  "other_min": null,
+  "other_min_shop": null
  },
  "9831004676": {
   "checked_at": "2026-11-26T19:57+09:00",
@@ -2577,7 +2565,7 @@
   "other_min_shop": "11번가"
  },
  "9036540204": {
-  "checked_at": "2026-11-29T07:57+09:00",
+  "checked_at": "2026-11-29T13:56+09:00",
   "coupang_price_at_check": 703600,
   "danawa": {
    "pcode": "123436555",
@@ -2592,9 +2580,9 @@
   "malls": [
    {
     "shop": "11번가",
-    "price": 694260,
+    "price": 694220,
     "delivery": 0,
-    "total": 694260,
+    "total": 694220,
     "card_price": null,
     "card_name": "",
     "member_price": null,
@@ -2603,9 +2591,9 @@
    },
    {
     "shop": "G마켓",
-    "price": 694270,
+    "price": 694230,
     "delivery": 0,
-    "total": 694270,
+    "total": 694230,
     "card_price": null,
     "card_name": "",
     "member_price": null,
@@ -2624,7 +2612,7 @@
     "match": "높음"
    },
    {
-    "shop": "이마트몰",
+    "shop": "신세계몰",
     "price": 714105,
     "delivery": 0,
     "total": 714105,
@@ -2635,7 +2623,7 @@
     "match": "높음"
    },
    {
-    "shop": "신세계몰",
+    "shop": "이마트몰",
     "price": 714105,
     "delivery": 0,
     "total": 714105,
@@ -2680,7 +2668,7 @@
    }
   ],
   "dropped": 2,
-  "other_min": 694260,
+  "other_min": 694220,
   "other_min_shop": "11번가"
  },
  "8955812055": {
@@ -3372,7 +3360,7 @@
   "other_min_shop": null
  },
  "9847719611": {
-  "checked_at": "2026-11-29T07:57+09:00",
+  "checked_at": "2026-11-29T13:56+09:00",
   "coupang_price_at_check": 546300,
   "danawa": {
    "pcode": "108365732",
@@ -3821,6 +3809,24 @@
  "8597796870": {
   "checked_at": "2026-11-29T10:57+09:00",
   "coupang_price_at_check": 100840,
+  "danawa": null,
+  "malls": [],
+  "dropped": 0,
+  "other_min": null,
+  "other_min_shop": null
+ },
+ "9544700772": {
+  "checked_at": "2026-11-29T13:56+09:00",
+  "coupang_price_at_check": 31760,
+  "danawa": null,
+  "malls": [],
+  "dropped": 0,
+  "other_min": null,
+  "other_min_shop": null
+ },
+ "9606287947": {
+  "checked_at": "2026-11-29T13:56+09:00",
+  "coupang_price_at_check": 97000,
   "danawa": null,
   "malls": [],
   "dropped": 0,
