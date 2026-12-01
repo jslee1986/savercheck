@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-01T19:48+09:00",
+ "collected_at": "2026-12-01T20:12+09:00",
  "items": [
   {
    "id": "166996432",
@@ -8,22 +8,10 @@
    "rocket": true,
    "free_ship": false,
    "category": "식품",
-   "image": "https://thumbnail6.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/104668365196847-23c1fd12-c627-4504-a4a1-15642b9de4bb.jpg",
+   "image": "https://t3c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/104668365196847-23c1fd12-c627-4504-a4a1-15642b9de4bb.jpg",
    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=166996432&itemId=478240933&vendorItemId=4200250100&traceid=V0-143-4780f947d89830ac&pt=0&slot=5",
    "source": "골드박스",
-   "checked_at": "2026-12-01T19:48+09:00"
-  },
-  {
-   "id": "9015937573",
-   "name": "뉴에라 아동용 MLB 빅로고 후디 LA 다저스",
-   "price": 65960,
-   "rocket": true,
-   "free_ship": false,
-   "category": "패션의류",
-   "image": "https://thumbnail9.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2025/08/25/11/4/8d4f5662-bb0e-452b-a915-8d3ae5760738.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9015937573&itemId=26431487334&vendorItemId=93407256241&traceid=V0-143-65315fa8a77b9deb&pt=0&slot=8",
-   "source": "골드박스",
-   "checked_at": "2026-12-01T19:48+09:00"
+   "checked_at": "2026-12-01T20:12+09:00"
   },
   {
    "id": "9808047683",
@@ -32,10 +20,22 @@
    "rocket": true,
    "free_ship": false,
    "category": "스포츠/레저용품",
-   "image": "https://thumbnail13.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/55164469340433-51b7918e-ee5c-4a42-898c-e73446de4f4d.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9808047683&itemId=29372129973&vendorItemId=96284221830&traceid=V0-143-c9c13ea48912621e&pt=0&slot=9",
+   "image": "https://t4c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/55164469340433-51b7918e-ee5c-4a42-898c-e73446de4f4d.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9808047683&itemId=29372129973&vendorItemId=96284221830&traceid=V0-143-c9c13ea48912621e&pt=0&slot=8",
    "source": "골드박스",
-   "checked_at": "2026-12-01T19:48+09:00"
+   "checked_at": "2026-12-01T20:12+09:00"
+  },
+  {
+   "id": "9015937573",
+   "name": "뉴에라 아동용 MLB 빅로고 후디 뉴욕 양키스",
+   "price": 65960,
+   "rocket": true,
+   "free_ship": false,
+   "category": "패션의류",
+   "image": "https://t4a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2025/08/25/11/8/cdf8c7a6-5c58-4b6c-b0be-e6585ce1d918.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9015937573&itemId=26431486403&vendorItemId=93407255664&traceid=V0-143-65315fa8a77b9deb&pt=0&slot=9",
+   "source": "골드박스",
+   "checked_at": "2026-12-01T20:12+09:00"
   },
   {
    "id": "9066566956",
@@ -44,10 +44,22 @@
    "rocket": true,
    "free_ship": false,
    "category": "가전디지털",
-   "image": "https://t4a.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/5f00/dc9a2eccb5b633859f07f007cfbf560f7e9f9315310984e157be411dedd4.png",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9066566956&itemId=26625392899&vendorItemId=94484025626&traceid=V0-143-3273bbeb58dc9081&pt=0&slot=11",
+   "image": "https://thumbnail10.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/5f00/dc9a2eccb5b633859f07f007cfbf560f7e9f9315310984e157be411dedd4.png",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9066566956&itemId=26625392899&vendorItemId=94484025626&traceid=V0-143-3273bbeb58dc9081&pt=0&slot=10",
    "source": "골드박스",
-   "checked_at": "2026-12-01T19:48+09:00"
+   "checked_at": "2026-12-01T20:12+09:00"
+  },
+  {
+   "id": "8595678254",
+   "name": "미스터추추 강아지 배변패드 무향 45g",
+   "price": 34530,
+   "rocket": true,
+   "free_ship": false,
+   "category": "반려/애완용품",
+   "image": "https://thumbnail5.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/306796881428709-07a0260b-af81-46e2-a1c0-14cf9b45bdd1.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=8595678254&itemId=19790394966&vendorItemId=86262117317&traceid=V0-143-d5c02e79a5ab8727&pt=0&slot=17",
+   "source": "골드박스",
+   "checked_at": "2026-12-01T20:12+09:00"
   },
   {
    "id": "9394666815",
@@ -59,19 +71,35 @@
    "image": "https://t3a.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/16d9/0db3c67440436374bbf9fdb380449037b97dd0dc76cf381e0f4968982b1a.jpeg",
    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9394666815&itemId=28085032329&vendorItemId=94208637832&traceid=V0-143-3de45cf95d2cf7ed&pt=0&slot=18",
    "source": "골드박스",
-   "checked_at": "2026-12-01T19:48+09:00"
+   "checked_at": "2026-12-01T20:12+09:00"
   },
   {
-   "id": "8595678254",
-   "name": "미스터추추 강아지 배변패드 무향 45g",
-   "price": 34530,
+   "id": "8703379509",
+   "name": "LG전자 코드제로 A5, 에센스 화이트, AS520HA",
+   "price": 374290,
    "rocket": true,
    "free_ship": false,
-   "category": "반려/애완용품",
-   "image": "https://t2c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/306796881428709-07a0260b-af81-46e2-a1c0-14cf9b45bdd1.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=8595678254&itemId=19790394966&vendorItemId=86262117317&traceid=V0-143-d5c02e79a5ab8727&pt=0&slot=21",
-   "source": "골드박스",
-   "checked_at": "2026-12-01T19:48+09:00"
+   "category": "가전디지털",
+   "image": "https://ads-partners.coupang.com/image1/-SiUuCBWwLrqcudI-fuSOSA93ACavZopszo83bnz5Pu4IS9orikeRxfoHDrE_bvE23PyMoTCN3t-6twdAwlmUH53pMxXyHEIRH5JhKjWQbgP9MRA2cABFeXhY1iYALhNDKX6N-vAXblgmNZqnXaVGAo_7nPE7mB4vnCFwU0RF-ftWlkHaopAtIyQGGrUvyJMwbjVD0tIxhGEY43Mdb8S3Cx5lYf59sNnbCoUGf2nAfgntzi3-9jyXUmZhhiFNXdYjbfuxHcAZl5IKnn9yQgMPnDKw7qzjPm-J9GxtHtdkwaATrMs_Bd910vWGUWxkum9clicDOXyXqFcsVJxeUNx168GYjfJzX7uGjEQSXpkoGccJjgZmaIUByiqN2wF0AcIr7BknBw-AQ_EzTUc0F0nzCejBdasj9kBTo_GDqtvFz4CeylGzdlxi0dW6Kw8WiGq7tv9hroJ2NR5xv9-Ye-snax3aKL5zLVAS8CdF-3lG_024iReiTPhce-oc4Q9MNuO7S2rLGvws0VSksGwXsMStVej-w==",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=8703379509&itemId=25287520010&vendorItemId=92283020998&traceid=V0-153-c7aa3dd303351da0&clickBeacon=20d31980-ed78-11f1-82d7-2b754c6ab2f7%7E3&requestid=20261201201242679079503142&token=31850C%7CMIXED&pt=1&slot=2",
+   "source": "관심:LG 코드제로 AS520HA",
+   "danawa_pcode": "123803664",
+   "model": "AS520HA",
+   "checked_at": "2026-12-01T20:12+09:00"
+  },
+  {
+   "id": "9724972673",
+   "name": "LG전자 코드제로 A5 A520HC 흡입전용+컴팩트타워포함 에센스화이트 / W",
+   "price": 566480,
+   "rocket": false,
+   "free_ship": true,
+   "category": "가전디지털",
+   "image": "https://ads-partners.coupang.com/image1/6fAOsPV-GT7ltqQr6U9yjc0XahZrovNJZnAH57n62Uef6dHiQArD9mYRxe_ZaAgBvWnzIWelVJ8N_FR31z5yxOAf1cXKvzcREfFT7qm7XwHMQVXB9QAfkyJNHFG9V9iQ9vuCwHFFGEkcaVOhwXUKcvCzb9RHhaULgqg5t3po_-BJyy14hIbIKr4RXWtmwR0XZ5XQRo_fJvth1sXRfOZAd8IjcBw7m4pr59PQnY0yjhzwttCFly31mcEYCEjVVCJ9SxKXTIijm-dW6j9FlJzm2FaKWZ80ptmd4NScJsEG3L4I-SituyUxvqkYqS60yIsjMqWiSsLi2e48HSiPCqkqI1jab2PfP9dTjfwdnLXT9VMvzfjortV19OKdJbZzVPnRu8cfNQl8uSakWlJX9xwICK9DARL5clmrWxYBJ9Q6LBY5hUpTqX9iCRYsPRrucvBv1UBkekEsapJ1oPifLb02pZRaGvG5g_9teEWiT46xTqUY_bAhOLF4-Qxr4H4satVp5b936CEh4MnqXMoeodqDI36PU5Dc2qw9BGWH2G3493Mq0cRJz7L6W_yvMdk6",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9724972673&itemId=29102321874&vendorItemId=96175417394&traceid=V0-153-36b0a187f719c7a1&requestid=20261201201245112285374270&token=31850C%7CMIXED&pt=0&slot=3",
+   "source": "관심:LG 코드제로 A520HC",
+   "danawa_pcode": "124298640",
+   "model": "A520HC",
+   "checked_at": "2026-12-01T20:12+09:00"
   },
   {
    "id": "7855749856",
