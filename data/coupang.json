@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-04T16:50+09:00",
+ "collected_at": "2026-12-04T20:17+09:00",
  "items": [
   {
    "id": "7821881474",
@@ -8,46 +8,10 @@
    "rocket": true,
    "free_ship": false,
    "category": "패션잡화",
-   "image": "https://thumbnail8.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/8466/0e3e9ef8b336ebbc478a838ae3580489762a7c7b197c055c8aa692c8bc91.jpg",
+   "image": "https://thumbnail13.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/8466/0e3e9ef8b336ebbc478a838ae3580489762a7c7b197c055c8aa692c8bc91.jpg",
    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=7821881474&itemId=26676444568&vendorItemId=88846135453&traceid=V0-143-08f7bf259de5c314&pt=0&slot=1",
    "source": "골드박스",
-   "checked_at": "2026-12-04T16:50+09:00"
-  },
-  {
-   "id": "7163822999",
-   "name": "테팔 인덕션 매직핸즈 스테인리스 컬렉션 트라이미 프라이팬세트 3개",
-   "price": 71630,
-   "rocket": true,
-   "free_ship": false,
-   "category": "주방용품",
-   "image": "https://t1a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/552866890985248-c312f232-3033-4899-a095-545fa6ff1d0f.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=7163822999&itemId=21900998757&vendorItemId=85188663364&traceid=V0-143-482f27908ad66f25&pt=0&slot=4",
-   "source": "골드박스",
-   "checked_at": "2026-12-04T16:50+09:00"
-  },
-  {
-   "id": "7278837071",
-   "name": "페츠모아 냄새잡는 요술 배변패드 엣지 레몬향",
-   "price": 43900,
-   "rocket": true,
-   "free_ship": false,
-   "category": "반려/애완용품",
-   "image": "https://thumbnail12.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/24611371636360-5256aa27-d1a7-478e-9e16-78c65c72a8e9.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=7278837071&itemId=369296532&vendorItemId=3896130546&traceid=V0-143-3633a1f072fe2e73&pt=0&slot=9",
-   "source": "골드박스",
-   "checked_at": "2026-12-04T16:50+09:00"
-  },
-  {
-   "id": "8597773415",
-   "name": "아토앤알로 블랙라벨 알러지케어 항균 호텔용 마이크로화이바 경추 베개솜",
-   "price": 34900,
-   "rocket": true,
-   "free_ship": false,
-   "category": "가구/홈인테리어",
-   "image": "https://t3c.coupangcdn.com/thumbnails/remote/512x512ex/image/rs_quotation_api/sgwxwrds/fb2bdcf14b524d1fa69bc411a0688c89.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=8597773415&itemId=24930098354&vendorItemId=91936260879&traceid=V0-143-1f5d4059ef4a0351&pt=0&slot=25",
-   "source": "골드박스",
-   "checked_at": "2026-12-04T16:50+09:00"
+   "checked_at": "2026-12-04T20:17+09:00"
   },
   {
    "id": "9453125318",
@@ -57,9 +21,49 @@
    "free_ship": false,
    "category": "주방용품",
    "image": "https://thumbnail7.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/03/16/10/6/9d914f83-f480-4e7f-bbcb-b56243c19acf.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9453125318&itemId=28123448272&vendorItemId=95079193646&traceid=V0-143-f64050daf3722718&pt=0&slot=26",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9453125318&itemId=28123448272&vendorItemId=95079193646&traceid=V0-143-f64050daf3722718&pt=0&slot=12",
    "source": "골드박스",
-   "checked_at": "2026-12-04T16:50+09:00"
+   "checked_at": "2026-12-04T20:17+09:00"
+  },
+  {
+   "id": "8597773415",
+   "name": "아토앤알로 블랙라벨 알러지케어 항균 호텔용 마이크로화이바 경추 베개솜",
+   "price": 34900,
+   "rocket": true,
+   "free_ship": false,
+   "category": "가구/홈인테리어",
+   "image": "https://thumbnail15.coupangcdn.com/thumbnails/remote/512x512ex/image/rs_quotation_api/sgwxwrds/fb2bdcf14b524d1fa69bc411a0688c89.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=8597773415&itemId=24930098354&vendorItemId=91936260879&traceid=V0-143-1f5d4059ef4a0351&pt=0&slot=14",
+   "source": "골드박스",
+   "checked_at": "2026-12-04T20:17+09:00"
+  },
+  {
+   "id": "9781659423",
+   "name": "LG퓨리케어 LG전자 퓨리케어 에어워셔 자연기화식 가습기 5L HW500DAS 라이트블루",
+   "price": 298000,
+   "rocket": false,
+   "free_ship": true,
+   "category": "가전디지털",
+   "image": "https://ads-partners.coupang.com/image1/RpqA2V0I3-9RYPNIRvUZrLWpXLuaudnoXkIJ9V69SOwEQK8sbls-s0KODJpgyD_EZ4X6gRe8WaOuTAXYStOsASEvCPSOhYGBlfcJo5XF9dxH6xkJUGmMVvvEVLDcWkTciXd5SRPTTWqHnL6gJY3JpgSBPBis1uw9h6ebRDegky2LFY6IAm7cMprRGKarLwOpfBR7hvS06OhD-kCrgnwWDjVqNFyiCslkdiWZoAbNS9cPsmLN_AgKUQ9spt5o-vAkPfsnyTj-IRJfxOTHkeSTLe5Qe3V7WOxCTnzWM0U4R8qgdpatG_tj1odeTFlPW4y_uTC0EnEfDIorL9_i1r8bFuwXJODMY1sQfpldaj7UqaiQQwmk3SmeCPnBJLHM1HwljEki5OPGdPU44SeYh3iSGXQY62XlC-SQ_B3V1QRl1lswzX9f3OO9z7oHb8ZNJaeSv1-T_XXeHnyzie7JruGojfDZ2XINvzkrJ-jRySDVqellKKbK-HxYZ1o_z5GpmhzN40Jgg141cFZIYvLZeOhhggZMwBuV3q119BjSWqSzMEoq3VAg-GhJ-rpfLQ==",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9781659423&itemId=29301465796&vendorItemId=96428971421&traceid=V0-153-03daa1f447b61122&requestid=20261204201654543048177976&token=31850C%7CGM&pt=0&slot=2",
+   "source": "관심:에어워셔 HW500DAS",
+   "danawa_pcode": "3521947",
+   "model": "HW500DAS",
+   "checked_at": "2026-12-04T20:17+09:00"
+  },
+  {
+   "id": "6714055840",
+   "name": "드롱기 전자동 에스프레소 커피메이커 ECAM22.110.B, ECAM22.110.B",
+   "price": 492320,
+   "rocket": false,
+   "free_ship": true,
+   "category": "가전디지털",
+   "image": "https://ads-partners.coupang.com/image1/-MKZoyUlmHES9y5x-DM8bs5KJpmFfvPIdqGLD2WYCflwgiKPBQvwMjFK2SdYRbj2gmfc5v8G3YTEUvzo0cWdlBqqo3dMbiVegYEUxaxekdIDXQVzdbBV0FkE_M0dEvQhjCqms_jDB-cJBaPwtNcPo1v2AbJB1-1pq5mzWThn3gbJ5B-wE1t1ZSqV0nnea4xUx0lXr4JiVhWTXFLvxTGE-rGLa8eQQQp6a4kU8zN-EuUJKP0xP6X0yA9CVkKf-ARO311LnqsllV5V_69PP-cjBQ4wWcgNz5b1XhGa_qaBmWsOWqwRzZ1jUGyQWXXdHV-BxCH_uoSmlCXZImkTOwpEaCsfWAAdcsukhDlmPqvMRiQdNqzW9MV35kumDxnksAoo5XyRKG-WpOBQZWMqR0DumlONfmRRcwvxBZ3qZ0eip91RwSgLBO4aZ6RKENMj2FcT8Q0kaG3bzvJPPiHcJxToyxfTDd-WEdwZPWmexhdwb4b7smtHEO7HLRlrKBL63h_kHeV-CJtFHvBr2LGFggvsRMrPPd7cJF0q_fU=",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=6714055840&itemId=15596625884&vendorItemId=93446566546&traceid=V0-153-270f21b0b86d33ff&clickBeacon=37b378d0-efd4-11f1-b43e-bdad26260a93%7E3&requestid=20261204201657061065687760&token=31850C%7CMIXED&pt=1&slot=1",
+   "source": "관심:드롱기 ECAM22.110.B",
+   "danawa_pcode": "4808917",
+   "model": "ECAM22.110.B",
+   "checked_at": "2026-12-04T20:17+09:00"
   },
   {
    "id": "9725502428",
@@ -116,48 +120,6 @@
    "danawa_pcode": "123436549",
    "model": "AS156HWWC",
    "checked_at": "2026-12-04T16:50+09:00"
-  },
-  {
-   "id": "9832816694",
-   "name": "(쿠쿠 정품 ) 쿠쿠 교체용 내솥+패킹 - 쿠쿠 CRP-DHPNL0615FGW 내솥+패킹 (부속품) CRI-HSP0610H 쿠쿠 6인용 내솥+패킹, 1개, 단품 교체용 내솥+패킹세트",
-   "price": 165000,
-   "rocket": false,
-   "free_ship": false,
-   "category": "주방용품",
-   "image": "https://ads-partners.coupang.com/image1/X5brDfAKf4dAG_kpX-MfmNCvh1-LMdfeZMyURRykIXqyfdi2i7Ifz99vVyXJSqDqfYxfcXJQXOEMEu_9ipVYfMwMFx5rpJ8OlEXu1g0hGRD4L1hfTLxEF2IUKyMXd2ShFdcbHYa_ASeAsZRRuVErGXxbWoGOjN8k2KHZa2I-HuXdYtiSL4z8MqUQAHtonDj496yc5xI5BwKXNEBMUhOutCchff76Nmhs2wKKyNz3J0oCtZJFLXyp3N7s7NJ5AWxvFxvKi9xlhA1xc64MnlPzi60Nuttx-2nS1v5ii24cS5MRSqAsp9slusYQYVOy6O2efEnz34KxvS52DMwG3ezi2swWfegoaYl3Ve6n83g73pZUUYe2cC01aDhZVtlGlpvhIKjZT46RKvmuR6hOgAw--4eTF3GSai_Bj9VQ6IGfJGysmeOKluQe3UhQDVXH8dt_XFZsJtluPA6PAuAy3fNJ_UlH6_tDlQR7CjgUznhavWBB0Zj2qyqD_IQFHhQY9Jbdk4MWcGC5hD6qKdaHWJ9TMO263EuSTlawEWQWcxIq0tai",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9832816694&itemId=29451859553&vendorItemId=96361063299&traceid=V0-153-e77e7ca7dce7a23e&clickBeacon=78d14f20-ef63-11f1-81bf-594d434f219a%7E3&requestid=20261204064953232048176962&token=31850C%7CMIXED&pt=1&slot=1",
-   "source": "관심:쿠쿠 CRP-DHPNL0615FGW",
-   "danawa_pcode": "106221236",
-   "model": "CRP-DHPNL0615FGW",
-   "checked_at": "2026-12-04T06:50+09:00"
-  },
-  {
-   "id": "9833101883",
-   "name": "쿠쿠 IH 전기압력밥솥 6인용 CRP-DHPNL0615FGG 어반그레이",
-   "price": 236900,
-   "rocket": false,
-   "free_ship": true,
-   "category": "가전디지털",
-   "image": "https://ads-partners.coupang.com/image1/d8sGCOhSuwcdfU-pd7wSqFBf32NiNbrDQcvT8gup59XZWcSvrk9yTTT6mecMB-vT1xJ9-WwGpLLA1tqd8UxBlaw9K2a2qgKN8kzt7-oLSNojwyO-Hgw__DPvdvRvLd6ShsFMkCVc4_0qUTt4peh7afVaAAfXcjSw9qCfroSCd1nuipBNIgp0Rhd_lIeXt9vH6rUTpW3E6PmTDuPLw7anMk75uq5U3ILbx8roSi7J2xHz08sa2WMMBaH8PMz_-zNQymOl2a0ZQNOcgOXE1-17LXKDrgG5s5GtvoZWEMTPNyHNaSTsglAIHZNgzmynsiGczo4EdpXuLqFXK5bqTliRqC8nxO_Bx505ibHnOwRXRQjiIu3TGTV32BQVRB7-ssjPw9yaMOkDqFiwgfbjpvQuBJaktLe6wLe-9dKLrTr_V-ub_Ewr8RHS60AN7M4p68E1ZAgEabS4GVg8xZW-kkspGnarJuV6i6jAtDOdQvz0ZJ9cXcYWFJYMi9OMQqokHi0dX34lfXiiEHddPC2lOTBGzlxopcaVHhotyF6E_SF38ALxeoeFO_yjEGYvZGJK",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9833101883&itemId=29452703092&vendorItemId=96361876278&traceid=V0-153-3673ca8076231ec3&requestid=20261204064955936259186917&token=31850C%7CMIXED&pt=0&slot=1",
-   "source": "관심:쿠쿠 CRP-DHPNL0615FGG",
-   "danawa_pcode": "123682936",
-   "model": "CRP-DHPNL0615FGG",
-   "checked_at": "2026-12-04T06:50+09:00"
-  },
-  {
-   "id": "7263933189",
-   "name": "6인용_IH트윈프레셔 마스터쉐프 CRP-LHTR0610FW/FD",
-   "price": 378000,
-   "rocket": false,
-   "free_ship": true,
-   "category": "가전디지털",
-   "image": "https://ads-partners.coupang.com/image1/9MK1gLwxp34_2cct9M_BYY7kWXk2VJWJ-zMmOYGcVoP8nelwCsdii7hUDiU8GLY41BPX_M7vKRUNC1kU5jrNr_sojM87HHA0KmRFSQ-AsTMMdwBKFsV_rAY1rv3GFjkjtQUhwX-OWbh1hgoWnuFCPy_ZFAebWibXIFflwZSLTht308JaobzT-GQNxWIWQ_kHBY4UcuVdaff4-1rOzv1Tsjaqj4u9nRrHO5ZzjXH2GrdKA176pSnHnpdc1o1DrdAmZz9L_UFeZIKH9QjKcV7dI_QBquySME0QvDlyWFXzQuagvGoxjCYTllqTkkqpr_7FAmm1QArzIzU4w--RZYgtUHqILEBXLEL1o6R7wYu_kvpbtKWndBSGiQ2crqqOk0jQOSRgNWRJMwjySZttvrPC7WYzB8yIuebBtSn5vlQ4QHuctvfheiowud4SizhEhHDL4WbkxC297iGlHuscOitgoZKq7T_7vQOenNsB8qMHA4Zw3oCuS9Wz2PCnWHT9ZHLnPAXo3q00yuUyxjHljvXgU1JalxGCslDvNXtcqSrBLCCu5q4vnHPKq4Ditku4",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=7263933189&itemId=18508827199&vendorItemId=85719267664&traceid=V0-153-e00c5c8d03b7b4cc&requestid=20261204064958582094241154&token=31850C%7CMIXED&pt=0&slot=3",
-   "source": "관심:쿠쿠 CRP-LHTR0610FW",
-   "danawa_pcode": "9401703",
-   "model": "CRP-LHTR0610FW",
-   "checked_at": "2026-12-04T06:50+09:00"
   }
  ]
 }
