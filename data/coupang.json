@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-06T12:30+09:00",
+ "collected_at": "2026-12-06T16:22+09:00",
  "items": [
   {
    "id": "9715279193",
@@ -8,22 +8,74 @@
    "rocket": true,
    "free_ship": false,
    "category": "가전디지털",
-   "image": "https://thumbnail4.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/227675110151544-528679e7-9bb6-43be-812e-d37b0c7ecad0.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9715279193&itemId=29070274457&vendorItemId=95996479277&traceid=V0-143-3c739c3c47946ca1&pt=0&slot=15",
+   "image": "https://thumbnail12.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/227675110151544-528679e7-9bb6-43be-812e-d37b0c7ecad0.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9715279193&itemId=29070274457&vendorItemId=95996479277&traceid=V0-143-3c739c3c47946ca1&pt=0&slot=7",
    "source": "골드박스",
-   "checked_at": "2026-12-06T12:30+09:00"
+   "checked_at": "2026-12-06T16:22+09:00"
   },
   {
-   "id": "9705878770",
-   "name": "바디프랜드 아제라로봇 안마의자 + 러그 세트 방문설치",
-   "price": 1849700,
+   "id": "155874481",
+   "name": "글라스락 퍼플에디션 밀폐용기 10종 선물세트",
+   "price": 52900,
+   "rocket": true,
+   "free_ship": false,
+   "category": "주방용품",
+   "image": "https://thumbnail1.coupangcdn.com/thumbnails/remote/512x512ex/image/1025_amir_coupang_oct_80k/4320/6af1ede24b9e6d9169d71a37ccb47d18d7cdfc2ec5e7bfc45a541c015d8e.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=155874481&itemId=448705753&vendorItemId=4112534855&traceid=V0-143-fd6ce46f8680cdf2&pt=0&slot=14",
+   "source": "골드박스",
+   "checked_at": "2026-12-06T16:22+09:00"
+  },
+  {
+   "id": "9101819843",
+   "name": "동서가구 테라 천연면피가죽 4인용 소파 방문설치",
+   "price": 660000,
    "rocket": true,
    "free_ship": true,
-   "category": "가전디지털",
-   "image": "https://t5c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/96575445709132-554037b1-f74a-42d6-8ec7-51a080e7c2bf.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9705878770&itemId=29037095294&vendorItemId=95964403979&traceid=V0-143-4e7fa1e102d4465d&pt=0&slot=16",
+   "category": "가구/홈인테리어",
+   "image": "https://thumbnail3.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/1045507053601042-d6cc12dd-391f-4d68-93b9-1c146745429a.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9101819843&itemId=26756902845&vendorItemId=93727848516&traceid=V0-143-3ea47370a66387ef&pt=0&slot=18",
    "source": "골드박스",
-   "checked_at": "2026-12-06T12:30+09:00"
+   "checked_at": "2026-12-06T16:22+09:00"
+  },
+  {
+   "id": "9192830453",
+   "name": "라비킷 유아용 라이너 루프트 필로우 두상베개",
+   "price": 49800,
+   "rocket": true,
+   "free_ship": false,
+   "category": "출산/유아",
+   "image": "https://thumbnail15.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/109865043070161-a7b3ca47-e993-4d20-bdb4-a49cc99c953a.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9192830453&itemId=25558667201&vendorItemId=92550005210&traceid=V0-143-fad8ec706005c20e&pt=0&slot=25",
+   "source": "골드박스",
+   "checked_at": "2026-12-06T16:22+09:00"
+  },
+  {
+   "id": "9725502428",
+   "name": "온세상 [셀러허브][쿠쿠] 쿠쿠 본사직영 CRP-CHP1010FD 10인용 IH전기압력 밥솥 (S38284976)",
+   "price": 410000,
+   "rocket": false,
+   "free_ship": true,
+   "category": "주방용품",
+   "image": "https://ads-partners.coupang.com/image1/HsVuDi1_4grINylXHu2u9O-ypSobDIOJ512j1Hs2de3IDulyCO8ZmtYkd_2FjbELDYvluo-OSoL3UM1RFqlK-EDZP_5q65evxNJQuBxtnx5X6KR3g6tjV7Tdq_KVO1EIIfXKE0df9k8iNrDbp7eIKQIMVNodNQTIfKbV2WMYAu5gjWI-33Pf6vGruZg0PoGF6ku9L8RMaZEI5LA8AtEDckluDpnum-qm7fohCXLrgQwCoiQU_v9XJ3_HHz0ATfX_Rt3h9iJfIz5ayMtE5yGUcqafGsyq60c_Ph4I7mvl7DPBKV5c_Ir_2Zx1XeUrGCEDjb9foCNkTNknUR77XENHeTl3fVNk3eIr2RpWp-iJIl6_vTITz4LHD4WzxJrgqniNBR6hFMDLtc8zMhw-nKK3DD_jFWUO3pKEo5YtenmSjQS65iZiU9Sjh1BfhZlz0iF-6gxQgXjTW355O_bcytXJrls5vtGKLQWp-NscNIeblEZRo5vMnJC0M93q03hXSCKxNAnthh1QUyXHOdxuXXhLtrcz5Rug3c2KMgtTrXND2-F4b-ANSJsu66r46h_TUg==",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9725502428&itemId=29103740339&vendorItemId=96213684528&traceid=V0-153-07db07b135d6093a&requestid=20261206162153985042543919&token=31850C%7CMIXED&pt=0&slot=3",
+   "source": "관심:쿠쿠 CRP-CHP1010FD",
+   "danawa_pcode": "7280086",
+   "model": "CRP-CHP1010FD",
+   "checked_at": "2026-12-06T16:22+09:00"
+  },
+  {
+   "id": "8690572432",
+   "name": "LG전자 LG퓨리케어 AS305DWWA 무빙휠 포함 25년최신형",
+   "price": 849000,
+   "rocket": false,
+   "free_ship": true,
+   "category": "가전디지털",
+   "image": "https://ads-partners.coupang.com/image1/H3FX8ByGzpRWSl_VH2lHhMjxQWlBrifQ8t3q-Vhmo9qP0thszSEwWpR0jFLBF9a_aOciEY1uC7C9CcXiTnGdaq7BX0cbUcmQUcyEiKlpTHfvWv-6KLp6X4ZF4xnExsmPfcEpglvqQ8ZJpW_p1oaGxILyQbbDDnt2P_Uc7NqCnurM0IvAUy-f-qAl_wLZi41Xp0uLi2Eso2sBOaa9ayIh4KS8r32Yx0AZ8PFVkYEJFgL16URh-vB1qf5YLKCH1aiVv-1lRKKUHz11-B43n1TBrOLvYCAbA_ZxLYmVNnbo8Ppjfaq9l0rr8X5htNYviLHi2PexAt2_OevLa83ii7SUZcQ3CGPLVjuro_l6SHEvV7KMStaYAevXCsOacmr26XYtCCVaLbw-cyCafsJEuPscjK5DpV41xqf3R1RkUh__W3bpZGq3JB-WWulRvjzn50uI7gY__X1MWd2X7q4myxKx4wvtx0rv3A_Qd7XuZueTZvqv9vHtUdHRZLTDUkd55eyANrfj9vDr6V7Yir00GAglhDocjo9b40gs5vlHMmmlOb_oKq3QJnl3QIw6",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=8690572432&itemId=25231696967&vendorItemId=96176576459&traceid=V0-153-1a2ecfda08a9fcb6&requestid=20261206162156381284584446&token=31850C%7CGM&pt=0&slot=1",
+   "source": "관심:LG 퓨리케어 AS305DWWA",
+   "danawa_pcode": "123436513",
+   "model": "AS305DWWA",
+   "checked_at": "2026-12-06T16:22+09:00"
   },
   {
    "id": "9809129524",
@@ -150,62 +202,6 @@
    "danawa_pcode": "123670007",
    "model": "CRP-DHASNL0615FGW",
    "checked_at": "2026-12-06T08:13+09:00"
-  },
-  {
-   "id": "9309807812",
-   "name": "삼성전자 갤럭시 버즈4 프로, SM-R640N, 화이트",
-   "price": 302900,
-   "rocket": true,
-   "free_ship": false,
-   "category": "가전디지털",
-   "image": "https://ads-partners.coupang.com/image1/6pWuJ-yOOMvUWnuh6o0kBOWe2i1JuQ7gIlgQqulN6vkcvbaZOClFPUXq1w4OryoizD1iNBQugcmw6nnNUrD8DJF9FLhnlvCNArw070AqtM8ciyWjE5CF5VAW4FUc-VXB9BTrT1IcVNYlvuqY7jZ_W9yDFvmQyDBebJ7HZNZokcCI1nv53KgR6bc1hmoA2MIBfqGkRbfVWutyhd8cyIXAFukSI0l0stDotvz_Rx4cEuCA883B0DfNR0QapuOMQg9Od_KA5eMgepXEtFaQJb5MmLTpLVm0UF4Hc8cFhcUN5A1AkKkjCdKRoANck9odAB63R-_4ihCTZtdiknYxt7kalmTx_QYwOQz4co8UIi20Ztt3z8DJ2fngt-3HH0bgjll7NTlcZ4ocZuCCFFYy20Wx7PtHhKiJe1KeU-jiJuKQ5Lwowdnn2QSGW2-w-hukSTY-cy-QCrsynW3WpAexuKsx21vvnabyXvbInEZlPgVFVKk-5MXEfLpJJF5Aw6nvDgugrX8bMjFpjF_yX4dV7yXwFkc=",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9309807812&itemId=27585107819&vendorItemId=94548723286&traceid=V0-153-17dcec4c46f95bca&clickBeacon=6695f970-f0ce-11f1-b7d7-d64f38626b6c%7E3&requestid=20261206020749934040587042&token=31850C%7CMIXED&pt=1&slot=1",
-   "source": "관심:갤럭시 버즈4 프로 SM-R640",
-   "danawa_pcode": "106702589",
-   "model": "SM-R640",
-   "checked_at": "2026-12-06T02:07+09:00"
-  },
-  {
-   "id": "9724226088",
-   "name": "삼성 갤럭시 버즈4프로 무선 블루투스 이어폰 노이즈캔슬링 SM-R640",
-   "price": 359000,
-   "rocket": false,
-   "free_ship": true,
-   "category": "가전디지털",
-   "image": "https://ads-partners.coupang.com/image1/1xFaOAqBwI8YUirc188fYxAOAcz71XAkl4A-eYyCYCBpUCUieNaWZxTMNIoFStksLWQFgknaZWxkjKrdH9-KI_w9Z_I7epg5itPXa7RC7OU7r2ugaQBqP02I3aYEKdjoMM-qJTchSfqiBREfUrqJMPKXXegnUmNrzmSgFfaVVCmFFwC3DeuTPv7aEp72ahdJwt3TxGt9kh1OVF1lkj4gsWI7tmRQk3Vk-T7Wmq7KMDWKoEl9c26QQW3lneOgGmGgYLhRfMeNeBcC_tXXCKkOWYbTO1dzr8m1M-hay4y2VVdG7HMQako9-JB8b510jyL1GgonZe8x3jkWb3aS69d0EbdwSyXz2MuZbpj4CFt2VlwppijpADasTNr5ShfxQRlKdk2nVMvOA3Mp6LWOGyrIlfsoauTF6Cm3kS5D00-tQOdRtoz7cTK4wtxk5XPcwnIhPbiDj5aoa1XQeznibKuC1bJWgiiwk8rXDl7DVpw1hh2-Wg6b9nAHVLtCsqcApOo_i55Q5NI2GbaaDxThfzj56Swa7LkP9ienH67i0eIt978Ds22pM56KP_mHmWGV",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9724226088&itemId=29100140933&vendorItemId=96025340372&traceid=V0-153-6c8c7934ad4b3c3f&requestid=20261206020749934040587042&token=31850C%7CMIXED&pt=0&slot=3",
-   "source": "관심:갤럭시 버즈4 프로 SM-R640",
-   "danawa_pcode": "106702589",
-   "model": "SM-R640",
-   "checked_at": "2026-12-06T02:07+09:00"
-  },
-  {
-   "id": "9513688344",
-   "name": "삼성 갤럭시 버즈4 SM-R540 이어버드 오른쪽(R) 낱개 단품 (새상품), 블랙, SM-R540(R)",
-   "price": 87180,
-   "rocket": false,
-   "free_ship": false,
-   "category": "가전디지털",
-   "image": "https://ads-partners.coupang.com/image1/j-QrKaa3PWalTI-Xj9RjKjbR4a3hQY0efUawt69GRSi-sJ_acqHk9qZoXytkXjv95GcrmP2JBVKyAjh3wbL54THBWw66FOvZ5fyWhdTOSytNO0NICEv9iJ1kT_q555vw8ct0wkXoA9EAd1McMwoMirwtpivLEqOnK_A3rVJ-868xOYgv6bN84Gh5PNswz8v5geR1YeZ3kDObHOb5mQpOkgDe3kXEQNcEQLmdWaL65GBchxAbEetlR1wjnQYQlEqAFIeSxK4QWD3twDctZmuG5wRCfho1igDmR3Mdza-0EJ1eWgTfQ4NM1e2M3VspPl-etDvhS5dcaUpqKo9Ty04jIWfDb-2_u_SR2kDYoTEO8U3AUtGSWn8n1vJ0XxK4RrFACtJBlT89mfBRp8tjd3U9fVZZF9XLqvArxVjp0T7fVcRYMjeDSrnnn6yZFn61u1HnZQQIb8DoO6PdNopID1IrpP54y1X_OVvs_maKqQEU_mHUhe7U4eQKoxGtZjP3L_DCkhOChXejQ7-XY9PK3MdyqwurZZLks19SHvWfLRx7v30h91TVz6KNlj2F1pFf-j3cA5ldrhCT-oKfvRZz5ZC6ccWXEH5VERI8rtUhmsY=",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9513688344&itemId=28352758449&vendorItemId=95645398762&traceid=V0-153-56a1201866e35123&clickBeacon=67f58970-f0ce-11f1-8444-0dc9213fbfba%7E3&requestid=20261206020752285280977082&token=31850C%7CMIXED&pt=1&slot=1",
-   "source": "관심:갤럭시 버즈4 SM-R540",
-   "danawa_pcode": "106702613",
-   "model": "SM-R540",
-   "checked_at": "2026-12-06T02:07+09:00"
-  },
-  {
-   "id": "9678600905",
-   "name": "삼성전자 갤럭시 버즈4 SM-R540 충전케이스 충전기 본체 단품 (새상품), 화이트, 버즈4 충전케이스",
-   "price": 73850,
-   "rocket": false,
-   "free_ship": false,
-   "category": "가전디지털",
-   "image": "https://ads-partners.coupang.com/image1/gc_UcY1pnub1KZ-ugYFRyBl56pr335ums795otd7H0QtE6kXRgOUyJy09GnfR_4Br3K7004cZyluZ07eGCUDzZKWGumOrUFPNpum7xIdikQifo5_K4taAxdMgclB4cYuW1UM87F2h-67UgQfP9ubi4V50yMbWg2PbiDWusVVl4iIsuk5Hhr6KRLbFOJoDOlqZNFCUOOlVTRxNfsVEWS2Pz0jvuZj4bV6MU1hNrkTrw2ujMJ-v3owaL6HIEb6uP6c3De6QS4DYNlgys3HpLRH41XoTifFH_lBTAMBe8saYA-sxnLzJ3D5gHt-F3xXwwgT1SF1v7b2UnsB6NbKLutk0C6mwIJLJmYAdPEDEnmrxs-7XrTOY4tGcsNlOMdRDGTsiX3GSInPNYxJ97_uoAhzs_wRkDFc3leMxXthgT4_dxT-WCoq-Y9b33s79b0ChC-umg5CYF99C8kcWL_c5O2w596EpdO1jnEjIbEfNyAqHVoU5-5Ucia_X2qcuLFxpAlcFHWrWGjsrVwbyvVXa4GbU4epHAWqLHkmN4XPsCBuvsyYDVcchH9w_4ZAMmEwCxpJ3Xc8vDio-HLUjWwA19N9icqZtx3FBdtk2Kc3",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9678600905&itemId=28941066211&vendorItemId=95812694155&traceid=V0-153-ef098b690b4701a0&clickBeacon=67f58970-f0ce-11f1-b5fe-174c3c2b2b7a%7E3&requestid=20261206020752285280977082&token=31850C%7CMIXED&pt=1&slot=2",
-   "source": "관심:갤럭시 버즈4 SM-R540",
-   "danawa_pcode": "106702613",
-   "model": "SM-R540",
-   "checked_at": "2026-12-06T02:07+09:00"
   }
  ]
 }
