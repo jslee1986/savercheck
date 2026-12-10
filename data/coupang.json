@@ -1,55 +1,91 @@
 {
- "collected_at": "2026-12-10T05:43+09:00",
+ "collected_at": "2026-12-10T18:29+09:00",
  "items": [
   {
-   "id": "9616110980",
-   "name": "샤오미 Xiaomi 레드미 스마트워치 6",
-   "price": 139800,
+   "id": "166996432",
+   "name": "곰곰 2026년산 햅쌀 소중한 우리쌀 상등급",
+   "price": 66990,
+   "rocket": true,
+   "free_ship": false,
+   "category": "식품",
+   "image": "https://t4a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/7199156280747958-a98eedba-5969-4c4a-abf0-febde51cc366.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=166996432&itemId=478240947&vendorItemId=4200250120&traceid=V0-143-4780f947d89830ac&pt=0&slot=1",
+   "source": "골드박스",
+   "checked_at": "2026-12-10T18:29+09:00"
+  },
+  {
+   "id": "7119749377",
+   "name": "다우니 퍼퓸 쥬얼 에메랄드 브리즈 향기부스터",
+   "price": 31600,
+   "rocket": true,
+   "free_ship": false,
+   "category": "생활용품",
+   "image": "https://t4c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/179849008416978-bc0d9511-501c-4463-8916-8eb40cc00b54.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=7119749377&itemId=26197039473&vendorItemId=3314558612&traceid=V0-143-066dbe0113bf7f33&pt=0&slot=2",
+   "source": "골드박스",
+   "checked_at": "2026-12-10T18:29+09:00"
+  },
+  {
+   "id": "8174327606",
+   "name": "벨킨 부스트업 프로 Qi2 15W 3in1 마그네틱 무선 충전 스탠드 WIZ023kr",
+   "price": 128000,
    "rocket": true,
    "free_ship": false,
    "category": "가전디지털",
-   "image": "https://thumbnail1.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/06/23/11/5/c0342796-cfaa-4566-85a4-463250384fff.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9616110980&itemId=28712578960&vendorItemId=95653309497&traceid=V0-143-d80060809e243ef2&pt=0&slot=7",
+   "image": "https://t3c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2024/06/18/14/6/02dbcf8e-8f1a-498c-b985-0920bb245ded.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=8174327606&itemId=23357762233&vendorItemId=90388311971&traceid=V0-143-bfaf38a7e1863a0d&pt=0&slot=4",
    "source": "골드박스",
-   "checked_at": "2026-12-10T05:43+09:00"
+   "checked_at": "2026-12-10T18:29+09:00"
   },
   {
-   "id": "7432058995",
-   "name": "동서가구 베르디 아쿠아텍스 패브릭 3인용 소파 방문설치",
-   "price": 270000,
+   "id": "9208915004",
+   "name": "그린모먼트랩 목주름 케어 경추베개 울플렉스 양모 필로우",
+   "price": 45900,
    "rocket": true,
-   "free_ship": true,
+   "free_ship": false,
    "category": "가구/홈인테리어",
-   "image": "https://thumbnail11.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/2fee/92334e5b78027c3ae6b1a03fda8b2140e6b646db387ab889560a1ae45b22.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=7432058995&itemId=19305327260&vendorItemId=88836951266&traceid=V0-143-6407e42177eb244f&pt=0&slot=8",
+   "image": "https://thumbnail9.coupangcdn.com/thumbnails/remote/512x512ex/image/rs_quotation_api/sstaklzx/05e6276782d64050a1141072da1306b2.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9208915004&itemId=27200200092&vendorItemId=94167621994&traceid=V0-143-96058429d654d8d1&pt=0&slot=8",
    "source": "골드박스",
-   "checked_at": "2026-12-10T05:43+09:00"
+   "checked_at": "2026-12-10T18:29+09:00"
   },
   {
-   "id": "8969254784",
-   "name": "필립스 2200 전자동 에스프레소 커피머신 세트",
-   "price": 335020,
+   "id": "9476453580",
+   "name": "모던홈 대용량 철제 시스템 드레스룸 행거",
+   "price": 56260,
+   "rocket": true,
+   "free_ship": false,
+   "category": "가구/홈인테리어",
+   "image": "https://thumbnail12.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/cddf/ab7b441cc243ce63e80dc41edf579e608055c2c0753ae6ffe9b62ae3a05c.png",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9476453580&itemId=28210816978&vendorItemId=95164878257&traceid=V0-143-1bd2d0dee57099ae&pt=0&slot=17",
+   "source": "골드박스",
+   "checked_at": "2026-12-10T18:29+09:00"
+  },
+  {
+   "id": "8903762328",
+   "name": "코닥 미니 3 레트로 포토프린터 사진인화기, 카트리지 38p",
+   "price": 149000,
    "rocket": true,
    "free_ship": false,
    "category": "가전디지털",
-   "image": "https://t2a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/85059446363139-b2cb30b5-6596-4c46-9185-0cbac9af561a.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=8969254784&itemId=26249350149&vendorItemId=93227894892&traceid=V0-143-1b860e105ce72263&pt=0&slot=17",
+   "image": "https://thumbnail10.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/206618063533138-a25d9377-e2bf-4bd1-a3f1-5109790b0d24.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=8903762328&itemId=26001881725&vendorItemId=92984035659&traceid=V0-143-f5eb927a2128c50e&pt=0&slot=20",
    "source": "골드박스",
-   "checked_at": "2026-12-10T05:43+09:00"
+   "checked_at": "2026-12-10T18:29+09:00"
   },
   {
-   "id": "9452921570",
-   "name": "드롱기 디나미카 터치패널 에스프레소 전자동 커피머신 KRECAM350.15.B, 블랙, KRECAM350.15.B",
-   "price": 679000,
+   "id": "7855749856",
+   "name": "풀무원건강생활 스팀쿡 마스터 플러스 듀얼스팀 오븐 20L, AV20F11WG, 소이코튼",
+   "price": 329000,
    "rocket": true,
    "free_ship": false,
    "category": "가전디지털",
-   "image": "https://ads-partners.coupang.com/image1/muFhGVNXOHdy_7hLmjN3reUOUPzw4yQC6WamXBsa9pgMTqf6y9yiquLN8cLDRsW1KB0JcxMvw0HVYX77IW1p1fTkmKEBmfutdH7CUWHB3dDqPfMHwtAkLcrCtIPjI3X0gy5-ypCZhcdQ-DtKyymZWvOTAJk2btuXpc0NGrzwru6y53Q5FvHQ2nu7rALWu7Rh5mscTTsW63N1-vxx4nf3frLrq16c8ZBqtaJOm73LLNIMQROnRZsRz1bcu26vZdgX-_TSdfUBPVRKVBvx5EYTQEoSmklvy7GvMWBieq7kTw4Ji4nCjUVSkg72vhGKPPHX4YXsfuxii1Z-vNwmK7Bn3iBv8UYVVzgWlTPdpliPaouiRu_jzgDp3Fum9IaiZeDXSDoSmfWu-6iSVw3JkGDfydg_CpZj_3X_leUlrepJl_2P5PwbZGcy1UShOEMfYzTzgtNmAhulik1yx24-R1SO4ZsMa_SYXmfxijCV7aEvJtjYgIXHOIsazwIS5YiW-YfnIwFkC7jf_5mTOE9y9jSAuxF_JAOr3iBhoVqCgzHSQJp7-hHWb0SUg86nU_xHsd7d_JjK0YiLuEyL_SQtYLmuQURjs1oj",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9452921570&itemId=28122882511&vendorItemId=95078659113&traceid=V0-153-61ea12d74227e1bb&clickBeacon=29bb5400-f411-11f1-bb56-baa8fff6f3ee%7E3&requestid=20261210054317575140405423&token=31850C%7CMIXED&pt=1&slot=1",
-   "source": "관심:드롱기 ECAM350.15.B",
-   "danawa_pcode": "18155051",
-   "model": "ECAM350.15.B",
-   "checked_at": "2026-12-10T05:43+09:00"
+   "image": "https://ads-partners.coupang.com/image1/f8uHKnXuCWuAq8-Cf0EV36XYTX_SAYDhrPBgN3RyY-Anhmpgt5VryJZbsEJvXgiQI8lYccVySDwLiUI0lucibjOsvpItfhnXikzn9pZVzGJVeCWrvflvxLG0EKFoCzyyijMwhZWTI6KuxY1-qpGCAR__kh0_XNAVn6LzovXfPZqSeCsyEBF6w0n8QVwRe6jL38D3HocLtxtYQ-EMX-B7ND1uqgGLOJ5R3FP-s3KtWz5zraFzf9xZ_FHaxXJJu7fDxavd5oUf3qmYbz4yiGqibeBErI3-CK-Rjdu2Du8qzUEGv6UHu7dwuY_Rj2drnxReaT1ICZ4htAf3CY__ZCe5pXnsDzr8T97YQiENvX-KVzjE4vjxDf26_Sozz9WR7Zvuy8sQarHuO_cA7OGGw4OaQ0ux7OjH_eSj5qx42z0iO1YEGWDh8t1zr0t81GxTBj82Ozc4bROYrl6IEejf7uitaKXnxZ69nnFL292w3BkavzHrxpV8tx4L2DdQyZAMJHstkRmMwsY6VFOyT72A3dYDzzk=",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=7855749856&itemId=27937040994&vendorItemId=94895379358&traceid=V0-153-8dc8929a01f7e6ee&clickBeacon=3fbf9c00-f47c-11f1-a23b-da10bc60ee76%7E3&requestid=20261210182950712258182877&token=31850C%7CMIXED&pt=1&slot=1",
+   "source": "관심:스팀쿡 AV20F11",
+   "danawa_pcode": "108365732",
+   "model": "AV20F11",
+   "checked_at": "2026-12-10T18:29+09:00"
   }
  ]
 }
