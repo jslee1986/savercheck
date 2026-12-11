@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-11T12:21+09:00",
+ "collected_at": "2026-12-11T20:47+09:00",
  "items": [
   {
    "id": "8886184297",
@@ -8,22 +8,10 @@
    "rocket": true,
    "free_ship": false,
    "category": "가구/홈인테리어",
-   "image": "https://thumbnail7.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/646c/1286cb195be631c9625ea80a993741a5d505aeb3cc5ad983b7e8c4562151.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=8886184297&itemId=27069080103&vendorItemId=96274081308&traceid=V0-143-f77499c1bf821bfb&pt=0&slot=4",
+   "image": "https://thumbnail2.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/646c/1286cb195be631c9625ea80a993741a5d505aeb3cc5ad983b7e8c4562151.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=8886184297&itemId=27069080103&vendorItemId=96274081308&traceid=V0-143-f77499c1bf821bfb&pt=0&slot=5",
    "source": "골드박스",
-   "checked_at": "2026-12-11T12:21+09:00"
-  },
-  {
-   "id": "8402762173",
-   "name": "센트룸 실버 우먼 50+ 멀티비타민",
-   "price": 35300,
-   "rocket": false,
-   "free_ship": false,
-   "category": "식품",
-   "image": "https://thumbnail5.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/ed20/c20e687c079867f0004d1a4a011a1c247ee563a99f52f09c003908856176.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=8402762173&itemId=23753264960&vendorItemId=95520821326&traceid=V0-143-c5ccb8c303307b1d&pt=0&slot=7",
-   "source": "골드박스",
-   "checked_at": "2026-12-11T12:21+09:00"
+   "checked_at": "2026-12-11T20:47+09:00"
   },
   {
    "id": "9811281630",
@@ -32,22 +20,22 @@
    "rocket": true,
    "free_ship": false,
    "category": "패션의류",
-   "image": "https://t5c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/11/09/9/6/2283e9f7-63db-46a0-9104-8f2939000b0b.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9811281630&itemId=29382736733&vendorItemId=96294399967&traceid=V0-143-5ed8e6185afa223e&pt=0&slot=11",
+   "image": "https://thumbnail1.coupangcdn.com/thumbnails/remote/512x512ex/image/rs_quotation_api/anzg4xlt/d859052b36fb440580f264c521f8b919.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9811281630&itemId=29382736738&vendorItemId=96294399974&traceid=V0-143-5ed8e6185afa223e&pt=0&slot=7",
    "source": "골드박스",
-   "checked_at": "2026-12-11T12:21+09:00"
+   "checked_at": "2026-12-11T20:47+09:00"
   },
   {
-   "id": "9307525549",
-   "name": "에스티컴퓨터 2026 게임용 조립PC 코어i5 인텔 14세대 지포스 RTX 5060 Ti",
-   "price": 1702060,
-   "rocket": true,
+   "id": "8402643287",
+   "name": "헬시오리진스 피크노제놀 100mg 베지 캡슐",
+   "price": 54900,
+   "rocket": false,
    "free_ship": false,
-   "category": "가전디지털",
-   "image": "https://thumbnail7.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/11/02/11/1/9b09b074-1d87-4597-9963-dd1aef44c03f.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9307525549&itemId=29349875260&vendorItemId=96263099490&traceid=V0-143-c7082fd8c42b82cc&pt=0&slot=12",
+   "category": "식품",
+   "image": "https://t4c.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/20a2/ce0019b326f4985f9e063ecca8caa85234fb407d93378a041cafddd0c9ac.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=8402643287&itemId=13419508302&vendorItemId=3087909992&traceid=V0-143-54459bfd86a273bd&pt=0&slot=14",
    "source": "골드박스",
-   "checked_at": "2026-12-11T12:21+09:00"
+   "checked_at": "2026-12-11T20:47+09:00"
   },
   {
    "id": "9138590394",
@@ -56,22 +44,62 @@
    "rocket": true,
    "free_ship": false,
    "category": "가전디지털",
-   "image": "https://t5c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2025/10/27/16/6/19916c9f-e823-406c-a59d-3f4bf168ac79.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9138590394&itemId=26899253659&vendorItemId=93917217358&traceid=V0-143-41180cf69e85c306&pt=0&slot=19",
+   "image": "https://t1a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2025/10/27/16/6/19916c9f-e823-406c-a59d-3f4bf168ac79.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9138590394&itemId=26899253659&vendorItemId=93917217358&traceid=V0-143-41180cf69e85c306&pt=0&slot=15",
    "source": "골드박스",
-   "checked_at": "2026-12-11T12:21+09:00"
+   "checked_at": "2026-12-11T20:47+09:00"
   },
   {
-   "id": "9470218743",
-   "name": "프리스키 고양이 퓨리나 파티믹스 오리지날 대용량 스낵 간식",
-   "price": 67980,
+   "id": "5391887777",
+   "name": "알텐바흐 인덕션 헥사 통5중 스텐 프라이팬",
+   "price": 38000,
+   "rocket": true,
+   "free_ship": false,
+   "category": "주방용품",
+   "image": "https://thumbnail4.coupangcdn.com/thumbnails/remote/512x512ex/image/1025_amir_coupang_oct_80k/7be5/8b6eee1da3a3375199bfda97eb139d177d505c806e1ea1d1414cc7fe2d5b.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=5391887777&itemId=8043971585&vendorItemId=75332578565&traceid=V0-143-e4fccfe841e56531&pt=0&slot=21",
+   "source": "골드박스",
+   "checked_at": "2026-12-11T20:47+09:00"
+  },
+  {
+   "id": "7278837071",
+   "name": "페츠모아 냄새잡는 요술 배변패드 엣지 레몬향",
+   "price": 55500,
    "rocket": true,
    "free_ship": false,
    "category": "반려/애완용품",
-   "image": "https://thumbnail5.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/0ac2dad7-dbca-469b-ab3d-333343fa59d610345430570539465023.png",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9470218743&itemId=28194251940&vendorItemId=95148679801&traceid=V0-143-71233cc88ab8dcd3&pt=0&slot=22",
+   "image": "https://thumbnail6.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/13977558268929-ccb1dcf2-330d-4552-bd11-b9e734e6dfdf.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=7278837071&itemId=27839740031&vendorItemId=83069084279&traceid=V0-143-3633a1f072fe2e73&pt=0&slot=25",
    "source": "골드박스",
-   "checked_at": "2026-12-11T12:21+09:00"
+   "checked_at": "2026-12-11T20:47+09:00"
+  },
+  {
+   "id": "9072150510",
+   "name": "실시간통역 우애스크 익스펜션 에어팟4 번역기 (MXP63KH/A) AI 동시통역 이어폰",
+   "price": 262200,
+   "rocket": false,
+   "free_ship": true,
+   "category": "가전디지털",
+   "image": "https://ads-partners.coupang.com/image1/wVu_EEZTLY15FYMVwWZyYjWZ-D9OStI16HENErxleiSLjQhncmueAIr5ZjC91Cr-bQffUrYMjY5Opcyucv1hrKW51GgmsXpVoNmqhSduKAsC6ynJJNoF505_GLKFPNBnQVHrgpwGCn2ICfRgvIIuNzzl6mQr3jm6PkMIZp-EdK6jBOFOdh4OHUT7mafzGdL-EkbPLjZyS2wkW7DPfF2EOb3rWC3DohqONht-g1fieM56MWikuG206gbTxha8aHLX9SPVWFTW776Sn4eohg6Ph6KYI80wZ2BpZOrAyH4WI6VF5pDQaJaHZ2wY3n_76_xhfuU_DYGdGw-0mHPFKRgsIvUMRgzkS8wJG16SeUFhqDe7_jtmpnXwlSHVD6dQ17Wrcb72VStlDT1tLP-4VfYoLQzlkVnCcQO_5WcaUtQiS_bzJMJJz6F9ChrR5YR9Uy_Vvyj3GysAiJf4v_rm2TpWyF1sp6krDwPjr9HM1CiFKAeTyCXKOEj6Ie2mD3fN_BjlQsRfjw3MgCeVT8rJzyNP99QzHE0yKzK8dzvOixIk71c3JU5JeANsma-H_TpUjQ==",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9072150510&itemId=26643948017&vendorItemId=93616600880&traceid=V0-153-626f5f41a4469e2d&requestid=20261211204741047307479499&token=31850C%7CMIXED&pt=0&slot=3",
+   "source": "관심:에어팟4 MXP63KH/A",
+   "danawa_pcode": "65920016",
+   "model": "MXP63KH/A",
+   "checked_at": "2026-12-11T20:47+09:00"
+  },
+  {
+   "id": "9724226088",
+   "name": "삼성 갤럭시 버즈4프로 무선 블루투스 이어폰 노이즈캔슬링 SM-R640",
+   "price": 359000,
+   "rocket": false,
+   "free_ship": true,
+   "category": "가전디지털",
+   "image": "https://ads-partners.coupang.com/image1/5nFS1UPYQy_q-tvE5mwQqWL9KcntcWJPM-s6hBXXFAlJCO0tiKDW00JJzdJiIsw037GaAKMv77ySGdaxaeLCYF6m20n6LkQkjwBTUJh5Lu7sQFX5TosICmrJa_R2_XaqNlHTZMcOSSHdl2XFYDvCfI4J8G4HuWWzoSClSnfWKJPuEZ30XnyA5XAhr4hxR8tk8VgOoeJ_GtPe9wOyESm1SkjCDAa9Qc4854czQiv90F1XXnPSQIVBbGi_oJSM-J1hjo3f8DQW68kEOypKpmIfCjzEqi-yi1QdSTeWpiyDxfEXfotW3tSnXGNX4NB4UXFyXMTE76aFYxoPtE2OJgWK26i8LczxTnHCh5B6xnmFe1LssIC3c9uKEn7_9PhpaWMVhaEGjThiGCEL8RsQ6XvmCA4hMMOl3cqZzNEkCNbhx7YPMT7q4pn57v0pt4IUR7C4-uOmMPXVYXy7fkMdoR_8_t-bPNJe59tIRa1odqOKR4zae2C0sIKFKG6pg8ojvQBCSO1a_MwI27c9f29cfE-OYx6OmGP6iiuKBmSlT0hjTjxwJQzpDlaDj8J8vvA=",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9724226088&itemId=29100140933&vendorItemId=96025340372&traceid=V0-153-6c8c7934ad4b3c3f&requestid=20261211204748365125735457&token=31850C%7CMIXED&pt=0&slot=3",
+   "source": "관심:갤럭시 버즈4 프로 SM-R640",
+   "danawa_pcode": "106702589",
+   "model": "SM-R640",
+   "checked_at": "2026-12-11T20:47+09:00"
   },
   {
    "id": "9724972673",
