@@ -1,29 +1,17 @@
 {
- "collected_at": "2026-12-12T20:00+09:00",
+ "collected_at": "2026-12-12T20:58+09:00",
  "items": [
   {
-   "id": "9870543441",
-   "name": "닐슨메시 바닐라 빈 페이스트",
-   "price": 40340,
-   "rocket": false,
-   "free_ship": false,
-   "category": "식품",
-   "image": "https://t5c.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/8388/1f4eaab55c1f658d6837adac634fe4bb975a0d760f6888bf704e1dadeb92.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9870543441&itemId=29568677228&vendorItemId=74277271581&traceid=V0-143-3bf0d4b826902b7a&pt=0&slot=1",
-   "source": "골드박스",
-   "checked_at": "2026-12-12T20:00+09:00"
-  },
-  {
    "id": "7216363046",
-   "name": "바칠레 다온 4인 홈세트 18p",
-   "price": 39900,
+   "name": "바칠레 다온 4인 식기 홈세트 24p",
+   "price": 75200,
    "rocket": true,
    "free_ship": false,
    "category": "주방용품",
-   "image": "https://thumbnail4.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/553261514598171-318e7543-e0f8-4913-a7c1-89c9c6a627b9.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=7216363046&itemId=18275897562&vendorItemId=85421980024&traceid=V0-143-43f83cde271613c7&pt=0&slot=4",
+   "image": "https://thumbnail14.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2631778523318173-e6235600-3170-4419-b142-10afb7915fc1.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=7216363046&itemId=18445794777&vendorItemId=85586734839&traceid=V0-143-43f83cde271613c7&pt=0&slot=1",
    "source": "골드박스",
-   "checked_at": "2026-12-12T20:00+09:00"
+   "checked_at": "2026-12-12T20:58+09:00"
   },
   {
    "id": "8589802663",
@@ -32,10 +20,10 @@
    "rocket": true,
    "free_ship": false,
    "category": "가구/홈인테리어",
-   "image": "https://t5a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2024/11/18/17/8/a7a5c4ee-9510-42d7-a4ed-becfdc52bc95.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=8589802663&itemId=24463778567&vendorItemId=91492666402&traceid=V0-143-a2109633db03c001&pt=0&slot=11",
+   "image": "https://t3a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2024/11/18/17/8/a7a5c4ee-9510-42d7-a4ed-becfdc52bc95.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=8589802663&itemId=24463778567&vendorItemId=91492666402&traceid=V0-143-a2109633db03c001&pt=0&slot=8",
    "source": "골드박스",
-   "checked_at": "2026-12-12T20:00+09:00"
+   "checked_at": "2026-12-12T20:58+09:00"
   },
   {
    "id": "9472528377",
@@ -44,10 +32,10 @@
    "rocket": true,
    "free_ship": false,
    "category": "식품",
-   "image": "https://thumbnail13.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/image_audit/stage/manual/cc48b7989c797ba0de03c5d1a610a863ca2ba4ba0f2b380a5e183dfc99b8_1779079352910.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9472528377&itemId=28195695374&vendorItemId=95150095727&traceid=V0-143-4da52155cf55df85&pt=0&slot=21",
+   "image": "https://thumbnail3.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/image_audit/stage/manual/cc48b7989c797ba0de03c5d1a610a863ca2ba4ba0f2b380a5e183dfc99b8_1779079352910.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9472528377&itemId=28195695374&vendorItemId=95150095727&traceid=V0-143-4da52155cf55df85&pt=0&slot=18",
    "source": "골드박스",
-   "checked_at": "2026-12-12T20:00+09:00"
+   "checked_at": "2026-12-12T20:58+09:00"
   },
   {
    "id": "9815055956",
@@ -57,9 +45,37 @@
    "free_ship": false,
    "category": "가전디지털",
    "image": "https://thumbnail15.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/04/21/18/1/9f0bfd61-e25f-4eb9-8713-64e1c5f80100.png",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9815055956&itemId=29395554854&vendorItemId=95284146007&traceid=V0-143-ebb83727dba802b4&pt=0&slot=26",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9815055956&itemId=29395554854&vendorItemId=95284146007&traceid=V0-143-ebb83727dba802b4&pt=0&slot=27",
    "source": "골드박스",
-   "checked_at": "2026-12-12T20:00+09:00"
+   "checked_at": "2026-12-12T20:58+09:00"
+  },
+  {
+   "id": "7442148926",
+   "name": "쿠쿠 2기압 트윈프레셔 마스터셰프 6인용 압력밥솥 CRP-LHTR0610FW",
+   "price": 349900,
+   "rocket": false,
+   "free_ship": true,
+   "category": "가전디지털",
+   "image": "https://ads-partners.coupang.com/image1/RBr5lpzNoxSdxE_gRLSU-DAT9EYTscNoPrCUagSdgyi7rpyDKsHEG50pBFKrC2WkqzlMr2WrVisKvVgfCXCzKi0cGfObGbB3_LGwBEplDaambNUY9K3cF33-EDKYk7YtZGdzW-eVu5jU_MTZ4Q0pCRdgufkPHpVUrlq6uUPIFEv74WMO0Qknf1Z6J2qbvwLfLTrqkc5ZKSpymLjrhS9M02kZCxjb2WIKJUFpiwWoK13pbe7gX7UT7kY3CsR3p3UPUIWUWVQ1fWNrung-QglxhYnDXgZB3w5v_wpnzfOHeTfHbbojFigeQuttTPpSyB9Bvu0z3aGjSP2IZZ314ZLrioLzmxl7dIIf2T9zs5O0ie8f7CfjL4I1T0vklqceTWN1DuYD_faOJ8NgOeBqMT0brgC9zt5a7UKnMv5YxSszYbuJ9hYVTn-9OrqA329urU6IirW8WPN4zGgh3CqF5eSz7mvNlkF8KnMUxw0xGjJuSw3brWed95urlAhQO1HHzc33vBI2usfL9c_QD0EeGXgba4614-kvG7KZ8PlQL0UtkWNLPH7LZxpLBPu2dY0=",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=7442148926&itemId=19354767549&vendorItemId=95454742536&traceid=V0-153-ef6f51be42c32d79&requestid=20261212205842329248770738&token=31850C%7CMIXED&pt=0&slot=3",
+   "source": "관심:쿠쿠 CRP-LHTR0610FW",
+   "danawa_pcode": "9401703",
+   "model": "CRP-LHTR0610FW",
+   "checked_at": "2026-12-12T20:58+09:00"
+  },
+  {
+   "id": "8690572432",
+   "name": "LG전자 LG퓨리케어 AS305DWWA 무빙휠 포함 25년최신형",
+   "price": 849000,
+   "rocket": false,
+   "free_ship": true,
+   "category": "가전디지털",
+   "image": "https://ads-partners.coupang.com/image1/8e8vpSDTcc17ljwF8Vg8PlEwxEHauZrNdY_8r404OedciM1_KtP9z-L5TPXBi6O8hd6H0HLT9n0gOvmg2Idx7YRdykySXX5qhwAshBwbT7sGrwubNq1xqYN-bYq5RGMpoF2qKMwxKYF6sqfh6lMT1eCvCQTIVzinvrTLzUR7fJgxeKHj06uComHr3RLBWJ-cUjPIOPqGJU-4nN9f9OjxcsuaZpbSTRLRqYQ-H85Ph3GLn4oDeOEqHTsyE2EQHZbbdIEbkKFjcFNO5HqcJZdBMJ54wHZsswGXD8KVRmm5PTBwkO4k3yqtYOTt5PeZqvkrTbaNn0C6QQ7cjMVPTl1F6igE0_Wm0Cv2n0YA0BRLfmxkc3gFh48slUQxhmKMvkqGrF9J8omwDSKOga5zi0-whsxqFcDp0Cs8Wa6uejXV8uFwbO0m-zVeSyAojboFmu8e0Izt_-qSC9oReDd367WszwDkEZqlwKYtPBNRp8jC0z90zmsn8iiE58uWnCK6t4sv7ifGQK6Hm25fNLVQr-3xVYvOaTmiNg_rn7BpWPzb6iaEAxn7g4SnzcZF",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=8690572432&itemId=25231696967&vendorItemId=96176576459&traceid=V0-153-1a2ecfda08a9fcb6&requestid=20261212205852527263967607&token=31850C%7CGM&pt=0&slot=1",
+   "source": "관심:LG 퓨리케어 AS305DWWA",
+   "danawa_pcode": "123436513",
+   "model": "AS305DWWA",
+   "checked_at": "2026-12-12T20:58+09:00"
   },
   {
    "id": "9811283353",
