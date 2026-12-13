@@ -5820,5 +5820,39 @@
   "last_seen": "2026-12-13T18:47+09:00",
   "last_price": 106500,
   "last_obs_day": "2026-12-13"
+ },
+ "8733070301": {
+  "id": "8733070301",
+  "name": "토이게이트 88건반 플로리다 접이식 전자 피아노",
+  "price": 104080,
+  "rocket": true,
+  "free_ship": false,
+  "category": "완구/취미",
+  "image": "https://thumbnail10.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/677142072801153-e70e6389-7d37-4f5e-9f14-da33fae8eb71.jpg",
+  "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=8733070301&itemId=25376670532&vendorItemId=92370734584&traceid=V0-143-69640a048db24714&pt=0&slot=4",
+  "source": "골드박스",
+  "checked_at": "2026-12-14T02:28+09:00",
+  "config": "",
+  "first_seen": "2026-12-14T02:28+09:00",
+  "last_seen": "2026-12-14T02:28+09:00",
+  "last_price": 104080,
+  "last_obs_day": "2026-12-14"
+ },
+ "1261242313": {
+  "id": "1261242313",
+  "name": "핑크퐁 아기상어 워터매직매트 물로콩콩 물로쓱쓱 무한반복 미술놀이",
+  "price": 30000,
+  "rocket": true,
+  "free_ship": false,
+  "category": "도서/음반",
+  "image": "https://t5a.coupangcdn.com/thumbnails/remote/512x512ex/image/1025_amir_coupang_oct_80k/5b14/d5a7e831f071f03a7f5c62cc3e741daa975c6c9e13714e4c5cc5d999909d.jpg",
+  "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=1261242313&itemId=2262349056&vendorItemId=70259619336&traceid=V0-143-62f77ffd091c1833&pt=0&slot=20",
+  "source": "골드박스",
+  "checked_at": "2026-12-14T02:28+09:00",
+  "config": "",
+  "first_seen": "2026-12-14T02:28+09:00",
+  "last_seen": "2026-12-14T02:28+09:00",
+  "last_price": 30000,
+  "last_obs_day": "2026-12-14"
  }
 }
