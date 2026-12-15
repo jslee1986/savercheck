@@ -5950,15 +5950,15 @@
   "rocket": true,
   "free_ship": false,
   "category": "생활용품",
-  "image": "https://thumbnail5.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/123281994432357-256a76d9-769f-417c-a295-f55064ee62a1.jpg",
-  "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9604526234&itemId=22728784868&vendorItemId=89764135918&traceid=V0-143-c94907900e39a666&pt=0&slot=3",
+  "image": "https://thumbnail3.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/123281994432357-256a76d9-769f-417c-a295-f55064ee62a1.jpg",
+  "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9604526234&itemId=22728784868&vendorItemId=89764135918&traceid=V0-143-c94907900e39a666&pt=0&slot=2",
   "source": "골드박스",
-  "checked_at": "2026-12-15T13:59+09:00",
+  "checked_at": "2026-12-16T01:15+09:00",
   "config": "1입 · 12입",
   "first_seen": "2026-12-15T13:59+09:00",
-  "last_seen": "2026-12-15T13:59+09:00",
+  "last_seen": "2026-12-16T01:15+09:00",
   "last_price": 57350,
-  "last_obs_day": "2026-12-15"
+  "last_obs_day": "2026-12-16"
  },
  "20166150": {
   "id": "20166150",
@@ -5976,5 +5976,39 @@
   "last_seen": "2026-12-15T13:59+09:00",
   "last_price": 69900,
   "last_obs_day": "2026-12-15"
+ },
+ "9143109461": {
+  "id": "9143109461",
+  "name": "안성마춤농협 2026년산 햅쌀 호랭이쌀 수찬미 특등급",
+  "price": 34900,
+  "rocket": true,
+  "free_ship": false,
+  "category": "식품",
+  "image": "https://t4c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/72377994353956-b764d16b-1238-4554-abcb-f0d7420e36b4.jpg",
+  "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9143109461&itemId=23723537714&vendorItemId=95331200830&traceid=V0-143-22578eb4a71c3c64&pt=0&slot=14",
+  "source": "골드박스",
+  "checked_at": "2026-12-16T01:15+09:00",
+  "config": "",
+  "first_seen": "2026-12-16T01:15+09:00",
+  "last_seen": "2026-12-16T01:15+09:00",
+  "last_price": 34900,
+  "last_obs_day": "2026-12-16"
+ },
+ "9766474527": {
+  "id": "9766474527",
+  "name": "아띠래빗 까꿍놀이 하우스 아기텐트",
+  "price": 54800,
+  "rocket": true,
+  "free_ship": false,
+  "category": "완구/취미",
+  "image": "https://t3c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/181426673674044-20003a7d-6997-4db6-a8b6-8155ac13910e.jpg",
+  "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9766474527&itemId=29231529580&vendorItemId=96185212944&traceid=V0-143-7dc2bbca340d7743&pt=0&slot=26",
+  "source": "골드박스",
+  "checked_at": "2026-12-16T01:15+09:00",
+  "config": "",
+  "first_seen": "2026-12-16T01:15+09:00",
+  "last_seen": "2026-12-16T01:15+09:00",
+  "last_price": 54800,
+  "last_obs_day": "2026-12-16"
  }
 }
