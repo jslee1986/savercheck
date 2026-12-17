@@ -1661,19 +1661,19 @@
  "8391180879": {
   "id": "8391180879",
   "name": "뉴케어 올프로틴 고소한맛",
-  "price": 41320,
+  "price": 40770,
   "rocket": true,
   "free_ship": false,
   "category": "식품",
-  "image": "https://t1c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/204879581581266-6bcc48b3-9192-40d5-bab2-8daa2c5b42a6.jpg",
+  "image": "https://thumbnail11.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/204879581581266-6bcc48b3-9192-40d5-bab2-8daa2c5b42a6.jpg",
   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=8391180879&itemId=24963749598&vendorItemId=91994723799&traceid=V0-143-448691e2b5dbc33a&pt=0&slot=1",
   "source": "골드박스",
-  "checked_at": "2026-11-22T01:44+09:00",
+  "checked_at": "2026-12-17T11:19+09:00",
   "config": "",
   "first_seen": "2026-11-21T09:46+09:00",
-  "last_seen": "2026-11-22T01:44+09:00",
-  "last_price": 41320,
-  "last_obs_day": "2026-11-22"
+  "last_seen": "2026-12-17T11:19+09:00",
+  "last_price": 40770,
+  "last_obs_day": "2026-12-17"
  },
  "8248049594": {
   "id": "8248049594",
@@ -6179,6 +6179,40 @@
   "first_seen": "2026-12-17T06:41+09:00",
   "last_seen": "2026-12-17T06:41+09:00",
   "last_price": 189050,
+  "last_obs_day": "2026-12-17"
+ },
+ "9840358423": {
+  "id": "9840358423",
+  "name": "아디다스 도쿄 MJ 스니커즈 IH3999",
+  "price": 91250,
+  "rocket": true,
+  "free_ship": false,
+  "category": "패션잡화",
+  "image": "https://thumbnail8.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/11/24/14/6/bdec19f4-6b75-41ed-be3f-ccdb7bbf63f0.jpg",
+  "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9840358423&itemId=29475756717&vendorItemId=96384120033&traceid=V0-143-a8a623d861d71d0b&pt=0&slot=6",
+  "source": "골드박스",
+  "checked_at": "2026-12-17T11:19+09:00",
+  "config": "",
+  "first_seen": "2026-12-17T11:19+09:00",
+  "last_seen": "2026-12-17T11:19+09:00",
+  "last_price": 91250,
+  "last_obs_day": "2026-12-17"
+ },
+ "9536157163": {
+  "id": "9536157163",
+  "name": "와이드뷰 FHD QLED 유무선 화이트에디션 스마트 TV, 캠핑스탠드, 티비가방, 배터리",
+  "price": 439000,
+  "rocket": true,
+  "free_ship": false,
+  "category": "가전디지털",
+  "image": "https://t5a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/497007379518369-5a1d78dd-2b4b-4edf-9638-724503f016d3.jpg",
+  "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9536157163&itemId=28442289946&vendorItemId=95393021272&traceid=V0-143-28cde2d267087e02&pt=0&slot=25",
+  "source": "골드박스",
+  "checked_at": "2026-12-17T11:19+09:00",
+  "config": "",
+  "first_seen": "2026-12-17T11:19+09:00",
+  "last_seen": "2026-12-17T11:19+09:00",
+  "last_price": 439000,
   "last_obs_day": "2026-12-17"
  }
 }
