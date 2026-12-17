@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-17T11:49+09:00",
+ "collected_at": "2026-12-17T18:39+09:00",
  "items": [
   {
    "id": "8391180879",
@@ -8,22 +8,62 @@
    "rocket": true,
    "free_ship": false,
    "category": "식품",
-   "image": "https://t1c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/204879581581266-6bcc48b3-9192-40d5-bab2-8daa2c5b42a6.jpg",
+   "image": "https://thumbnail9.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/204879581581266-6bcc48b3-9192-40d5-bab2-8daa2c5b42a6.jpg",
    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=8391180879&itemId=24963749598&vendorItemId=91994723799&traceid=V0-143-448691e2b5dbc33a&pt=0&slot=1",
    "source": "골드박스",
-   "checked_at": "2026-12-17T11:49+09:00"
+   "checked_at": "2026-12-17T18:39+09:00"
   },
   {
-   "id": "9840358423",
-   "name": "아디다스 도쿄 MJ 스니커즈 IH3999",
-   "price": 91250,
+   "id": "9668430594",
+   "name": "에이서 2026 아스파이어 GO 14 코어Ultra5 인텔 14세대",
+   "price": 1299000,
    "rocket": true,
    "free_ship": false,
-   "category": "패션잡화",
-   "image": "https://t3c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/11/24/14/6/bdec19f4-6b75-41ed-be3f-ccdb7bbf63f0.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9840358423&itemId=29475756717&vendorItemId=96384120033&traceid=V0-143-a8a623d861d71d0b&pt=0&slot=6",
+   "category": "가전디지털",
+   "image": "https://thumbnail5.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/07/27/11/0/fcf205a5-33b0-40f6-b42d-05c215e5d03c.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9668430594&itemId=28906786764&vendorItemId=95838897254&traceid=V0-143-7755b6653490a588&pt=0&slot=20",
    "source": "골드박스",
-   "checked_at": "2026-12-17T11:49+09:00"
+   "checked_at": "2026-12-17T18:39+09:00"
+  },
+  {
+   "id": "4548468621",
+   "name": "클래파 DC모터 다용도 미니 핸디형 무선청소기",
+   "price": 38240,
+   "rocket": true,
+   "free_ship": false,
+   "category": "가전디지털",
+   "image": "https://t3a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/1168486336480379-697a0e92-ae52-484a-ae0e-2f5d0b6d8613.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=4548468621&itemId=5516766994&vendorItemId=72816322228&traceid=V0-143-72a25cb68e8007fa&pt=0&slot=22",
+   "source": "골드박스",
+   "checked_at": "2026-12-17T18:39+09:00"
+  },
+  {
+   "id": "8955812055",
+   "name": "LG 코드제로 오브제컬렉션 A7 Core 흡입 전용 A720WA",
+   "price": 619000,
+   "rocket": false,
+   "free_ship": true,
+   "category": "가전디지털",
+   "image": "https://ads-partners.coupang.com/image1/rSo2qyhDqD_UrO2XrZu5PYzBGFoL-DC1V_PITVyHqBzea4F65GgKc5tWQVIQLGlNPV0scNrQwYN98017s-Ikixd_-WB0duUfU5N9_gYFAZKN_GTACjNGPY9BiZ5DNTa2XHQw0uKmXhw4C5bNlfdVFxDhMclnzi2_kgwtEN44F9SBoIbqD_zKBmHSvggtaTJ_oumC2XxSs0l6hqHkSeSO9Z7Y4GsW_Z1-aZfwPN9rXueD3WezvDU7n4X2xJSWVLqiHo1bw8sGvx3TMh9b1TLZpTWfs0daOEoPkVfXqdjtVzgLgA5bQqcwX1wWwqsqrJHbtX89sxH2gzyGeXa6yEI9g6l79_svbu5u-4gTiTUMGViQ2FRj8Xsozp1jQv9Fd8eC3_zFx95V1UL0SaxF2EiFWnL_AworD3jHgSjRvOAsMRDKboI07opPqJwGRidsCUseSdWUtiXvwOLnAgVuI77mj9rXE-J8bOe_pzma5G9nxaWTTlNVxv3UobJ0RRNh_dpiPIbDSLynlww-qlBVkkS4dyBbUiw8pzbcYBGs3_tJ4aTes3beuuveX0K3KGfpCQ==",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=8955812055&itemId=26201247436&vendorItemId=95195535302&traceid=V0-153-9d4dfae7f09d35ee&requestid=20261217183948010229066418&token=31850C%7CMIXED&pt=0&slot=3",
+   "source": "관심:LG 코드제로 A720WA",
+   "danawa_pcode": "123774957",
+   "model": "A720WA",
+   "checked_at": "2026-12-17T18:39+09:00"
+  },
+  {
+   "id": "9724972673",
+   "name": "LG전자 코드제로 A5 A520HC 흡입전용+컴팩트타워포함 에센스화이트 / W",
+   "price": 566480,
+   "rocket": false,
+   "free_ship": true,
+   "category": "가전디지털",
+   "image": "https://ads-partners.coupang.com/image1/UV4n3e3wlubjx71vUWZ-3cI3DAb3iMwZb-1WDbS38yCAZirHIrB1XnjPLjqmhkVQFmUU-HCRmi7aDqXaDP7k_HZo2qeN4L9Kv1xhqgR_7Lual-36C0BA5-odsd6LFW-MiNNxPU-aSCkp4SiheAgb_wxx34nz4mPlVxWm1GqkO6rNx28U0Q5Ed7v2xI82TEOxoF9xzUjW0eQfgbajyopVORNcNNWkmTT2cr_gl721qP01YehucVWucxZ5lObSrg2z1eeKLuO8R0WDoXaLBgJ1Y5TdFt6AUEZ3AqN1zYvBVPWcuJ-9_oAxDGHkS_IGLMEt2ZekZ_9bVUNnBGJrSL6yE1N88khaaWp4Dc8xHQmi3vgcg4_Z1OPQI-Rw-zYiwn9reIc98Gtu9kcIZFPOtO-Uv0cwV1YDPWSIV6x5HpamQgyvPJe9qw88LyDk8qx8zU2La_7RqRj5dpWGMpoNqJXC-tfcUJ_4cIrGUIU7bbarvs1chnh7h4Zjvqa66iiwMcNsJ_5hBev0CWeNaUM9badk9QDcJ6E5GypKctA3lr2JU7MbZWiwLwuOMIJPj8accg==",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9724972673&itemId=29102321874&vendorItemId=96175417394&traceid=V0-153-36b0a187f719c7a1&requestid=20261217183952713030745455&token=31850C%7CMIXED&pt=0&slot=3",
+   "source": "관심:LG 코드제로 A520HC",
+   "danawa_pcode": "124298640",
+   "model": "A520HC",
+   "checked_at": "2026-12-17T18:39+09:00"
   },
   {
    "id": "9753794706",
