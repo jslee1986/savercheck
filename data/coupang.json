@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-17T11:19+09:00",
+ "collected_at": "2026-12-17T11:49+09:00",
  "items": [
   {
    "id": "8391180879",
@@ -8,10 +8,10 @@
    "rocket": true,
    "free_ship": false,
    "category": "식품",
-   "image": "https://thumbnail11.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/204879581581266-6bcc48b3-9192-40d5-bab2-8daa2c5b42a6.jpg",
+   "image": "https://t1c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/204879581581266-6bcc48b3-9192-40d5-bab2-8daa2c5b42a6.jpg",
    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=8391180879&itemId=24963749598&vendorItemId=91994723799&traceid=V0-143-448691e2b5dbc33a&pt=0&slot=1",
    "source": "골드박스",
-   "checked_at": "2026-12-17T11:19+09:00"
+   "checked_at": "2026-12-17T11:49+09:00"
   },
   {
    "id": "9840358423",
@@ -20,22 +20,38 @@
    "rocket": true,
    "free_ship": false,
    "category": "패션잡화",
-   "image": "https://thumbnail8.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/11/24/14/6/bdec19f4-6b75-41ed-be3f-ccdb7bbf63f0.jpg",
+   "image": "https://t3c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/11/24/14/6/bdec19f4-6b75-41ed-be3f-ccdb7bbf63f0.jpg",
    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9840358423&itemId=29475756717&vendorItemId=96384120033&traceid=V0-143-a8a623d861d71d0b&pt=0&slot=6",
    "source": "골드박스",
-   "checked_at": "2026-12-17T11:19+09:00"
+   "checked_at": "2026-12-17T11:49+09:00"
   },
   {
-   "id": "9536157163",
-   "name": "와이드뷰 FHD QLED 유무선 화이트에디션 스마트 TV, 캠핑스탠드, 티비가방, 배터리",
-   "price": 439000,
+   "id": "9753794706",
+   "name": "키친아트 라팔 에어 오븐 글라스 에어프라이어 6L+4L 대용량 에어프라이기, 블랙, KAEK-ST0604S",
+   "price": 119000,
    "rocket": true,
    "free_ship": false,
    "category": "가전디지털",
-   "image": "https://t5a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/497007379518369-5a1d78dd-2b4b-4edf-9638-724503f016d3.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9536157163&itemId=28442289946&vendorItemId=95393021272&traceid=V0-143-28cde2d267087e02&pt=0&slot=25",
-   "source": "골드박스",
-   "checked_at": "2026-12-17T11:19+09:00"
+   "image": "https://ads-partners.coupang.com/image1/KnG7qSwes2hSGWJqKjnv5wWMd1CJ0glm1QpPK7kgGpmwVZAZ_OADUGn90Sjde4VeV5DKTKQfMtO0ZM2-3cvD9wR42EI9tCjL9rSQwlWq1Uj2cZGgcq9ECbHwk9F3z5EofP0jxka1yu5m_V3QrT_7jxtpixD3rkqqF3BInlUqQmjNX_wkY4UUbMA3swYqZ5DUL8X2gHD0wDRbGxLEAyaj1CYYdFXQTLUt2gphVg3_S4XR8qggj2gSL2AeqM7_3T1Gkdjha5muBi1CdnmILkBph1A7RG9ifrfc8JS9fCW0VG0RLVZg8XQ_sMaYDaUAVRuDd3Zjo0FoJlRkNMuOwhmSe8OkKJYTsb5spsnKzGl2DikW8TAobpPXQR5r0HtHqQefjkC8VZG-zH6-0sE-fDWdAxZVnuS81Id4WR8lcoqAFpzrvA6OspTrJXdDMdkRKKHmg-b-oQGcBvsgGQULYzW3Z7PaqgvfLed6g14ts4z4WrUhv6YX_CUU-ZJ8Bsh-JzsU7rz5PUUho4BWOTjTGEz9jh286qQNO_jbylu71CxbO0pOdBZ93lfNK84-6gKeRlJLL6_siYTnz2MCiZXa8RdE2IMksek=",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9753794706&itemId=29205469806&vendorItemId=96125658938&traceid=V0-153-1c3884f37dc4dbbd&clickBeacon=7bb4aaa0-f9c4-11f1-9ec2-71b2511295fc%7E3&requestid=20261217114930876250764966&token=31850C%7CMIXED&pt=1&slot=1",
+   "source": "관심:에어프라이어 KAEK-ST0604S",
+   "danawa_pcode": "124469402",
+   "model": "KAEK-ST0604S",
+   "checked_at": "2026-12-17T11:49+09:00"
+  },
+  {
+   "id": "9036540204",
+   "name": "LG전자 코드제로 오브제컬렉션 A9S 청소기 + 올인원타워 세트 AX920BWE",
+   "price": 690280,
+   "rocket": true,
+   "free_ship": false,
+   "category": "가전디지털",
+   "image": "https://ads-partners.coupang.com/image1/rjF87mgt9uzQCQ9WrpaTlUvdAGlhmehhvuOjqEn87byZJf4l2xGun4ky9IOInhNBq0Z92B-nnzazoBVcg9qmMyMuF-LDKmbeSCHgbTgGxuQf4J-nUISaH0Yk7WDrfev4tJyJyZBLospqJPqoPyrg99rd_HVymob3YDenZ7ZY1HJCiZI6MoPCzG82OE29LgITlgPdqiUQFoF2DE8NRoEzF8Z6LZGzAaU54NZl--WnMSgfypyNWG5XMjSW_0C_tG1bKLe66dlDXMsEfXNGhQr7ba9CqnTxJLPXmjIha4caVJS5PATd2z6MOo4Ys97t_HORM5oJI7lxeQBxbwUiJxx_XDkAJjFfVpRUsBJUoM-nqqtgINfehmj4S4jeSD41rvG_VCC1FV2MlIhBfWirMHG5bHI05Ys-0oSzf805a8Z7N-PGc0CBqLKyyuK-6SReDoZTQpECZQMo2Pv1-TMAxNQ9CV1a_JZlvGGot-2nOY0UI6kbI2TGPMiTNawdbKoROjcCIrL-BQB7njtZPAIElz3TOuyuuwdR9i804Nlh",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9036540204&itemId=26510197158&vendorItemId=93484777314&traceid=V0-153-4abe6b19fd797873&requestid=20261217114933759258368384&token=31850C%7CMIXED&pt=0&slot=3",
+   "source": "관심:LG 코드제로 AX920BWE",
+   "danawa_pcode": "123436555",
+   "model": "AX920BWE",
+   "checked_at": "2026-12-17T11:49+09:00"
   },
   {
    "id": "6714055840",
