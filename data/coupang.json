@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-18T10:46+09:00",
+ "collected_at": "2026-12-18T15:29+09:00",
  "items": [
   {
    "id": "9196345662",
@@ -8,10 +8,10 @@
    "rocket": true,
    "free_ship": false,
    "category": "가전디지털",
-   "image": "https://thumbnail7.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2025/11/19/14/1/007b0c0a-6def-4797-8980-17d57e762425.jpg",
+   "image": "https://t1c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2025/11/19/14/1/007b0c0a-6def-4797-8980-17d57e762425.jpg",
    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9196345662&itemId=27146244203&vendorItemId=94114100290&traceid=V0-143-ba096fdda1826649&pt=0&slot=14",
    "source": "골드박스",
-   "checked_at": "2026-12-18T10:46+09:00"
+   "checked_at": "2026-12-18T15:29+09:00"
   },
   {
    "id": "9455071707",
@@ -20,10 +20,64 @@
    "rocket": true,
    "free_ship": false,
    "category": "식품",
-   "image": "https://thumbnail3.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/3651805086926-9123013a-d15d-40cc-b6dd-1ec6d2e11a1f.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9455071707&itemId=28131223272&vendorItemId=95086842151&traceid=V0-143-5d52fdb333b125b6&pt=0&slot=15",
+   "image": "https://thumbnail6.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/3651805086926-9123013a-d15d-40cc-b6dd-1ec6d2e11a1f.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9455071707&itemId=28131223272&vendorItemId=95086842151&traceid=V0-143-5d52fdb333b125b6&pt=0&slot=16",
    "source": "골드박스",
-   "checked_at": "2026-12-18T10:46+09:00"
+   "checked_at": "2026-12-18T15:29+09:00"
+  },
+  {
+   "id": "5455506230",
+   "name": "블루밍 안심세척 방수비데",
+   "price": 169000,
+   "rocket": true,
+   "free_ship": false,
+   "category": "가전디지털",
+   "image": "https://thumbnail9.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/96222074080990-8ccbcedf-4356-41c3-8a47-4f08a335c5ce.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=5455506230&itemId=8337256071&vendorItemId=75625078264&traceid=V0-143-fdb6297dd06742bc&pt=0&slot=22",
+   "source": "골드박스",
+   "checked_at": "2026-12-18T15:29+09:00"
+  },
+  {
+   "id": "9447629043",
+   "name": "국내산 LG 퓨리케어360 AS305DWWA 으뜸 호환 필터, 1개, AS305DWWA 필터",
+   "price": 37200,
+   "rocket": false,
+   "free_ship": true,
+   "category": "헬스/건강식품",
+   "image": "https://ads-partners.coupang.com/image1/beysf_249GpuerFMbSXkQtQUWtJ4SWuwZyNVtecs4SW2dai6YJpOU5GR5U3WS9sTScByuBTW5Df-YJoypA6U1pSiiPMRH_KU40ETa3sRnk4AuJyIdt15CaRVxo8UPPg8MJxNqAOhU6aFZko4N3JtdqFoCrVWTOD-X1JgSPD69dn_UCR9J3ImbhL-FSsNySGkKY2MFYtqH92Ofc0hK-jCbozXl0X8IsCFJz4nP9uhdAcRsJmUO_Eo4kFUAbcK2EKg1RgixH-KsmLvYya1LFMt8BokFv5uHgyOUG-IkMjnnZgLi0FqzereTIr2WrnajahdrjqC3wMkEDF11EnUTORP0psVZ7WGoEpvpz1-Vy0u5tTJbximKdraGIy1pLwkbkPUjYB358YAwSdwyaa6nXB2mkBwglRZcnLkYo5MOGdEhMT-ovyMvRPPCfviWUnapyND7LmZPhK7RU4FpgEu-VVLOPagZFvrGOhbc_-8HfihGTq6Ly941Ad_QapZTic1KyFLL6dqku1yiNWPuoXWoBwFPaX3xpGaF9m3CrYEmNIxL1c=",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9447629043&itemId=28018835503&vendorItemId=94976024225&traceid=V0-153-3f879dc1aaaa13cf&clickBeacon=6b0a1da0-faac-11f1-a3c9-40f264bfdbcf%7E3&requestid=20261218152946069093877487&token=31850C%7CMIXED&pt=1&slot=2",
+   "source": "관심:LG 퓨리케어 AS305DWWA",
+   "danawa_pcode": "123436513",
+   "model": "AS305DWWA",
+   "checked_at": "2026-12-18T15:29+09:00"
+  },
+  {
+   "id": "8690572432",
+   "name": "LG전자 LG퓨리케어 AS305DWWA 무빙휠 포함 25년최신형",
+   "price": 849000,
+   "rocket": false,
+   "free_ship": true,
+   "category": "가전디지털",
+   "image": "https://ads-partners.coupang.com/image1/6FByXYAk1fsBhBVe6DdqtupJ7QPBjkgjxvlwo90iixV3gRNu8NhA9DtpimR2GXlMgVOQOyomB_dg3eEUknhz6l1SNTIduD7QXX-c5e2FwdCGSlc6d2K5auRp0NELpRLI1sYTElRKFPpbZjju7r1MJhW75CuvWq3vGdNkmqbTiBi8C4JGPADt6HBg0PiBVP56CcW1B9a1Vjtf-yAYSmlLbArsIKjf_afvjQUJFWZPXt7r7LOaReTuUv2vNFbV6WvpGJiTJ2RyyAIf4QCXkhRhQO60yyI7KmbrkLBEzIjQtUIBosOnrFSy3Y-IHPTK_2E_4FAp42vVpOF7A5jtWRktBhnMlsH9xWLjLxYDrOTdVfE4TPT7AgtRKsq7elEhQ6u2I6SuQ3jv0KA1WzDnxHPWMKVr6CvgBh55HBVScFUUao4wAIFFQ_XuotPebSlmCt2NOuHWiTwAxs7bjspdg47RwzInjJudxkx2vxkLyR3iMaxpO00dJq1p8v70z-2DdffvahULXbT_SZx0UoDZkfMQite1qA_GLeryVpwzYPru1qkxZ94VvkQxzXVEp7LM",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=8690572432&itemId=25231696967&vendorItemId=96176576459&traceid=V0-153-1a2ecfda08a9fcb6&requestid=20261218152946069093877487&token=31850C%7CMIXED&pt=0&slot=3",
+   "source": "관심:LG 퓨리케어 AS305DWWA",
+   "danawa_pcode": "123436513",
+   "model": "AS305DWWA",
+   "checked_at": "2026-12-18T15:29+09:00"
+  },
+  {
+   "id": "9425919826",
+   "name": "LG 퓨리케어 360 공기청정기 Hit AS156HWWC",
+   "price": 305180,
+   "rocket": false,
+   "free_ship": true,
+   "category": "가전디지털",
+   "image": "https://ads-partners.coupang.com/image1/CqZ7DeHXaxUp4Z37Cr8FpIco8ni_QyurTpSVRK_s2KoaykNuyV0Ju9cVaXcs3yWtt4QGlUGrb0SqWL9a5BhbZW_7ehnC6u8VDXn7gyKaSZ_qTkWDPwBog35-eqnSMu8tUkSnMPdcfKt4Y34o1J7pErlXo0nHJ--yi-2Bncs7wgtain0CGPpYTVPJePCIqnObe0t6rP3XmEu5fIYNOwaqPOibEWfufIjCxL1fTWPnG8a3fE0NyuOU-ILnRockeGp_oE39j8Xl6kmgt3b2GEzk9LJaW2Z0qB1Zyl84b3s7-f-CGfo0mcQNFWLll0tMPXW8updZTyxA7QYJVzeM17g6yx6CwTQS_0naQWpE2vXj4U0Cg6gOOIUsOiU14UPDTsxllfhLAyWkK5iDUR0xKfduIJK7kn2Pqj86T-aKsAP11uOvPsKPr-s0CBz6gFBaKAqLnUf6uyvME_Ba9UFo3a16aZhnsjTARGWTdItaVUa6GAfZLDR9l3B0ZdyLDi01qZUX7c7uP9gmS-8t04n1nwqAL-tz2dQLWXKyKi5joAM2K1bODwH7NV_i9N2OhAYSUw==",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9425919826&itemId=28953913656&vendorItemId=96075967926&traceid=V0-153-c2947ea3fcd8eb1b&requestid=20261218152948779259364856&token=31850C%7CMIXED&pt=0&slot=3",
+   "source": "관심:LG 퓨리케어 AS156HWWC",
+   "danawa_pcode": "123436549",
+   "model": "AS156HWWC",
+   "checked_at": "2026-12-18T15:29+09:00"
   },
   {
    "id": "9877499153",
@@ -122,48 +176,6 @@
    "danawa_pcode": "106702613",
    "model": "SM-R540",
    "checked_at": "2026-12-18T06:10+09:00"
-  },
-  {
-   "id": "9609807293",
-   "name": "삼성전자 Bespoke AI 스팀 울트라 자동 급배수 로봇청소기, 새틴 그레이지, VR90F01SAG",
-   "price": 1800000,
-   "rocket": true,
-   "free_ship": true,
-   "category": "가전디지털",
-   "image": "https://ads-partners.coupang.com/image1/IDSnk-IqjbDDyLhvIOxkIrc3gDchyfWk8UB0yDRZ2eGxE1trqWbYI1gt07AnKib4Oy6zqRHNknnZCBeo-QiaJ-gQ_wHSPUwXitPNpT-uW_snDYlk_NSF33D6lKJBYX4v2YMAgM4JYcLXGCFvi934NXb-QJSY__fOYLKdr2f7Bf1DP_ILVoVHOEd9z-eAtIdppFc48K0XBdIPxyH9_TXnmtOOl5KzGcwStQxeiZmBUpJ_JKDGtDCYUzYZVWMJGWhlKm5WXrBcgWAAycNlJ1b_tBp0IZj_8KNHJqsTFYoOoZKz__jplhsnsXcSpayw_Zd-d2w8bzYKSIyYpy6ihhBA08dzxNt0UEiJI673-Lw9t9Ifnw-LzlPXo5mDYP4I8asPAx8vFCfnkyRhSpfE48u0APKHQ0zPVIapTdzc7XvtH7oPTg98TZus9JE4C5bUDv541gPp25Z24K_iGZ_HqED_rqbd5jhuYXGj4FD_JcBh30ZJyLLE4TWe7iIyQWMw13z7m5C_blVhLpAo7sNjLGQqk5V2",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9609807293&itemId=28690014584&vendorItemId=95631370073&traceid=V0-153-8ef526c99a49494e&clickBeacon=08870e10-fa37-11f1-a86c-89a1fc3394a9%7E3&requestid=20261218012929753035427678&token=31850C%7CMIXED&pt=1&slot=1",
-   "source": "관심:삼성 로봇청소기 VR90F01SAG",
-   "danawa_pcode": "108367196",
-   "model": "VR90F01SAG",
-   "checked_at": "2026-12-18T01:29+09:00"
-  },
-  {
-   "id": "9445151005",
-   "name": "삼성전자 비스포크 스팀 로봇청소기+액세서리 키트 VR90F01SAG98AS",
-   "price": 2900000,
-   "rocket": false,
-   "free_ship": true,
-   "category": "가전디지털",
-   "image": "https://ads-partners.coupang.com/image1/CgIJE1PxxEBldLXUCu35c6aEc6uvI2uX_fjAu_wzA6jEcoBzZ8sL1biphHtCcqv1IyJyIIFYJYgm2Iho9IH3LF6ektQr-LOpIrAQj2p7WBRtJqkXi000nSeUTa_pYBOepsKFiBAS-cCLLVy1lfSSmoP9ZA4UHCl48LVzDVOuoMOKNx6lHX8mnCXm8Cmlni8JBQaGG-VHJTlahS4D2-AJXyKwk5UkZ8QZ-LJsdw8e_EBXSCCwT_cW2xp1hlZ_nkKJL6IY_pgd4sNixauLs3mdhk5yy4bHPJL3beZwkTtQ7pTA7EfxxvyYLTfhaiTnbtEMNyPTvYw5ZJdrodgoGjB-bvN8znjFvMGMXR0lOdDURvUl2AoLsJYehQsa7vCg-EC_8a1D0ThqC4Z9ELWwzpgZ15q3HVSrG_xDeZqnwQX3G48WSPGvVnum3n-0Ny6EfcRXe9K_bXBD-99VWsUKVEmSN2XQIm6WLMPkoyB5fr86AZEFwYAR_ErIxuWEokQTjz0dlM95qTjRzCfC4CwLMHRfts96kIslS7kISAvJx9sD6kt4EITlZjH0OInFVw95",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9445151005&itemId=28094657152&vendorItemId=95050263155&traceid=V0-153-2f579b84c3dbfe51&requestid=20261218012929753035427678&token=31850C%7CMIXED&pt=0&slot=3",
-   "source": "관심:삼성 로봇청소기 VR90F01SAG",
-   "danawa_pcode": "108367196",
-   "model": "VR90F01SAG",
-   "checked_at": "2026-12-18T01:29+09:00"
-  },
-  {
-   "id": "9072150510",
-   "name": "실시간통역 우애스크 익스펜션 에어팟4 번역기 (MXP63KH/A) AI 동시통역 이어폰",
-   "price": 262200,
-   "rocket": false,
-   "free_ship": true,
-   "category": "가전디지털",
-   "image": "https://ads-partners.coupang.com/image1/G6pP2Vh11KHreyNgG97Fm1clK4kxk9JKtZFFEBpsGvFWETQ7v1yO5CUNNsU3sJ8Jw-w08kdSCVsC8gDVDAnd9xvnTQPFDUXjVsw1G5bCAfeX0MYqvnVnSRb21A49PwyFV56EjWiNZ5XU4erskL5B3c3G6ZhiKYsMmd3STxPScP3IvlbFhf4jp3-YdzyvmBwrbuDYTMxuOBL3GLGWN3-QkyvihJulokiGDOpQ1AMk6AQpT3bwmU3Kdm--JjvhxVBMtFPpy6pOrC1CEVwh8LTl5oeuFOCZrTnPXU7hgvJMnJvBwXOWIOTLDJWxrsV-_ZNEuVtXUfqWszaNzGwrhA-E9ZSsfjBjfLFoehRMhm0lMTRSkjt5RvCIy8ghoUCHBemnRxkfCkJjY11mDbotC2W8Dw7_8dlZc2HO7fMCQYJFdenyLmjii5hQ2qZQMqQLGewgDp5w-4w6JE2eGaK4pwCpVPyYdEL2u8KR4G11MsloC7-6HQ5HPX6gZPsSZUcYAurZ8bZkKb6etM6owLcCQifgNJ7aD6JZzGQkQ_ievV1oJCrtiTlkpwfpL_YmaO0=",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9072150510&itemId=26643948017&vendorItemId=93616600880&traceid=V0-153-626f5f41a4469e2d&requestid=20261218012934735222166360&token=31850C%7CMIXED&pt=0&slot=3",
-   "source": "관심:에어팟4 MXP63KH/A",
-   "danawa_pcode": "65920016",
-   "model": "MXP63KH/A",
-   "checked_at": "2026-12-18T01:29+09:00"
   }
  ]
 }
