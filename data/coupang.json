@@ -1,30 +1,6 @@
 {
- "collected_at": "2026-12-19T23:03+09:00",
+ "collected_at": "2026-12-20T03:20+09:00",
  "items": [
-  {
-   "id": "6641056251",
-   "name": "AHC 바이탈 골든 콜라겐 유스 토탈 케어 5종 세트",
-   "price": 32900,
-   "rocket": true,
-   "free_ship": false,
-   "category": "뷰티",
-   "image": "https://thumbnail3.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/44694679345788-54680a62-260b-4f17-bf4c-263f6ed3ef6f.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=6641056251&itemId=15181053236&vendorItemId=82402320512&traceid=V0-143-920adc0f1c621c26&pt=0&slot=6",
-   "source": "골드박스",
-   "checked_at": "2026-12-19T23:03+09:00"
-  },
-  {
-   "id": "9699043423",
-   "name": "델 WFHD 에일리언웨어 Tandem 5K OLED 165Hz 330Hz 0.03ms 게이밍 모니터",
-   "price": 1898990,
-   "rocket": true,
-   "free_ship": false,
-   "category": "가전디지털",
-   "image": "https://thumbnail10.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/08/19/11/3/ba8b3190-b018-47f2-9dba-610faeaf0290.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9699043423&itemId=29012855246&vendorItemId=95940919265&traceid=V0-143-d2687d7d6d1e22c6&pt=0&slot=12",
-   "source": "골드박스",
-   "checked_at": "2026-12-19T23:03+09:00"
-  },
   {
    "id": "8542956019",
    "name": "타포 360도 회전형 FHD 화질 스마트 Wi-Fi 홈 CCTV 실내용",
@@ -32,10 +8,22 @@
    "rocket": true,
    "free_ship": false,
    "category": "가전디지털",
-   "image": "https://t5a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2025/01/09/17/2/d63dc008-0e00-4e50-9ed2-2088b155cb45.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=8542956019&itemId=24735276366&vendorItemId=91744077867&traceid=V0-143-c21eb8a2fb542151&pt=0&slot=13",
+   "image": "https://t1c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2025/01/09/17/2/d63dc008-0e00-4e50-9ed2-2088b155cb45.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=8542956019&itemId=24735276366&vendorItemId=91744077867&traceid=V0-143-c21eb8a2fb542151&pt=0&slot=9",
    "source": "골드박스",
-   "checked_at": "2026-12-19T23:03+09:00"
+   "checked_at": "2026-12-20T03:20+09:00"
+  },
+  {
+   "id": "6585783381",
+   "name": "스윗홈 국내생산 개별 절전 과부하차단 컬러 슬림 납작멀티탭 콘센트 5구+안전커버",
+   "price": 40900,
+   "rocket": true,
+   "free_ship": false,
+   "category": "생활용품",
+   "image": "https://t1c.coupangcdn.com/thumbnails/remote/512x512ex/image/rs_quotation_api/tinvzozw/47bbe1b1eaa443f1a83dd1dfe932b279.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=6585783381&itemId=28639845458&vendorItemId=95582610005&traceid=V0-143-932db5aa682bb5db&pt=0&slot=14",
+   "source": "골드박스",
+   "checked_at": "2026-12-20T03:20+09:00"
   },
   {
    "id": "8394671274",
@@ -44,10 +32,36 @@
    "rocket": true,
    "free_ship": false,
    "category": "가전디지털",
-   "image": "https://t2c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2024/06/05/9/2/c0a66b6d-2e84-49f0-bfbe-3f011a43e031.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=8394671274&itemId=20698135668&vendorItemId=90199798264&traceid=V0-143-11fcbea058d9c3f1&pt=0&slot=20",
+   "image": "https://t4a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2024/06/05/9/2/c0a66b6d-2e84-49f0-bfbe-3f011a43e031.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=8394671274&itemId=20698135668&vendorItemId=90199798264&traceid=V0-143-11fcbea058d9c3f1&pt=0&slot=17",
    "source": "골드박스",
-   "checked_at": "2026-12-19T23:03+09:00"
+   "checked_at": "2026-12-20T03:20+09:00"
+  },
+  {
+   "id": "6865507931",
+   "name": "다룸 자동 센서 스마트 쓰레기통 일반형 20L",
+   "price": 42690,
+   "rocket": true,
+   "free_ship": false,
+   "category": "생활용품",
+   "image": "https://t2a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/266128890123575-bb2d9149-5085-4198-af7e-65cf62aa1753.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=6865507931&itemId=16408338816&vendorItemId=83599408291&traceid=V0-143-c2501ce6096bb0c0&pt=0&slot=21",
+   "source": "골드박스",
+   "checked_at": "2026-12-20T03:20+09:00"
+  },
+  {
+   "id": "7442148926",
+   "name": "쿠쿠 2기압 트윈프레셔 마스터셰프 6인용 압력밥솥 CRP-LHTR0610FW",
+   "price": 345000,
+   "rocket": false,
+   "free_ship": true,
+   "category": "가전디지털",
+   "image": "https://ads-partners.coupang.com/image1/3hyFoOZRkD8G_B5M3km-2liOgSDyAqKA9E8khNdm6mz_UKwcRr9Z4-H6JZMukO02BvhUpKJL7vAMQ4zFFpipCdL9APUGnBOQBG6KDpgShL3JEL_irsB3baNRWJqubWu60uFR757YfJuOmLlflofBegfF_8LXds1JPzz1VI5fjxtovtbQv37QgekzjiPYJRnCw0ZMALEhohrRcRHBCSOl1mKodgYKkIFF23KJWXCZfokgqmsAmX9YHNLLSL-hHtx_5OfkO1JDZ9-A_5psh_Wnioid7T4AI_9mNSJl3aI1y1ADihThJEPdTcw-AH_IeDvZO7Rr_zR9orpal4TvsWyGmWp5P4kzuvsA--vqlUhtpjCe7D1MO-c6r3r1VTEvOcmSex0RL6e9GwQZneyNcy2sGK6ba_AgjFOS2StMvriNHImL_Acmjl1lm2K1mHqQ1e0DFuO19ad32avuu6p6FksdNpdzbOhsiYKGYL6tKV4i3v24z0gLme3lyyoG5PTOvYSjlxolZDcK9ObgedvWCSIIl9O0P8_e2zSbEzuFmh3z8MhUAbT-0lnLUR6gSeUS",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=7442148926&itemId=19354767549&vendorItemId=95454742536&traceid=V0-153-ef6f51be42c32d79&requestid=20261220032015947051483387&token=31850C%7CMIXED&pt=0&slot=3",
+   "source": "관심:쿠쿠 CRP-LHTR0610FW",
+   "danawa_pcode": "9401703",
+   "model": "CRP-LHTR0610FW",
+   "checked_at": "2026-12-20T03:20+09:00"
   },
   {
    "id": "9879214206",
