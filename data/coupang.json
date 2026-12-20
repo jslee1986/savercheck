@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-20T09:52+09:00",
+ "collected_at": "2026-12-20T10:26+09:00",
  "items": [
   {
    "id": "9066311058",
@@ -8,10 +8,10 @@
    "rocket": true,
    "free_ship": false,
    "category": "가전디지털",
-   "image": "https://thumbnail3.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/fe8e/4b2ed9db56ced7ee2de5bff7e78b6295f93d2b4c46c7bca56d093842ed2b.jpg",
+   "image": "https://thumbnail14.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/fe8e/4b2ed9db56ced7ee2de5bff7e78b6295f93d2b4c46c7bca56d093842ed2b.jpg",
    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9066311058&itemId=26624104957&vendorItemId=93312050495&traceid=V0-143-378fdb6a19e4ec15&pt=0&slot=3",
    "source": "골드박스",
-   "checked_at": "2026-12-20T09:52+09:00"
+   "checked_at": "2026-12-20T10:26+09:00"
   },
   {
    "id": "9731864531",
@@ -20,10 +20,10 @@
    "rocket": true,
    "free_ship": false,
    "category": "주방용품",
-   "image": "https://thumbnail4.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/366099157278339-c49dad5e-6227-4e22-ade8-32e884394a78.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9731864531&itemId=30056169&vendorItemId=3044704448&traceid=V0-143-74f3406891ea56ef&pt=0&slot=14",
+   "image": "https://thumbnail13.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/366099157278339-c49dad5e-6227-4e22-ade8-32e884394a78.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9731864531&itemId=30056169&vendorItemId=3044704448&traceid=V0-143-74f3406891ea56ef&pt=0&slot=13",
    "source": "골드박스",
-   "checked_at": "2026-12-20T09:52+09:00"
+   "checked_at": "2026-12-20T10:26+09:00"
   },
   {
    "id": "7074592247",
@@ -32,10 +32,24 @@
    "rocket": true,
    "free_ship": false,
    "category": "주방용품",
-   "image": "https://t4a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2023/01/16/16/8/19e4a50e-94b2-4a24-8456-19771978a9b4.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=7074592247&itemId=17555148201&vendorItemId=84721977243&traceid=V0-143-3475083122253e32&pt=0&slot=21",
+   "image": "https://t1a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2023/01/16/16/8/19e4a50e-94b2-4a24-8456-19771978a9b4.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=7074592247&itemId=17555148201&vendorItemId=84721977243&traceid=V0-143-3475083122253e32&pt=0&slot=19",
    "source": "골드박스",
-   "checked_at": "2026-12-20T09:52+09:00"
+   "checked_at": "2026-12-20T10:26+09:00"
+  },
+  {
+   "id": "9877873160",
+   "name": "필립스 전자동 커피머신 1000 시리즈 EP0820/00",
+   "price": 471500,
+   "rocket": false,
+   "free_ship": true,
+   "category": "가전디지털",
+   "image": "https://ads-partners.coupang.com/image1/kRAKqlSe4wXL5dWpkYmSDmnFCpL0t-HPZF0KJJdboCtzwUXzJm9PV_n5EVbP05rLMKHKkYrgNA4At0-WKvFZ4oLbAX__vXgNh__-hPBtBQZG8MIXhdFaPueGitTz__r1leFn53oZiphLMtf_OnYdu6ElmnWM45fL1tYHJ-bG0WuWnRY-Wyhf8hqkDwlvUkKbF5Y3bxxkqzaTuR9d7DeF-pkGQqoyvdF4-RHfP_4dulmwy9jbAnH4Tpo2ogIFQLKJMAITgejoY5U8t2mfOzoL1aA2XFkuoilcq-rKg8G19sk8uPJJS4msUIJ3hRaSPtja-i6HocdrDKHHuprFTCD9xo5qGYjESpzUwrrQ9osXaNn9HTvDqCqzxuHLcAKS0HYlURuUWxDakIX0Mqka0I5VXsgzf5rhwOKCgeAuv_3Ha4WxGnvfej7v6UbwFyY-oFBWffs85VArfp4NegZT7tUTnB1faitvoWLac_h2khdOdftA57LkCf46yt_Y8fKdLdke_6axhtaXO_JlS6JgBVdRGJEDwXVL1S-6_T3oDhxLL9j05I3_xNd-5rZX",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9877873160&itemId=29594474775&vendorItemId=96498150832&traceid=V0-153-653b92275d4665a8&requestid=20261220102643298256952757&token=31850C%7CGM&pt=0&slot=2",
+   "source": "관심:필립스 EP0820/00",
+   "danawa_pcode": "99745514",
+   "model": "EP0820/00",
+   "checked_at": "2026-12-20T10:26+09:00"
   },
   {
    "id": "7045581898",
