@@ -1,29 +1,45 @@
 {
- "collected_at": "2026-12-21T03:17+09:00",
+ "collected_at": "2026-12-21T07:18+09:00",
  "items": [
   {
-   "id": "8597558879",
-   "name": "설화수 탄력크림 EX",
-   "price": 73800,
-   "rocket": true,
-   "free_ship": false,
-   "category": "뷰티",
-   "image": "https://t4a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/54022647738176-4947c155-4093-4b61-a473-053d7d656e21.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=8597558879&itemId=24929433714&vendorItemId=91935612488&traceid=V0-143-3b65f4ea3defee2a&pt=0&slot=12",
-   "source": "골드박스",
-   "checked_at": "2026-12-21T03:17+09:00"
-  },
-  {
-   "id": "7278837071",
-   "name": "페츠모아 냄새잡는 요술 배변패드 엣지 레몬향",
-   "price": 43000,
+   "id": "8402956808",
+   "name": "요요쉬 강아지 배변패드 와인 플로랄와인향",
+   "price": 40480,
    "rocket": true,
    "free_ship": false,
    "category": "반려/애완용품",
-   "image": "https://thumbnail8.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/24611371636360-5256aa27-d1a7-478e-9e16-78c65c72a8e9.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=7278837071&itemId=369296532&vendorItemId=3896130546&traceid=V0-143-3633a1f072fe2e73&pt=0&slot=27",
+   "image": "https://thumbnail9.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/701a/16d3320805a746f3659bc42b6fd7250cfd0c92d8d62c9637031c4de63b2a.png",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=8402956808&itemId=19601012352&vendorItemId=90875125741&traceid=V0-143-92048c9a6f0119fc&pt=0&slot=20",
    "source": "골드박스",
-   "checked_at": "2026-12-21T03:17+09:00"
+   "checked_at": "2026-12-21T07:18+09:00"
+  },
+  {
+   "id": "9653068980",
+   "name": "삼성 갤럭시 버즈4 SM-R540 이어버드 오른쪽(R) 낱개 단품 (새상품), 화이트, SM-R540(R)",
+   "price": 84060,
+   "rocket": false,
+   "free_ship": false,
+   "category": "가전디지털",
+   "image": "https://ads-partners.coupang.com/image1/SPazI3HMqpsHWL_LSOmpInaH94pCKfDSrVqRW1IeyAGKyQpMDC-K2VT6D8Uc-Pbp7ix0TyY_kFLwx_KxrRcBzmcvb3tIkpq8enm34b9l2TUJlB4mfjax71wGSKWD7XJpQJbnlnrLgmeClLLx2Fz3ZIaY03AKG_yctNGhiacejShestFB1O34Rs1Gb2I6W4ewnPaxH1GZRTYW1fueOm1IOlaVwbo7nc5vya4tDyaOJg3r90_LNSwGuVeT2uarrcvNxPWoHBCP5HeJ5-v35Z0yP5O21LYfl0fFnvS1YiQb-Uv6FFZZpDlc4Ufjie6iDVprE589d2UP1SLm6esNSWOe8CWbU_xv2NnZRO8L8jt3RxM-x3dirXpvHIF7dyNrq-TWuM24Lld99M-47vf_4rm8QfNZXpIMBE7qEgopr7LS9VLW5-_ZeUhRXjF5oTyfDkTxjF0K2UONtByVus2KWJbqmBBWjfOnoaIgUl-rBoOw8OQlDxEHviZpPQ0yZMbjmRyT7mD6DbGwLbHQNfCQruEwAoZmgaOMlvwErhfOWwL0DqBfCteKUqmtE8MMWgcsswRmU-Tbvp6p7RRP0vaOiZ-u77idRZBCm1gyWRwufuAT4UZC1Y5LsH4Vjo05CQEcux2vt_p37tFUmtdZMqjRIZXq",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9653068980&itemId=28853408400&vendorItemId=95645398764&traceid=V0-153-953189901303bfc2&clickBeacon=511ec7b0-fcc3-11f1-9640-f7b81148672e%7E3&requestid=20261221071843429179182469&token=31850C%7CMIXED&pt=1&slot=1",
+   "source": "관심:갤럭시 버즈4 SM-R540",
+   "danawa_pcode": "106702613",
+   "model": "SM-R540",
+   "checked_at": "2026-12-21T07:18+09:00"
+  },
+  {
+   "id": "9678600905",
+   "name": "삼성전자 갤럭시 버즈4 SM-R540 충전케이스 충전기 본체 단품 (새상품), 화이트, 버즈4 충전케이스",
+   "price": 73590,
+   "rocket": false,
+   "free_ship": false,
+   "category": "가전디지털",
+   "image": "https://ads-partners.coupang.com/image1/OiSHuePnJIcaimxbOiBjQq_rxlOle4jTTBLRtXevTO00aJsnteqFRKcFrPPep8_e3Hfe-rCZRYGAe_06YyqL0evdSI3ZqCLUtCzfHD73wZixkcMoUVAXJMODJjt9GE71kOkiDWeeYYCadNaAH5_BwDm-vyOUdGCTjzKXvCNVU9d4r_I5tvk8w1IzsMexz1dVprDF50wCJgmfv4UH-t44Ob4iH_uLcECMVZSL4JF_YlJG9YLa41xlm9V4RMNeqAFZfCFeM55Rm3sCZk6GbNCJ2ti1CcUztxW2pgD1tvu9DF6ACE-D6QmbpcLyzMeMs7Ub2XiPuYCHIFI4w9hjzWzyO7Y82Xd3wfPgpvkwgNRNPmwKKd477hxJP_qwUO_Fpfq2OBlSj8P_gzG2Dz5n2Cw8N92qcXs0jRHMB6NajTmOVES0dxY4HChoxVoXWDUKDOHdC7iHxH_QrA9ArD4EAbW5kSUuq-Zux0w50bxkxZzCmiR54MqUv3l6gyBEF6lGhtYGZLhgrSIoPWRomHU_UnwV6lR6pl3K8H-yzpvN3_IG2VLAyxWIJhY1FdqLhDTMgD4oyIYJl_9K6mZKsygp2UJXcbljRRa_2Q_c6LII31c=",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9678600905&itemId=28941066211&vendorItemId=95812694155&traceid=V0-153-ef098b690b4701a0&clickBeacon=511ec7b0-fcc3-11f1-8cb8-8f65279f93d0%7E3&requestid=20261221071843429179182469&token=31850C%7CMIXED&pt=1&slot=2",
+   "source": "관심:갤럭시 버즈4 SM-R540",
+   "danawa_pcode": "106702613",
+   "model": "SM-R540",
+   "checked_at": "2026-12-21T07:18+09:00"
   },
   {
    "id": "9609807293",
