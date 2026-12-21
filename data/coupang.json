@@ -1,17 +1,105 @@
 {
- "collected_at": "2026-12-21T07:18+09:00",
+ "collected_at": "2026-12-21T10:33+09:00",
  "items": [
   {
-   "id": "8402956808",
-   "name": "요요쉬 강아지 배변패드 와인 플로랄와인향",
-   "price": 40480,
+   "id": "7833843870",
+   "name": "빌리프 모이스춰라이징 립밤",
+   "price": 35020,
    "rocket": true,
    "free_ship": false,
-   "category": "반려/애완용품",
-   "image": "https://thumbnail9.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/701a/16d3320805a746f3659bc42b6fd7250cfd0c92d8d62c9637031c4de63b2a.png",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=8402956808&itemId=19601012352&vendorItemId=90875125741&traceid=V0-143-92048c9a6f0119fc&pt=0&slot=20",
+   "category": "뷰티",
+   "image": "https://t4a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/117318984796444-e8ea4b7e-419c-448a-b1b6-669d332227a5.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=7833843870&itemId=21310609322&vendorItemId=88370160308&traceid=V0-143-d5a1ddae9132bcec&pt=0&slot=5",
    "source": "골드박스",
-   "checked_at": "2026-12-21T07:18+09:00"
+   "checked_at": "2026-12-21T10:33+09:00"
+  },
+  {
+   "id": "8327575463",
+   "name": "프리티케어 로봇청소기 물걸레 겸용 자율주행 강력흡입 자동충전 대용량",
+   "price": 121900,
+   "rocket": true,
+   "free_ship": false,
+   "category": "가전디지털",
+   "image": "https://t5c.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/c10d/b9490c40be8a599a8485f80fcb33f0d1661de48960d1573391a453923ddc.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=8327575463&itemId=24040659695&vendorItemId=91060893075&traceid=V0-143-c917cc132b6ee31a&pt=0&slot=8",
+   "source": "골드박스",
+   "checked_at": "2026-12-21T10:33+09:00"
+  },
+  {
+   "id": "9814502184",
+   "name": "쿠첸 더 핏 슬림 전기압력밥솥 10인용",
+   "price": 132050,
+   "rocket": true,
+   "free_ship": false,
+   "category": "가전디지털",
+   "image": "https://thumbnail1.coupangcdn.com/thumbnails/remote/512x512ex/image/1025_amir_coupang_oct_80k/cda0/73bfc11c372a94b244b0ace0cd3895c2b5b58310381bb3a8b170c48f4d5f.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9814502184&itemId=29393613702&vendorItemId=88616630194&traceid=V0-143-f7723b42fc76c641&pt=0&slot=9",
+   "source": "골드박스",
+   "checked_at": "2026-12-21T10:33+09:00"
+  },
+  {
+   "id": "7461118596",
+   "name": "에이지투웨니스 샤이닝드롭 에디션 핑크 팩트 12.5g 세트",
+   "price": 32900,
+   "rocket": true,
+   "free_ship": false,
+   "category": "뷰티",
+   "image": "https://t3c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/83584037216088-7289599d-7cae-42e3-bfa0-2cd9a513da73.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=7461118596&itemId=19447366392&vendorItemId=86558228792&traceid=V0-143-df4f94e983e0b377&pt=0&slot=11",
+   "source": "골드박스",
+   "checked_at": "2026-12-21T10:33+09:00"
+  },
+  {
+   "id": "6656799238",
+   "name": "넘버블록스 1-10 수학완구",
+   "price": 37000,
+   "rocket": true,
+   "free_ship": false,
+   "category": "완구/취미",
+   "image": "https://thumbnail7.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/390530903217952-25c80b77-6a33-4142-83c6-cceef38e410f.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=6656799238&itemId=15269791411&vendorItemId=82490328470&traceid=V0-143-a4ffb355f00f774c&pt=0&slot=17",
+   "source": "골드박스",
+   "checked_at": "2026-12-21T10:33+09:00"
+  },
+  {
+   "id": "9715018967",
+   "name": "밀레 아동키즈 눕시패딩 + 트레이닝 맨투맨 + 기모바지 세트",
+   "price": 66000,
+   "rocket": true,
+   "free_ship": false,
+   "category": "패션의류",
+   "image": "https://thumbnail9.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/08/31/11/2/3fd53b9b-4eee-44db-9525-6a8f9b7f2f15.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9715018967&itemId=29069307381&vendorItemId=95995555947&traceid=V0-143-05acbdda356fa070&pt=0&slot=24",
+   "source": "골드박스",
+   "checked_at": "2026-12-21T10:33+09:00"
+  },
+  {
+   "id": "9811283353",
+   "name": "LG전자 울트라기어 27G610A 27인치 게이밍모니터 IPS 200Hz 1ms FPS 컴퓨터 PC",
+   "price": 346000,
+   "rocket": false,
+   "free_ship": true,
+   "category": "가전디지털",
+   "image": "https://ads-partners.coupang.com/image1/qSjIgBbV57QdM0EgqY7HYYtnFTrldgXIayulwO3cFBz5WsOYOvJECn6mOFV3i97PZ2PJLKpglpHjbArZsNPkddB5EueqPpq-1IQzQxnhmQ69CDEg8pF4rmf41X0WClXKJNq5b7vWirST5tDzYvzJ4hfKGdADIYzpx9YdulywHYQF9DNGZEl1tGzUjborCLqPfU6dANT2QTnJyjkNYzWZX5Q9IvfE7-3vmfrsNDqIOrx9O3psRpfyO4Hsh3jwMdDpCvPeCWojGpzvyGJ9iuP442Tc0grMFbLCFfMOoBV1qZIuctheTJpTES_7Sqdr1hC1E4P7Fplaz1W0WLp5rBzbFvEgvySuj3HTPvQogipG32_2FkaWoKKYVaZS6XqJxUa36A5ZtmJKviGDGusiSF-dQ1J8NAXaxaYZRAJX3qPOjSe3Zgt32bSpGr7hT93DWK9ryo-165aonOK19SghrQTzLAjl3-iesNWKMvkhHCKyE1Awbc3hfG4wGe4stLd2TiI-NvrBimAcwgMjrtO3JJAHwKZWcPzPwyxh-BzfZ2WOWuvTW6tyOOAX9YrItTjOgg==",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9811283353&itemId=29382742897&vendorItemId=95816704887&traceid=V0-153-f8e595b612ff6f72&requestid=20261221103317038087782165&token=31850C%7CMIXED&pt=0&slot=2",
+   "source": "관심:모니터 27G610A",
+   "danawa_pcode": "97307420",
+   "model": "27G610A",
+   "checked_at": "2026-12-21T10:33+09:00"
+  },
+  {
+   "id": "9874830661",
+   "name": "LG전자 울트라기어 27G610A 27인치 게이밍모니터 IPS 200Hz 1ms FPS 컴퓨터 PC",
+   "price": 346000,
+   "rocket": false,
+   "free_ship": true,
+   "category": "가전디지털",
+   "image": "https://ads-partners.coupang.com/image1/0cdcDw-cxBQlWtSD0Y3iNxjhOFtxuZLFXtzspNf8rik3Wl2X88_AWSYZ4wB93vKjXsln7b4Jw_8DpH9tqwTEQ2pwJJ7xrRc5ezcw7dnbep-HYFX3GfWucsdujozJA7RXEA4_1PyMpbvVNBh3ndPyrf_r_zSaFv_Mt7rTg2DlUBNxDn-ba35uL_UQfxDixpesrJm8gx1NY086pXklHCtR_FMy-yNeGRmhxa-bDLVWvU-4aeJYqpoCcmKV3327apOK1nLa0i-CkAJ4cIlwoRkow1hKWsxYcr_zbngQNth2o36h1FMHOit8lup_ChpV3nU6D6oJzknyEFE4Z7WjE7Hj1ohlpAjEjnQeZnkM5A67AUZp1eV2EmpFOQJFBysgiYuDs76v624CgAfoa-LHqsyb4gYdDKp7aJb4qXtAYrJi4AB7YNDB0c4ZbHQ-iR7ydkY8R9R8mZoVROa5aFbb5E_GNIoYikBN33xXlbwv4poGwNVeo8S7nv2NBx10i9f3-FXtdmD1RJJ02rvRnDylA6CcIFDjS7z0BzUsEg0QmPgxjljJnvgUfyNeIikVigDc",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9874830661&itemId=29583766397&vendorItemId=95816704889&traceid=V0-153-cae6215e481e9180&requestid=20261221103317038087782165&token=31850C%7CMIXED&pt=0&slot=3",
+   "source": "관심:모니터 27G610A",
+   "danawa_pcode": "97307420",
+   "model": "27G610A",
+   "checked_at": "2026-12-21T10:33+09:00"
   },
   {
    "id": "9653068980",
@@ -82,34 +170,6 @@
    "danawa_pcode": "65920016",
    "model": "MXP63KH/A",
    "checked_at": "2026-12-21T03:17+09:00"
-  },
-  {
-   "id": "8955812055",
-   "name": "LG 코드제로 오브제컬렉션 A7 Core 흡입 전용 A720WA",
-   "price": 619000,
-   "rocket": false,
-   "free_ship": true,
-   "category": "가전디지털",
-   "image": "https://ads-partners.coupang.com/image1/b1P0lYY9geh-M0xyby7_BcJbvXh6I0VxtxGo_gYjX1Xl968hBCmCTze39uX7kWDfGc6aA40feYQR7fApjOUMl_b5BwoGRB-4XKadx0zfEOqiLkStrRUw3BTujupxuT--BFqDQlZigv1IZHiaXUgPFxdDmoh_Q_cVtaT_CYZBCTDVQUOMGRbXc4F2nHxYqNK2ExASMZE4sA1l6KUS6Eyh7oSuhzwTWz2vSzxk5ZrmAF2bk7jWMNaXeW5s0B-tM1infnE80WIjL5XO0tTNHJiSBJrmKjOJzw3TR9aHp7qr0KWx3tjZClqjys2Itqqg-Yt7_IJJlrrqla2NqSwfyUZyR1DT1yEyvArya5GzKDGzJIrZ5blMtYJQgQ-gl7HISsS4y-CtWtpyPe-UYmRnILd1QADsMw0iM_b5Z0aIKRSrZnNPrDVEPPFTiFwOLDW1trYoRK7J3fzA9qDJbmK8cBXQolLjCXB7m9mlHjOvAoAJNmxHc0m1_gfjbwBEZ0Gtygh9w6Wi9cRc13bNch3ZyYBszG8sRff6whjtYTsjE_DR87xCwN-s5nTLgPy-JjGW",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=8955812055&itemId=26201247436&vendorItemId=95195535302&traceid=V0-153-9d4dfae7f09d35ee&requestid=20261220221334813108260071&token=31850C%7CMIXED&pt=0&slot=3",
-   "source": "관심:LG 코드제로 A720WA",
-   "danawa_pcode": "123774957",
-   "model": "A720WA",
-   "checked_at": "2026-12-20T22:13+09:00"
-  },
-  {
-   "id": "9724972673",
-   "name": "LG전자 코드제로 A5 A520HC 흡입전용+컴팩트타워포함 에센스화이트 / W",
-   "price": 567730,
-   "rocket": false,
-   "free_ship": true,
-   "category": "가전디지털",
-   "image": "https://ads-partners.coupang.com/image1/zVCa7k0axSGoaeMBzY18YSGAOg6CIsQWXHfm9ffbuMz5JlC9jxhSChWzE15KDVDNxmEbr8Rw7C3kh21PlwxqPkuh9n3Cr94OlNLS-nn7OlDJ9-WamY7aJkbeb-hM7le_-mqrXDqiGe8Feyu51Eza3C38lztR5v93xtn3k66ClEZMPRy9yWUmKGG2_R9HcfT7cYGHmoUOQxXySJY4u3ncwI5P6-K6Cl-J2Ja2FUKk_eLtRVeK_dML8fnHHQheA3AXElDiFBEDUHeg0istX8kMQOKm35X7Caziz061ScYYeRAo2E76DzppHR5LL2xpZkAsWptaa6SKMhnZgdNN4gLqQBEpCHSjs4c7634JeJY-tnY2i0cMPslUplrTO8SxKkkLbLuw7-Lykcr5shn0mPDxa-Nqup5hQGnC39BdK7-cBGnJEjAezva91NYM5kyh4JjzkvjhHNJ2EYstx_fou-ZWkQROnIQpOwXJA8Z2xtYvGnW-lVXQlAFyDj5uvLO12uYz0Q0kiewbmdUti8BrL8bHjfUEN9RsViPNExMZlBojQEiDW_29jwhV0rI_",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9724972673&itemId=29102321874&vendorItemId=96085517310&traceid=V0-153-36b0a187f719c7a1&requestid=20261220221340330044460917&token=31850C%7CGM&pt=0&slot=1",
-   "source": "관심:LG 코드제로 A520HC",
-   "danawa_pcode": "124298640",
-   "model": "A520HC",
-   "checked_at": "2026-12-20T22:13+09:00"
   }
  ]
 }
