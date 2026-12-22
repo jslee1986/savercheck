@@ -1,18 +1,6 @@
 {
- "collected_at": "2026-12-22T12:30+09:00",
+ "collected_at": "2026-12-22T17:46+09:00",
  "items": [
-  {
-   "id": "5391887777",
-   "name": "알텐바흐 인덕션 헥사 통5중 스텐 프라이팬",
-   "price": 50000,
-   "rocket": true,
-   "free_ship": false,
-   "category": "주방용품",
-   "image": "https://thumbnail6.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2021/04/22/11/7/2e3764f5-df1d-4b9c-b78d-13cd319c4a2c.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=5391887777&itemId=8043971551&vendorItemId=75332578488&traceid=V0-143-e4fccfe841e56531&pt=0&slot=11",
-   "source": "골드박스",
-   "checked_at": "2026-12-22T12:30+09:00"
-  },
   {
    "id": "7657684704",
    "name": "삼익가구 에클레르 프리미엄 3인용 가죽 소파 + 쿠션 방문설치",
@@ -20,22 +8,22 @@
    "rocket": true,
    "free_ship": true,
    "category": "가구/홈인테리어",
-   "image": "https://thumbnail12.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/1810272899428441-a470bfff-4e8d-4347-b620-5f4ce5b43dcc.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=7657684704&itemId=20392549517&vendorItemId=87475269159&traceid=V0-143-c6f6d5dbc243d6e5&pt=0&slot=13",
+   "image": "https://thumbnail14.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/1810272899428441-a470bfff-4e8d-4347-b620-5f4ce5b43dcc.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=7657684704&itemId=20392549517&vendorItemId=87475269159&traceid=V0-143-c6f6d5dbc243d6e5&pt=0&slot=5",
    "source": "골드박스",
-   "checked_at": "2026-12-22T12:30+09:00"
+   "checked_at": "2026-12-22T17:46+09:00"
   },
   {
-   "id": "8583164804",
-   "name": "닌자 디텍트 파워 블렌더 프로",
-   "price": 188890,
+   "id": "8609413498",
+   "name": "티피링크 500만화소 회전형 홈 카메라 실외용",
+   "price": 99000,
    "rocket": true,
    "free_ship": false,
    "category": "가전디지털",
-   "image": "https://thumbnail8.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2025/02/05/15/0/579b4149-735f-49ed-bc99-c79932be1313.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=8583164804&itemId=24880539140&vendorItemId=91887325735&traceid=V0-143-c5c6747eee359168&pt=0&slot=22",
+   "image": "https://t5c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2025/02/20/17/1/7cda34bb-46c4-4e05-b7b6-c9412a66406f.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=8609413498&itemId=24969557885&vendorItemId=91975157683&traceid=V0-143-28ad184ac7b89c89&pt=0&slot=8",
    "source": "골드박스",
-   "checked_at": "2026-12-22T12:30+09:00"
+   "checked_at": "2026-12-22T17:46+09:00"
   },
   {
    "id": "9328765287",
@@ -44,10 +32,70 @@
    "rocket": true,
    "free_ship": false,
    "category": "패션잡화",
-   "image": "https://t4c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/214460115970973-9efb1b8b-85c5-4516-bff6-f6de18150ebd.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9328765287&itemId=27655932491&vendorItemId=87845107187&traceid=V0-143-1e394a5dfe1508e2&pt=0&slot=23",
+   "image": "https://thumbnail2.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/214460115970973-9efb1b8b-85c5-4516-bff6-f6de18150ebd.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9328765287&itemId=27655932491&vendorItemId=87845107187&traceid=V0-143-1e394a5dfe1508e2&pt=0&slot=10",
    "source": "골드박스",
-   "checked_at": "2026-12-22T12:30+09:00"
+   "checked_at": "2026-12-22T17:46+09:00"
+  },
+  {
+   "id": "8583164804",
+   "name": "닌자 디텍트 파워 블렌더 프로",
+   "price": 188890,
+   "rocket": true,
+   "free_ship": false,
+   "category": "가전디지털",
+   "image": "https://thumbnail5.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2025/02/05/15/0/579b4149-735f-49ed-bc99-c79932be1313.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=8583164804&itemId=24880539140&vendorItemId=91887325735&traceid=V0-143-c5c6747eee359168&pt=0&slot=12",
+   "source": "골드박스",
+   "checked_at": "2026-12-22T17:46+09:00"
+  },
+  {
+   "id": "181930198",
+   "name": "코리아보드게임즈 모두의마블 메가 디럭스 보드게임",
+   "price": 53800,
+   "rocket": true,
+   "free_ship": false,
+   "category": "완구/취미",
+   "image": "https://t5a.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/3324/08b7ee53cddb5d17f813c3c5dfdf806e531308b1d76637ab900ae206379f.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=181930198&itemId=521199447&vendorItemId=4347266628&traceid=V0-143-20b2a6b96f1d4a43&pt=0&slot=17",
+   "source": "골드박스",
+   "checked_at": "2026-12-22T17:46+09:00"
+  },
+  {
+   "id": "9180836948",
+   "name": "넘버블록스 사운드 패드 세트",
+   "price": 39900,
+   "rocket": true,
+   "free_ship": false,
+   "category": "도서/음반",
+   "image": "https://thumbnail13.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2025/11/11/9/3/80a809a0-7871-4943-af52-475e33e54d95.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9180836948&itemId=27074657935&vendorItemId=94042969013&traceid=V0-143-ac9e6a068fe24005&pt=0&slot=19",
+   "source": "골드박스",
+   "checked_at": "2026-12-22T17:46+09:00"
+  },
+  {
+   "id": "7365909164",
+   "name": "일본 산토리 펩시 빅 제로 생 콜라",
+   "price": 35870,
+   "rocket": false,
+   "free_ship": false,
+   "category": "식품",
+   "image": "https://thumbnail12.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/57ed/4343eb5c5577f66fab78e677c6bd75b9be1d223ea6991c40a0213ce3c92c.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=7365909164&itemId=21655220954&vendorItemId=92375626123&traceid=V0-143-7909301fd8fcaea2&pt=0&slot=22",
+   "source": "골드박스",
+   "checked_at": "2026-12-22T17:46+09:00"
+  },
+  {
+   "id": "6079713270",
+   "name": "홈플래닛 리모컨 컨벡션 히터",
+   "price": 49990,
+   "rocket": true,
+   "free_ship": false,
+   "category": "가전디지털",
+   "image": "https://thumbnail13.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/4263455229786188-38839181-a2b0-4095-b618-d1aa9b743c9d.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=6079713270&itemId=11263804258&vendorItemId=78540732876&traceid=V0-143-a6f66cdb486fc4cc&pt=0&slot=23",
+   "source": "골드박스",
+   "checked_at": "2026-12-22T17:46+09:00"
   },
   {
    "id": "9882118439",
@@ -90,20 +138,6 @@
    "danawa_pcode": "18155051",
    "model": "ECAM350.15.B",
    "checked_at": "2026-12-22T10:21+09:00"
-  },
-  {
-   "id": "6714055840",
-   "name": "드롱기 전자동 에스프레소 커피메이커 ECAM22.110.B, ECAM22.110.B",
-   "price": 508500,
-   "rocket": true,
-   "free_ship": false,
-   "category": "가전디지털",
-   "image": "https://ads-partners.coupang.com/image1/W4gnFP3XqSQ2WqaEW0f1yrafdZpdxxuBm1pXqVZQ54OoxJoSbxxOniZiqsiafXerOQ8C3GgI2b1tdXY0mhXNDYYA88HRlyJ-nxFAElJAWOIp6u41-LuilgilM7Dz6NUHu0mqzPbhafTSHi7z0XWUb52wcd6Vh7mVDH7CVqzoiBCYm9bn77nBRQbXHCgL3L9l95tyTe6yVWDWCosimwp_1ej3-NfXK2tppHqZmZCB5fAc8xcemgyt3tGsyA0ASUfgXso--5bi1dmicWxWt4j6gKjd3kx57b78Pd1qb51B-jCk4G9QeG5Ln5QbgsF4zCjlX-ePEIRNMHrCR6uTnqNw_Pz8gE9Vs06xWbvFxn63c440cLxHmPHHyy06whiL-lMYohmrbm4Ru3NC7A8lzF0l94BqT02XCSyE4iBlmuQ-dy4F4m05NrryTn8NGRm-d8_QbDOC4JEaX76-bicjlxOrIyGjSW9RwbettSinS5P6Q20SjYjyQed6dfsQO2vRYNFJnwFQvdG2pfDfzSKCHCVva6YzE8mBrm4FwQ==",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=6714055840&itemId=15596625884&vendorItemId=93446566546&traceid=V0-153-270f21b0b86d33ff&clickBeacon=b248aae0-fd6f-11f1-852d-7d151f36169f%7E3&requestid=20261222035239895277701557&token=31850C%7CMIXED&pt=1&slot=1",
-   "source": "관심:드롱기 ECAM22.110.B",
-   "danawa_pcode": "4808917",
-   "model": "ECAM22.110.B",
-   "checked_at": "2026-12-22T03:52+09:00"
   }
  ]
 }
