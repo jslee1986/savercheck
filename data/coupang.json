@@ -1,18 +1,6 @@
 {
- "collected_at": "2026-12-24T20:24+09:00",
+ "collected_at": "2026-12-25T03:41+09:00",
  "items": [
-  {
-   "id": "9814445716",
-   "name": "[로켓프레시] 스타벅스 크리스마스 트리바움쿠헨 (냉동)",
-   "price": 36000,
-   "rocket": true,
-   "free_ship": false,
-   "category": "로켓프레시",
-   "image": "https://thumbnail4.coupangcdn.com/thumbnails/remote/512x512ex/image/rs_quotation_api/6kixd9z7/4f43711e8bba480f93997449a00ae6c9.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9814445716&itemId=29393424818&vendorItemId=96304633401&traceid=V0-143-5e9d9dbb0e2a18ca&pt=0&slot=2",
-   "source": "골드박스",
-   "checked_at": "2026-12-24T20:24+09:00"
-  },
   {
    "id": "9625166204",
    "name": "2026년형 NICESUN 고온 스팀청소기 1300W 7in1 멀티 스팀클리너 바닥 욕실 주방 살균 청소",
@@ -20,46 +8,10 @@
    "rocket": true,
    "free_ship": false,
    "category": "가전디지털",
-   "image": "https://thumbnail5.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/14c0/9a763b8cd13d471b34c6f224500f435ef762ed169558e218b72049605d4a.png",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9625166204&itemId=28744812055&vendorItemId=95659056340&traceid=V0-143-ebc72a718001e94b&pt=0&slot=3",
+   "image": "https://t4c.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/14c0/9a763b8cd13d471b34c6f224500f435ef762ed169558e218b72049605d4a.png",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9625166204&itemId=28744812055&vendorItemId=95659056340&traceid=V0-143-ebc72a718001e94b&pt=0&slot=4",
    "source": "골드박스",
-   "checked_at": "2026-12-24T20:24+09:00"
-  },
-  {
-   "id": "8527603747",
-   "name": "닌자 프로페셔널 블렌더 2.0",
-   "price": 189900,
-   "rocket": true,
-   "free_ship": false,
-   "category": "가전디지털",
-   "image": "https://thumbnail3.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/f7ee/58733c65d36d6bf1c3a7f350038027eaf0748804d94deae13900cdc4d385.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=8527603747&itemId=24691428669&vendorItemId=91701244753&traceid=V0-143-9ae037c55e9976f5&pt=0&slot=8",
-   "source": "골드박스",
-   "checked_at": "2026-12-24T20:24+09:00"
-  },
-  {
-   "id": "9580719333",
-   "name": "보니애가구 에르고 블리넌 패브릭 3세대 리클라이너 슬라이드 무빙 모션 4인 소파 + 필로우형 쿠션 3p 세트 방문설치",
-   "price": 707000,
-   "rocket": true,
-   "free_ship": true,
-   "category": "가구/홈인테리어",
-   "image": "https://t1c.coupangcdn.com/thumbnails/remote/512x512ex/image/rs_quotation_api/lu8ixaro/e08680ad642e4eed8972c84ca261ae8f.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9580719333&itemId=28598486498&vendorItemId=95522086482&traceid=V0-143-cba819b851935c03&pt=0&slot=10",
-   "source": "골드박스",
-   "checked_at": "2026-12-24T20:24+09:00"
-  },
-  {
-   "id": "1936936",
-   "name": "해피콜 인덕션 넘침방지 3중 IH 스테인레스 곰솥냄비",
-   "price": 56870,
-   "rocket": true,
-   "free_ship": false,
-   "category": "주방용품",
-   "image": "https://thumbnail15.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2170244593840309-33014916-73bd-41dd-9f37-10064bd171e6.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=1936936&itemId=382936945&vendorItemId=3000146404&traceid=V0-143-a6b819649afb9d5e&pt=0&slot=17",
-   "source": "골드박스",
-   "checked_at": "2026-12-24T20:24+09:00"
+   "checked_at": "2026-12-25T03:41+09:00"
   },
   {
    "id": "331102358",
@@ -68,34 +20,46 @@
    "rocket": true,
    "free_ship": false,
    "category": "완구/취미",
-   "image": "https://thumbnail1.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/cfc0/5128bb3f085961bc526cd3a8aa2ad771163afb9322f0d0655cbebf112d91.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=331102358&itemId=1057990377&vendorItemId=70049545690&traceid=V0-143-bf3ea6d99caa8c2c&pt=0&slot=20",
+   "image": "https://t5a.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/cfc0/5128bb3f085961bc526cd3a8aa2ad771163afb9322f0d0655cbebf112d91.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=331102358&itemId=1057990377&vendorItemId=70049545690&traceid=V0-143-bf3ea6d99caa8c2c&pt=0&slot=5",
    "source": "골드박스",
-   "checked_at": "2026-12-24T20:24+09:00"
+   "checked_at": "2026-12-25T03:41+09:00"
   },
   {
-   "id": "8259269654",
-   "name": "쿠첸 2.1기압 121 IH 전기압력밥솥 10인용",
-   "price": 274550,
+   "id": "8035166469",
+   "name": "엑스원드라이브 라이더 킥보드 XA-125",
+   "price": 54800,
    "rocket": true,
    "free_ship": false,
+   "category": "스포츠/레저용품",
+   "image": "https://thumbnail9.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/1096891073157898-7376f176-a04f-43c4-a527-5b522267759a.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=8035166469&itemId=22479069140&vendorItemId=89521599093&traceid=V0-143-35b7b9658ae00fce&pt=0&slot=7",
+   "source": "골드박스",
+   "checked_at": "2026-12-25T03:41+09:00"
+  },
+  {
+   "id": "9115999242",
+   "name": "마이디어 통돌이 세탁기 MA200W100/WW-KR 10kg 방문설치",
+   "price": 319000,
+   "rocket": true,
+   "free_ship": true,
    "category": "가전디지털",
-   "image": "https://t1c.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/ca68/79db9cc2e0f96857f671b6c29a3005cfcf3817457fffcf913cf5c2bc118f.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=8259269654&itemId=14109982875&vendorItemId=81357007378&traceid=V0-143-664dd2359d14f51c&pt=0&slot=24",
+   "image": "https://thumbnail10.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/09/23/16/1/0c544427-6926-46ff-8749-005f16762a7e.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9115999242&itemId=26812425820&vendorItemId=96095254830&traceid=V0-143-0d8e543e9762dcdf&pt=0&slot=12",
    "source": "골드박스",
-   "checked_at": "2026-12-24T20:24+09:00"
+   "checked_at": "2026-12-25T03:41+09:00"
   },
   {
-   "id": "6870300664",
-   "name": "라비킷 주니어베개 + 커버",
-   "price": 70400,
+   "id": "8200306598",
+   "name": "우고래빗 올웨이즈 하루견과",
+   "price": 37900,
    "rocket": true,
    "free_ship": false,
-   "category": "가구/홈인테리어",
-   "image": "https://t4a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/3489412525097948-bb5a01b8-e31b-4c61-836e-e84d54c5475e.jpeg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=6870300664&itemId=16432838200&vendorItemId=83623649740&traceid=V0-143-11ff462c3f8977e8&pt=0&slot=25",
+   "category": "식품",
+   "image": "https://thumbnail6.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/0826/f3b835cb4a3f2b9b5d46795cc472fed0e1f928b55070f4f2d9deedb18118.png",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=8200306598&itemId=23503869065&vendorItemId=90572633137&traceid=V0-143-f5e382e047628f34&pt=0&slot=19",
    "source": "골드박스",
-   "checked_at": "2026-12-24T20:24+09:00"
+   "checked_at": "2026-12-25T03:41+09:00"
   },
   {
    "id": "5490780769",
@@ -105,9 +69,51 @@
    "free_ship": false,
    "category": "완구/취미",
    "image": "https://thumbnail4.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/545818662104536-c93b9509-ebfb-4bce-b0f1-9bde6be40eaa.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=5490780769&itemId=19803503719&vendorItemId=75787169288&traceid=V0-143-585f865a6b976e4a&pt=0&slot=28",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=5490780769&itemId=19803503719&vendorItemId=75787169288&traceid=V0-143-585f865a6b976e4a&pt=0&slot=23",
    "source": "골드박스",
-   "checked_at": "2026-12-24T20:24+09:00"
+   "checked_at": "2026-12-25T03:41+09:00"
+  },
+  {
+   "id": "9072150510",
+   "name": "실시간통역 우애스크 익스펜션 에어팟4 번역기 (MXP63KH/A) AI 동시통역 이어폰",
+   "price": 262200,
+   "rocket": false,
+   "free_ship": true,
+   "category": "가전디지털",
+   "image": "https://ads-partners.coupang.com/image1/dlg01NdrOl0JjfO1dpiYYJiZN0ihjyLxNDpfbsCge7LYxpvuievcTgqTZGlJCQrNDQVDkTZUKU48TVw8z7fWa3GMFo9oj7HAjqyr3ndMVLHyN8PROwaSJqRZP_JJnWnd88pQTG3Zy0C-gQkG9_hpm_gpxGQ_VuSjZD6O_m0UplZ5GmGMrGYlASnjCH0GTjJQzgMUYJYbzB074I_wQ0AISM9z5AtCQTApFXmXEFBgbEAd7Q9D96rfXzzaeB-6_XNBeI7w1K70FR0jbNoyDh0gwGDKwd-s3b_Z-zl6BitKnhltzqbNknjAxS0gJw7twOPKdE0mLbmXGjY0_xZuvqMQqnkDvVKdxrT7AOHN_quh9qs_XBUMbVnk4x572jEhZ6naEwno9GjxCsrWWY43xpVgfTROuFiRjXxZVhVr70vv9hiGEzE9XnHM0S0PlU3PYlKdH3uoqKvK7tFSOhei6ep7uEt_jqtTcTCC0k4psYoUyK9D9cXISfaUe382-mRIl1UEreQt0KStUGBXYtjzXU-F03GCnVlzjb75cWwynJ76QKf1q0cAnQRXlbsZ",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9072150510&itemId=26643948017&vendorItemId=93616600880&traceid=V0-153-626f5f41a4469e2d&requestid=20261225034054473082849174&token=31850C%7CGM&pt=0&slot=1",
+   "source": "관심:에어팟4 MXP63KH/A",
+   "danawa_pcode": "65920016",
+   "model": "MXP63KH/A",
+   "checked_at": "2026-12-25T03:41+09:00"
+  },
+  {
+   "id": "9432223109",
+   "name": "삼성전자 갤럭시 버즈4 프로 블루투스 이어폰 유럽 버젼, 블랙, SM-R640",
+   "price": 288350,
+   "rocket": false,
+   "free_ship": false,
+   "category": "가전디지털",
+   "image": "https://ads-partners.coupang.com/image1/NEKKhRqPZyAHEJ34NHCo1MccM8KtCPDXuGMUt3qRUMNu1XETrvEPjPMx4pWCG6aYDX4zUBiLPHNuaqkIrbgVNPLE554TPYIqJ8NLTVnVn9rMN-H89tXZstXiF6rg-BoyxaNfpZS35g2aqQYANnX_E8_yCfVQUHWByk0cxuPNCAQz1JBRnKoDsq4G_Q1pnT_15nhuzoJNwFJ_Ui_xANogxjsfj7zavQjAwXn7QvTA0VQVyq6Alj73oqEP4opFiwDF6IvFGshd1kFK3FjDvBISRGaowdls2u81wXRAQ24uNtLsEaLuDMjmnUtiSk1IK_PaX86nor8nYyoYxkhldnPVVYbgFRk6SIEH__poxiHFxYY_HWOnTXWc526a9sa2En2_OPbGXhLsvsvGqog0mUTzKynqilBWuI9bh0nF_EMoQd7ScZUH60pHMx89Hu63f5EbO7mFyPp1F-amLFRaqXzICpDwAlpVXAHBj5Pa3MMEGAGad_4CYzrpnmObWc461bDSwPYBe37CR6Lx1pgKl-ArtmsVQk9Jwxz2-q04cxWEwNs0gw==",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9432223109&itemId=28045182415&vendorItemId=95002089875&traceid=V0-153-549b61bb6c28258a&clickBeacon=91a3da60-ffc9-11f1-9209-4293503b0109%7E3&requestid=20261225034102151205719208&token=31850C%7CMIXED&pt=1&slot=1",
+   "source": "관심:갤럭시 버즈4 프로 SM-R640",
+   "danawa_pcode": "106702589",
+   "model": "SM-R640",
+   "checked_at": "2026-12-25T03:41+09:00"
+  },
+  {
+   "id": "9654381905",
+   "name": "삼성 갤럭시 버즈4 프로 SM-R640 이어버드 왼쪽(L) 낱개 단품 (새상품), 화이트, SM-R640(L)",
+   "price": 104900,
+   "rocket": false,
+   "free_ship": false,
+   "category": "가전디지털",
+   "image": "https://ads-partners.coupang.com/image1/pR1E9Civxwp-MHVlpYu6SCoMtNxPkoGBPzzVDBTs-Xa2BCPsLW_tcD-T0LLQP-m9qA2L3YO38_swZOc7jCqtACQJa1rRyNHbwE-S-RtoIkNDfyPB2-kUQLXl-kgpXb1CdEHsxoQswRX7Rasi7CEobTwG4HM-HRedhFM8zdVXSfp_2Lc9OsZTBOE6ezbPStldhpvxQBUKlj_Wzb63Ppb-e1crWtNlB2Gc89fFNSiop3mMwHuweDliME88LjOpfblm9U4XWuwrJjohmM5oCSKOIonR9l9hVMCBsducMU1bFFQVQ41NqrX5oftyFh9nyf45QUEu1XYXYYrOR4_w5MJ6AMenZSFGZe13262Z5Nnl4qF7XEHsg6QYN707EneYGs6Agq-VZ8El3yweUH34HHFrG9Ui-MgK6-PlA00C8xt3KZLhgF7KSB6TJWQFAd_4RasSLBx-7-xOrLwmcM6SrS8R9vvA_Ap1vstu6zlK5Bo6eOiSF3m5s5wYeCq7FTO5v7ccH_ct_UEbWcdaADrbe5ZX74P-p352_rKwrK74RzPgYV4e-A==",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9654381905&itemId=28858028400&vendorItemId=95645741034&traceid=V0-153-40f735ec2ec60713&clickBeacon=91a3da60-ffc9-11f1-98ab-8dab2d05c5ee%7E3&requestid=20261225034102151205719208&token=31850C%7CMIXED&pt=1&slot=2",
+   "source": "관심:갤럭시 버즈4 프로 SM-R640",
+   "danawa_pcode": "106702589",
+   "model": "SM-R640",
+   "checked_at": "2026-12-25T03:41+09:00"
   },
   {
    "id": "9724972673",
@@ -150,34 +156,6 @@
    "danawa_pcode": "108367196",
    "model": "VR90F01SAG",
    "checked_at": "2026-12-24T20:24+09:00"
-  },
-  {
-   "id": "9753794706",
-   "name": "키친아트 라팔 에어 오븐 글라스 에어프라이어 6L+4L 대용량 에어프라이기, 블랙, KAEK-ST0604S",
-   "price": 119000,
-   "rocket": false,
-   "free_ship": true,
-   "category": "가전디지털",
-   "image": "https://ads-partners.coupang.com/image1/EnL3557lZa9zWoMDEm-IadZo1ia94FgwZd1uvl94ibgDokim9GOXyi-YtAICOFGphbJ0wZV20tDJuiE8NrCCazYDxaF9PY4r6LFFRVtWD2BinHwGt086dXHcydvVHGg9LHIFwfvEomov6FLJP4iL-2DKNtD8bi-NrhVNwHOYRQH7kVEGgKqZGOdhEhFWMuPkhm1tKPWeo5CQaKqp-tWodtWD3ehznpUPUFb_ntt2wV_kBPwQ2zOQ48dvRnofz6Ce28ga6todeSqp8EZqMvi3cfOqJ71gRoUJI7XMx19gXxN1NjgIZj0r9LKrivigPoPo4vyie7zscIc9IOqoVCpLcAt2X5DmfVrcuoCl4smZuN20hiWet8oXTXT83jFLw47OiQaWcrD_KqwjUGf6dxMqqzcsHuyrPhqQhdCF8l4LKf_yTfQxp0VRdBUoqnAydu3y11trhOXzGh2eWsUF2q5Tso7owBzOfKnI-NyKm-ieVkgkLZ9ucQ409LcYq3M6_-BxvQB3docRvaxcu3pUDAiekwPnuf1dHwIfE84Uaw6_B8TLzg==",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9753794706&itemId=29205469806&vendorItemId=96125658938&traceid=V0-153-1c3884f37dc4dbbd&clickBeacon=d9ab2930-ff47-11f1-96e9-373d71025ed8%7E3&requestid=20261224121228433231131673&token=31850C%7CMIXED&pt=1&slot=1",
-   "source": "관심:에어프라이어 KAEK-ST0604S",
-   "danawa_pcode": "124469402",
-   "model": "KAEK-ST0604S",
-   "checked_at": "2026-12-24T12:12+09:00"
-  },
-  {
-   "id": "8955812055",
-   "name": "LG 코드제로 오브제컬렉션 A7 Core 흡입 전용 A720WA",
-   "price": 623110,
-   "rocket": false,
-   "free_ship": true,
-   "category": "가전디지털",
-   "image": "https://ads-partners.coupang.com/image1/ndPALu2O_jwdDsfAnSbrXGyoYq_QBrCyja_gvAKCL6zS7aDO4FrnQ3KPRYmk8aFmmfvlbdlUvN8daavk0dW-Oyq51lYX33Y6UNR5ncEDEFMfCnbDrtcEpkRjDn2MLjKlyxMVRCIRUQKEjrO9Ty4hxl_IFW-ejhw59QPw3V400pI2v4_yRAJ-5w0ezwFCdnEJ69edeXyTdtCRKvBBCKHVb0PGRaBQT7xnKRuL7b1Q6skUXM5tof_mxPoroMCYY0AfabQpe_98Uvpm2BgV00BLSEgNd7KIbUwoX7UUhRIe8gUQDCwYAcHRJSyNCCk3iEK8iHP1GPBGBegoF3VJCyuKLlv1jZtbPoLw3PfwVnYVdNopOZNChRrDlWtntPe1Co3t765A88slSWCoM1n6k1YquqS9CDEhj3nEBMPjsFT0j2tv8RHbnxDG6RZjDqAndENBlzDJl4Bzrh88G6WMJx2wXOq7BorJbZeZUMeMCX2C68cULw5UJM_Wu3pZGx2aHeFNkFzpSd3BDaV7e1Lq0VdPqpKz6YduIl51KiHrX7b4omlxwQolJfDNBoVYUZFe",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=8955812055&itemId=26201247436&vendorItemId=94424415682&traceid=V0-153-9d4dfae7f09d35ee&requestid=20261224121233211324635900&token=31850C%7CMIXED&pt=0&slot=3",
-   "source": "관심:LG 코드제로 A720WA",
-   "danawa_pcode": "123774957",
-   "model": "A720WA",
-   "checked_at": "2026-12-24T12:12+09:00"
   }
  ]
 }
