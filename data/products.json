@@ -3602,19 +3602,19 @@
  "8574506645": {
   "id": "8574506645",
   "name": "락앤락 튼튼한 빨래건조대",
-  "price": 39030,
+  "price": 37710,
   "rocket": true,
   "free_ship": false,
   "category": "생활용품",
-  "image": "https://thumbnail10.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/01/05/9/1/62418ed4-4106-4e4d-aedc-39c9478eb8ee.jpg",
-  "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=8574506645&itemId=27498053069&vendorItemId=94463149222&traceid=V0-143-482157f856d97ae5&pt=0&slot=22",
+  "image": "https://t4a.coupangcdn.com/thumbnails/remote/512x512ex/image/1025_amir_coupang_oct_80k/07f7/e8d9099d762eba35d90c34e8f4252263aad56b85eb73e4df2426a23d94fc.jpg",
+  "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=8574506645&itemId=8483389965&vendorItemId=75770913139&traceid=V0-143-482157f856d97ae5&pt=0&slot=9",
   "source": "골드박스",
-  "checked_at": "2026-12-15T13:59+09:00",
+  "checked_at": "2026-12-26T08:54+09:00",
   "config": "",
   "first_seen": "2026-11-29T09:32+09:00",
-  "last_seen": "2026-12-15T13:59+09:00",
-  "last_price": 39030,
-  "last_obs_day": "2026-12-15"
+  "last_seen": "2026-12-26T08:54+09:00",
+  "last_price": 37710,
+  "last_obs_day": "2026-12-26"
  },
  "7464911150": {
   "id": "7464911150",
@@ -7666,6 +7666,23 @@
   "first_seen": "2026-12-26T04:46+09:00",
   "last_seen": "2026-12-26T04:46+09:00",
   "last_price": 139000,
+  "last_obs_day": "2026-12-26"
+ },
+ "9811735867": {
+  "id": "9811735867",
+  "name": "뉴발란스키즈 에센셜 롱 다운점퍼",
+  "price": 210250,
+  "rocket": true,
+  "free_ship": false,
+  "category": "패션의류",
+  "image": "https://t1c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/11/09/15/4/c95f54fd-27fb-4271-a452-03ad4c7c3133.jpg",
+  "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9811735867&itemId=29384266186&vendorItemId=96295857251&traceid=V0-143-f79a0ff2b339f282&pt=0&slot=19",
+  "source": "골드박스",
+  "checked_at": "2026-12-26T08:54+09:00",
+  "config": "",
+  "first_seen": "2026-12-26T08:54+09:00",
+  "last_seen": "2026-12-26T08:54+09:00",
+  "last_price": 210250,
   "last_obs_day": "2026-12-26"
  }
 }

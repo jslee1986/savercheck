@@ -1,65 +1,29 @@
 {
- "collected_at": "2026-12-26T04:46+09:00",
+ "collected_at": "2026-12-26T08:54+09:00",
  "items": [
   {
-   "id": "8906599125",
-   "name": "키루에 폴딩 수납장 리빙박스 수납 정리함 접이식 보관함 다용도 수납함 플라스틱 수납함 사물함 정리함 리빙박스수납박스 대형가정용 장난감 수납장 옷정리함",
-   "price": 31500,
+   "id": "8574506645",
+   "name": "락앤락 튼튼한 빨래건조대",
+   "price": 37710,
    "rocket": true,
    "free_ship": false,
-   "category": "가구/홈인테리어",
-   "image": "https://t3a.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/2791/6ece3cd6a62056826f9746892dcc141af74eb21b2c2583401dfa54b7dce7.png",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=8906599125&itemId=29268514329&vendorItemId=96273605127&traceid=V0-143-0e8f1aba4aede783&pt=0&slot=7",
+   "category": "생활용품",
+   "image": "https://t4a.coupangcdn.com/thumbnails/remote/512x512ex/image/1025_amir_coupang_oct_80k/07f7/e8d9099d762eba35d90c34e8f4252263aad56b85eb73e4df2426a23d94fc.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=8574506645&itemId=8483389965&vendorItemId=75770913139&traceid=V0-143-482157f856d97ae5&pt=0&slot=9",
    "source": "골드박스",
-   "checked_at": "2026-12-26T04:46+09:00"
+   "checked_at": "2026-12-26T08:54+09:00"
   },
   {
-   "id": "7305768602",
-   "name": "드롱기 마그니피카 에보 전자동 커피머신",
-   "price": 733230,
+   "id": "9811735867",
+   "name": "뉴발란스키즈 에센셜 롱 다운점퍼",
+   "price": 210250,
    "rocket": true,
    "free_ship": false,
-   "category": "가전디지털",
-   "image": "https://t3c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/52242040658357-99bf5cc9-78ec-4ec9-9def-a84efd729167.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=7305768602&itemId=18705171851&vendorItemId=85838543165&traceid=V0-143-5025584c7d16362e&pt=0&slot=8",
+   "category": "패션의류",
+   "image": "https://t1c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/11/09/15/4/c95f54fd-27fb-4271-a452-03ad4c7c3133.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9811735867&itemId=29384266186&vendorItemId=96295857251&traceid=V0-143-f79a0ff2b339f282&pt=0&slot=19",
    "source": "골드박스",
-   "checked_at": "2026-12-26T04:46+09:00"
-  },
-  {
-   "id": "8642176730",
-   "name": "더함 미니 92L 1도어 냉장고",
-   "price": 159000,
-   "rocket": true,
-   "free_ship": false,
-   "category": "가전디지털",
-   "image": "https://t2a.coupangcdn.com/thumbnails/remote/512x512ex/image/1025_amir_coupang_oct_80k/8e52/6d44a3b4aff5a8e31cdf005dd9a961efe39e3056df172c17a8953182232d.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=8642176730&itemId=17437364697&vendorItemId=84606189161&traceid=V0-143-610809fd07146508&pt=0&slot=14",
-   "source": "골드박스",
-   "checked_at": "2026-12-26T04:46+09:00"
-  },
-  {
-   "id": "9323145314",
-   "name": "티피링크 4K 8백만 화소 실내용 회전형 AI 홈 보안 Wi-Fi 카메라",
-   "price": 78700,
-   "rocket": true,
-   "free_ship": false,
-   "category": "가전디지털",
-   "image": "https://thumbnail1.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/01/21/14/7/98434993-97e4-48e9-86cb-413b095cc0c1.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9323145314&itemId=27634309424&vendorItemId=94597085611&traceid=V0-143-8157fe197ab50b46&pt=0&slot=15",
-   "source": "골드박스",
-   "checked_at": "2026-12-26T04:46+09:00"
-  },
-  {
-   "id": "9259451183",
-   "name": "도루코 인덕션 포레스타 시즌3 IH 쿡웨어 5종 세트",
-   "price": 139000,
-   "rocket": true,
-   "free_ship": false,
-   "category": "주방용품",
-   "image": "https://thumbnail10.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/15123945482173-68490754-c778-4d34-a14e-db48a009acf6.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9259451183&itemId=27395628227&vendorItemId=94361379051&traceid=V0-143-dcedb1a3e206304c&pt=0&slot=16",
-   "source": "골드박스",
-   "checked_at": "2026-12-26T04:46+09:00"
+   "checked_at": "2026-12-26T08:54+09:00"
   },
   {
    "id": "6714055840",
