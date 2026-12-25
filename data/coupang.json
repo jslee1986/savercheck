@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-25T11:46+09:00",
+ "collected_at": "2026-12-25T14:50+09:00",
  "items": [
   {
    "id": "8906599125",
@@ -8,10 +8,10 @@
    "rocket": true,
    "free_ship": false,
    "category": "가구/홈인테리어",
-   "image": "https://thumbnail2.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/2791/6ece3cd6a62056826f9746892dcc141af74eb21b2c2583401dfa54b7dce7.png",
+   "image": "https://t4c.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/2791/6ece3cd6a62056826f9746892dcc141af74eb21b2c2583401dfa54b7dce7.png",
    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=8906599125&itemId=29268514329&vendorItemId=96273605127&traceid=V0-143-0e8f1aba4aede783&pt=0&slot=2",
    "source": "골드박스",
-   "checked_at": "2026-12-25T11:46+09:00"
+   "checked_at": "2026-12-25T14:50+09:00"
   },
   {
    "id": "9616110980",
@@ -20,10 +20,36 @@
    "rocket": true,
    "free_ship": false,
    "category": "가전디지털",
-   "image": "https://thumbnail2.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/06/23/17/7/994ab80a-5954-4f00-a73d-556f2fdbb119.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9616110980&itemId=28714434734&vendorItemId=95655098067&traceid=V0-143-d80060809e243ef2&pt=0&slot=9",
+   "image": "https://thumbnail12.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/06/23/17/7/994ab80a-5954-4f00-a73d-556f2fdbb119.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9616110980&itemId=28714434734&vendorItemId=95655098067&traceid=V0-143-d80060809e243ef2&pt=0&slot=13",
    "source": "골드박스",
-   "checked_at": "2026-12-25T11:46+09:00"
+   "checked_at": "2026-12-25T14:50+09:00"
+  },
+  {
+   "id": "7305768602",
+   "name": "드롱기 마그니피카 에보 전자동 커피머신",
+   "price": 733230,
+   "rocket": true,
+   "free_ship": false,
+   "category": "가전디지털",
+   "image": "https://t2c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/52242040658357-99bf5cc9-78ec-4ec9-9def-a84efd729167.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=7305768602&itemId=18705171851&vendorItemId=85838543165&traceid=V0-143-5025584c7d16362e&pt=0&slot=21",
+   "source": "골드박스",
+   "checked_at": "2026-12-25T14:50+09:00"
+  },
+  {
+   "id": "7442148926",
+   "name": "쿠쿠 2기압 트윈프레셔 마스터셰프 6인용 압력밥솥 CRP-LHTR0610FW",
+   "price": 342050,
+   "rocket": false,
+   "free_ship": true,
+   "category": "가전디지털",
+   "image": "https://ads-partners.coupang.com/image1/OuqWUL2mF9RwrAkpOhMUyYJh5WIphLymfkKLXIADcpiivwYYsqnMfca-Flj27cNqLsaOhD-lnjFSRFQgODWOjnxv5unro3lBVQOM_bJh8XfNiT72JGpGpuf3DRYRKBMiqrwL5VrB3hkjdJ6_giO4fkrKg_FhgDKGzDdNJhXNCfsI2DmLkUVtI2jNIBvOYNRJFx1iMBAsOfEAdF17QQ-taidsHB5TivL8zcBJ0IyzSbJqirdAkgvbYX9aSUx9pXrDXrXI9eSMlu4eVBQ18heOah2OMsNtXOm4JFJtq16WdXyjNGG16DysLqq5X3-LFqTu74PqjDfUG7gjBuMzgsQwrmnlcuXcdEjDgqQZOsS7WKBhT0QJAPv36Wsesmo_gFA9VubNAygdB8d7X0c2oPVrPAmL1AvnpZCM9aFUPRYS5dJHoGKaZgDprZEHKVQw5z-YvM47IiPnxTjfypDfvE8GZtPX4D0-bK9wSSbYv4esuD2IV0tn3VM0eFNZNWKMy0vljcJ2CRtZU3HEtogLJO7_Jf6uqWXu86PImibwsFE4Yl36Nunr2KMB-mH7W1JvHg==",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=7442148926&itemId=19354767549&vendorItemId=95454742536&traceid=V0-153-ef6f51be42c32d79&requestid=20261225145009469286198644&token=31850C%7CMIXED&pt=0&slot=3",
+   "source": "관심:쿠쿠 CRP-LHTR0610FW",
+   "danawa_pcode": "9401703",
+   "model": "CRP-LHTR0610FW",
+   "checked_at": "2026-12-25T14:50+09:00"
   },
   {
    "id": "9653068980",
