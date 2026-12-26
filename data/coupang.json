@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-26T14:43+09:00",
+ "collected_at": "2026-12-26T21:53+09:00",
  "items": [
   {
    "id": "9811735867",
@@ -8,10 +8,76 @@
    "rocket": true,
    "free_ship": false,
    "category": "패션의류",
-   "image": "https://t1c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/11/09/15/4/c95f54fd-27fb-4271-a452-03ad4c7c3133.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9811735867&itemId=29384266180&vendorItemId=96295857247&traceid=V0-143-f79a0ff2b339f282&pt=0&slot=10",
+   "image": "https://thumbnail13.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/11/09/15/5/4a076547-44bd-4a0e-b640-aaf49dcd81f2.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9811735867&itemId=29384266198&vendorItemId=96295857256&traceid=V0-143-f79a0ff2b339f282&pt=0&slot=3",
    "source": "골드박스",
-   "checked_at": "2026-12-26T14:43+09:00"
+   "checked_at": "2026-12-26T21:53+09:00"
+  },
+  {
+   "id": "9605643428",
+   "name": "엑사이더 접이식 헬스 실내자전거",
+   "price": 137000,
+   "rocket": true,
+   "free_ship": false,
+   "category": "스포츠/레저용품",
+   "image": "https://thumbnail14.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/06/16/10/7/3594ff80-30bc-42e0-bfe0-dd7a738ca2e8.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9605643428&itemId=28675829659&vendorItemId=95617642801&traceid=V0-143-7873d6dd4f0a0102&pt=0&slot=7",
+   "source": "골드박스",
+   "checked_at": "2026-12-26T21:53+09:00"
+  },
+  {
+   "id": "9412165022",
+   "name": "BRAUN NEW 시리즈 5 전기면도기",
+   "price": 99000,
+   "rocket": true,
+   "free_ship": false,
+   "category": "가전디지털",
+   "image": "https://t5a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/410593030196830-5b5fa9a4-3a27-4ee8-9d8c-88ae995fbf0e.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9412165022&itemId=27967275550&vendorItemId=94925221429&traceid=V0-143-76f0fc3a72234558&pt=0&slot=18",
+   "source": "골드박스",
+   "checked_at": "2026-12-26T21:53+09:00"
+  },
+  {
+   "id": "9866449239",
+   "name": "우리비즈 삼성 비스포크 AI 스팀 로봇청호환 소모품 세트 울트라 플러스 VR90F01AAG VR90F01AAH VR70F00AGG VR90F01SAG VR7MD VR80F01SDG, 1세트, 소모품 기본9세트",
+   "price": 42000,
+   "rocket": true,
+   "free_ship": false,
+   "category": "가전디지털",
+   "image": "https://ads-partners.coupang.com/image1/-hJ0k236umlE0UGf-q5M4ssV6-Jrq0lbKm8YP17EIf6pYu7qNk7dpsk7Swzivpc8RKl9WqOB54-USC1SRwlOiK1kS0zExTL_6SMaULXqgrOOOXwwUBblMquBqlhzHK9BNe_o-6oOfhti4xYryFadAlf5tt9fzII8CGkfVVX3FVvMhA_r9RfrRDZPn89wwJxAVJChqVILniYNj8qDxZnuIabjlMf_Ye-Gm2MREbxVYyDsPOyW7TBzdsTCi2K4d144MHGYxs7-JoQ3N6vZY9bIRHGv2M6BCEgE3DbngMIKbI3u8mmZ42dCufuU_hFaoWJXhMnYM05FZ2YPY1ZQ66DVfek5N3wV5bhSpm1h6k1kF9AHHMfjZ7NL-UJaVxkiq42tG0PZx4zrLM1RieL4Tgmlqe5sbN-f1VC9YQBIkw1ajRPkNG9ELA8CqDCFc-sHZg8mPr2RDtxSm6bOrLCAdssexI-p70NJNEQHh4G668keSL97W0cNYb2E-Av07Ocib6CepEjYtQlPA-Gncdi_Nn_9GZviCRSO3KPUyGISxXRKPleC",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9866449239&itemId=29554210905&vendorItemId=96459673165&traceid=V0-153-825c9c84a5c91cb1&clickBeacon=48f53e40-012b-11f2-8641-ec424604b5ac%7E3&requestid=20261226215302037297458173&token=31850C%7CMIXED&pt=1&slot=1",
+   "source": "관심:삼성 로봇청소기 VR90F01SAG",
+   "danawa_pcode": "108367196",
+   "model": "VR90F01SAG",
+   "checked_at": "2026-12-26T21:53+09:00"
+  },
+  {
+   "id": "9792374801",
+   "name": "정품 삼성 2026 제트봇 비스포크 AI 물걸레포 VR90F01SAG, 1세트, 물걸레패드(4매입)",
+   "price": 36000,
+   "rocket": false,
+   "free_ship": false,
+   "category": "가전디지털",
+   "image": "https://ads-partners.coupang.com/image1/rObDyc2snU-xCkBerOr5F8aG5vrJ8xnmf9pKrBWtNReE7u4bR7_yq8BpnPbj9xRT2RXsDX8-iipzKm_jPfetaHls-J8-qySXyKlkWgx-iYcFM5ROIPcTCfNPuZiogPkEnMnRHWdqo5vhFgFoIIIhVoGX3KnuZCEE0OmKexjOp9LbCpe7qDiZAg33AflpEBgNS68hTdUuuJ4O_PrV9oUMFr1p6PqFhCr5_4_6gIZdOEIkKBYV8C499q2cJ-15kvKmp-M1cmynb9ZYfTjhuB4-MFOoMnDE5rrbNTHhWu5jIWQU5YZ-yw5OKhi_I_r3bhRPSbhC4mVZLAtRchEWo7wj4dDqbf9n1uIRzcI3cg43PkxF3gBfmpo_zGJm_CmK79bS-ldt3nZhmSYprRqLvd3UQ8HDnQh3OiDFy95QavW029vvVQwkHMDFjbN2II0Wi15wNrDHZ7B8pwOD5dg74yoFeExqIN3jWo91ewZRwrHqdt8W2VgpVqP9rR-OqNQjMo2p_aVePjpry3LCcS8aqgstbxd2n9oq6ljPwFuPInmvzl-9Hovw2Gxa9C7FbXi_jNwVGdRvpNP_s3OB87OMoYsA3p3cNg==",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9792374801&itemId=29318850577&vendorItemId=96233786236&traceid=V0-153-52d0ec1315f4de2c&clickBeacon=48f53e40-012b-11f2-ba8f-620ba14f7ba4%7E3&requestid=20261226215302037297458173&token=31850C%7CMIXED&pt=1&slot=2",
+   "source": "관심:삼성 로봇청소기 VR90F01SAG",
+   "danawa_pcode": "108367196",
+   "model": "VR90F01SAG",
+   "checked_at": "2026-12-26T21:53+09:00"
+  },
+  {
+   "id": "9072150510",
+   "name": "실시간통역 우애스크 익스펜션 에어팟4 번역기 (MXP63KH/A) AI 동시통역 이어폰",
+   "price": 262200,
+   "rocket": false,
+   "free_ship": true,
+   "category": "가전디지털",
+   "image": "https://ads-partners.coupang.com/image1/ZaEO77W6LFR0xJeuZccyK6nq7r4q8-R0afJh0CPDmt6uNeWGLDmuUKsDhvovAk0H2opDanL0OvzmVe4Cvpw7ul62_-3q2_Coe4V8zkpqiovSOV1IwbOS3XZg6XXM1XJ-bFS1t_P1y2PUv20FIZee2tQTvJGihj-5YZns0-TtHoLPHwyM79-xwLJsAVp5vdqV0DOrsglUjrwIuo82NYq5qrVckfgGCTQj5nUOmsg-4rljWaTFD3B2mBj-jyozL5UYQhKEnQi5zxn6QHMoizbUNey3lOylL4KO52rREOhJVdfS032SSYjGQLJ5DkGs6b0iz90M2NDXGaeFgBpRxYyRPkzFAA9oOSWBfTaanh8ClrWtC9Exrq3SpxiJ11RZr-L9Txc-sViPsdo4YIrEY2YtJ9DODEYhP8pXp0QkiTbyFYgGZq5AzbpOJlnnKWqXdFlX4x86T9TVagozm1tM0OvIejHKE1FUX18LAnGcqHnisCGfFQTqQYggBdZUwrwnR4DmWRK0stT2SRvzBnZqmOgzVYZmFXdw9VrTEgLNgoHaJV7JXYHiDupB9yhY3s-K",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9072150510&itemId=26643948017&vendorItemId=93616600880&traceid=V0-153-626f5f41a4469e2d&requestid=20261226215306867024443955&token=31850C%7CMIXED&pt=0&slot=3",
+   "source": "관심:에어팟4 MXP63KH/A",
+   "danawa_pcode": "65920016",
+   "model": "MXP63KH/A",
+   "checked_at": "2026-12-26T21:53+09:00"
   },
   {
    "id": "8955812055",
@@ -42,20 +108,6 @@
    "checked_at": "2026-12-26T14:43+09:00"
   },
   {
-   "id": "9866449239",
-   "name": "우리비즈 삼성 비스포크 AI 스팀 로봇청호환 소모품 세트 울트라 플러스 VR90F01AAG VR90F01AAH VR70F00AGG VR90F01SAG VR7MD VR80F01SDG, 1세트, 소모품 기본9세트",
-   "price": 42000,
-   "rocket": true,
-   "free_ship": false,
-   "category": "가전디지털",
-   "image": "https://ads-partners.coupang.com/image1/ZWsNLuyaPuteBjWgZZK9a2DrdC5tasSVAAeqR24cBHXyR46dwLWkZUDhMmdUab1oGqh_7pMjGcPcmSm45Hv4zOLSdmpZ47ORcGNxEVckTeHoR1BRKjWISKMokOkX9_4BFIlb1e-x5PVY7lSJWbxj6HGMEiJelB7hEJfWNjug-EQ1pJ6PckFubX7jZn3dU4V-Bp9ml2GZUNAigxLJY4pR80QpvQ3szA0KOBqIzFyyQ9t6i49hm-GtSfH55EyVOJ8jw9OFkM2hiUhkaH0TMF8Szcg2yLFy59BukfMttck4JzqY40RJgJMjUwz9tbh0afHNqcsiDxReEtPUcubOmfG4pSVDvHPnFG4-8aT1kzuKL9xK9kq2eC9A5mNtFoxEeSkN9JGUmUWw3HJqEOok7UO_wsOQuektirixPRhiaTmAIW8AvapXYEfVXz8oUGMqYgJCjGp-P8I_VHPMxKXmBFYGT9WMHkOPyQED_JLJlZkdQJ5CPIzmqumPYS2rS01JAALvN9_ohZwz1dqemjFs116c9RvcZyG0mHuLNNgX4mY1-I1ENRc3PwzU64_1sd_yhmNGbBDHLR2FUNIrxi5f80-8s8pKwN6EkvwlPIz2_AUcdw==",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9866449239&itemId=29554210905&vendorItemId=96459673165&traceid=V0-153-825c9c84a5c91cb1&clickBeacon=3f3b2090-00ef-11f2-b094-64bb6006fe17%7E3&requestid=20261226144315922220135080&token=31850C%7CMIXED&pt=1&slot=1",
-   "source": "관심:삼성 로봇청소기 VR90F01AAG",
-   "danawa_pcode": "108229415",
-   "model": "VR90F01AAG",
-   "checked_at": "2026-12-26T14:43+09:00"
-  },
-  {
    "id": "9753794706",
    "name": "키친아트 라팔 에어 오븐 글라스 에어프라이어 6L+4L 대용량 에어프라이기, 블랙, KAEK-ST0604S",
    "price": 109000,
@@ -68,34 +120,6 @@
    "danawa_pcode": "124469402",
    "model": "KAEK-ST0604S",
    "checked_at": "2026-12-26T11:38+09:00"
-  },
-  {
-   "id": "6714055840",
-   "name": "드롱기 전자동 에스프레소 커피메이커 ECAM22.110.B, ECAM22.110.B",
-   "price": 508500,
-   "rocket": true,
-   "free_ship": false,
-   "category": "주방용품",
-   "image": "https://ads-partners.coupang.com/image1/kBjuQRNm5xMfW8J7kHsG1OplbzN8qowKGUOeVx2B9QJ8-eeMD0buSoOhK-BRSNGSinFW42PAe_Vsc2V33VVvCO-YziodUUXRmmjhQO13aZETxOymh1fk-mYVmTaHNH0ruqHne24gVtaYdxRA6J6RrCrVDTlJYtAmPWK57E8sFXBRFYhVm27M9xOzvLUdjSWWovL87qYHbWY5FmebPCrCY9i3xuxP58Db5Fq41gEVpZjjCzC4--sM8BlkGWbt8LPBOBh3i28Vd2t2LHPNhJNKHexTJzhvNKevysoOArjBSiejM09TXncBpZ4UPJ8nynK_6ffMTJHkDW1MNETI75Go1X-X_7jaHvO1xwmEFN0oOeia7Dlcl64I_j29chcGUAQKzAR-F-IHcbXipqEelAwVhS09awao0ejVkMUKXC0P93DfIQBlMLLGrUoOLgajNPIR_9yVJUHFqWRcBJt32ioGVSNFL2C9fFn54i8y3Eah685R7HdiY8ibJ_k3WhLWxsjyM1K_cywqvvf9-jQk58hPCi2Nh9oR1V1i",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=6714055840&itemId=15596625884&vendorItemId=93446566546&traceid=V0-153-270f21b0b86d33ff&clickBeacon=df093480-009b-11f2-bf41-9c3c65f77ff0%7E3&requestid=20261226044626264145435147&token=31850C%7CMIXED&pt=1&slot=1",
-   "source": "관심:드롱기 ECAM22.110.B",
-   "danawa_pcode": "4808917",
-   "model": "ECAM22.110.B",
-   "checked_at": "2026-12-26T04:46+09:00"
-  },
-  {
-   "id": "9452921570",
-   "name": "드롱기 디나미카 터치패널 에스프레소 전자동 커피머신 KRECAM350.15.B, 블랙, KRECAM350.15.B",
-   "price": 679000,
-   "rocket": true,
-   "free_ship": false,
-   "category": "주방용품",
-   "image": "https://ads-partners.coupang.com/image1/Skfv2esXNDSDTz8kSgaJBYFFKT_6klFazJV9q307iM6ntzJ5LrFO_VDgnTNZXp1-jDeF0QEsrZidiDxF_AedBavNpemwRJocE7GdaLCOgIEmnKVqr0aL54I0yqnxqHC42jpMFXlz86twjmSBb5X_-VlXxhNLA1SZSCETk-J14XpNZThxra2NeHn8iRAvaGu5LScBKihseBIcOW-bMIvcSOH9phcLetZdwsA01EGQlQSQGLqXamqiscsXT7Sv8UoBJeXC9egpaEJJB__grO8Zdt9bKVhBOB-eW56xBBqDTMO6JLRT6-mRhU3PWxIceO4o8pZSEosUeSgu07AN5y16ME5WzTjBxbyalyFqep1FSEZwB8EyP-EYW3GQ7uNCXO2cOCLJ_MNgHFhDqKBLswFMQmJiUrMWW1xcXeFtpiuO7svgoRlPVWHwRMPWQlnALM19bmfCz9jbLr_KNuF55CMq-ivoCrvhDE0NCf1pANXfRnkdOWgkmt9W_vI3eBIy4ZXcpVE5pff3EojzxmA52jNSmFPMSdD7FIy7ZC4YVa8QLYN2LdpZlFqzvAA8u7CSWfgSd37MELPCqCcK5Wn2PvYLd9dVcAE=",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9452921570&itemId=28122882511&vendorItemId=95078659113&traceid=V0-153-61ea12d74227e1bb&clickBeacon=e0865ea0-009b-11f2-a274-a60e47011aca%7E3&requestid=20261226044628814267939348&token=31850C%7CMIXED&pt=1&slot=1",
-   "source": "관심:드롱기 ECAM350.15.B",
-   "danawa_pcode": "18155051",
-   "model": "ECAM350.15.B",
-   "checked_at": "2026-12-26T04:46+09:00"
   }
  ]
 }
