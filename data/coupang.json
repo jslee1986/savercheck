@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-26T08:54+09:00",
+ "collected_at": "2026-12-26T11:38+09:00",
  "items": [
   {
    "id": "8574506645",
@@ -8,10 +8,10 @@
    "rocket": true,
    "free_ship": false,
    "category": "생활용품",
-   "image": "https://t4a.coupangcdn.com/thumbnails/remote/512x512ex/image/1025_amir_coupang_oct_80k/07f7/e8d9099d762eba35d90c34e8f4252263aad56b85eb73e4df2426a23d94fc.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=8574506645&itemId=8483389965&vendorItemId=75770913139&traceid=V0-143-482157f856d97ae5&pt=0&slot=9",
+   "image": "https://t1a.coupangcdn.com/thumbnails/remote/512x512ex/image/1025_amir_coupang_oct_80k/07f7/e8d9099d762eba35d90c34e8f4252263aad56b85eb73e4df2426a23d94fc.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=8574506645&itemId=8483389965&vendorItemId=75770913139&traceid=V0-143-482157f856d97ae5&pt=0&slot=5",
    "source": "골드박스",
-   "checked_at": "2026-12-26T08:54+09:00"
+   "checked_at": "2026-12-26T11:38+09:00"
   },
   {
    "id": "9811735867",
@@ -20,10 +20,24 @@
    "rocket": true,
    "free_ship": false,
    "category": "패션의류",
-   "image": "https://t1c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/11/09/15/4/c95f54fd-27fb-4271-a452-03ad4c7c3133.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9811735867&itemId=29384266186&vendorItemId=96295857251&traceid=V0-143-f79a0ff2b339f282&pt=0&slot=19",
+   "image": "https://t5c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/11/09/15/4/c95f54fd-27fb-4271-a452-03ad4c7c3133.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9811735867&itemId=29384266176&vendorItemId=96295857242&traceid=V0-143-f79a0ff2b339f282&pt=0&slot=11",
    "source": "골드박스",
-   "checked_at": "2026-12-26T08:54+09:00"
+   "checked_at": "2026-12-26T11:38+09:00"
+  },
+  {
+   "id": "9753794706",
+   "name": "키친아트 라팔 에어 오븐 글라스 에어프라이어 6L+4L 대용량 에어프라이기, 블랙, KAEK-ST0604S",
+   "price": 109000,
+   "rocket": true,
+   "free_ship": false,
+   "category": "주방용품",
+   "image": "https://ads-partners.coupang.com/image1/hc1ZhuMNEf3rraB2hR81iUVe4cMENc6e_SO5Z4ko2vBcK1OFTSXfIlcMjNWwQeL0mbLdf4Z2mLuhBmqfUwPca0qmc7Lhk-aQVVgryp_4ChzO8ODe8h0ENC3MkJvHkg6ZThpKbrB0t12rxVKwYdtrixfda5D7bKzksW1WXp-KToiAo6UtoYPToZDqHtWrrsUBhHP9C69SUOhOvOdx3IXXCN5nuU1NkAJlVt79RRqVnJ9mw9UFFEVdsJUu4mqZRTDc-7pWbTOODC2RzoTQaajGNM_rfvcA_pkUlixo4ASzREh8OpAK9gVBTEdy6v4iOqgZ5jY05NpvrpDXfNBzyTM-CKz9BVDUOGrIXyIeaM7wXR913HZycEa2lEXKNSZZjSzi2pAygTP7YAD8ZMHhohkAjOzH-eOsa9zRbBcL5V1zIySMPIom1r9PUwx1sRkrZNix_IEykiGvx8tMb12cPs_ON3mMvSMgT63An49BujRPZPPEOtcCfskEnmj4Yze1KHuTUlWcDFI-loVUL3OvYIJno5MXxLuLu9VdpKEkvMeuLcCz2i7wntYoPsnyj7sXcHuGFK_RPFLltGbyQlxYQfBNrDZbRw==",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9753794706&itemId=29205469806&vendorItemId=96125658938&traceid=V0-153-1c3884f37dc4dbbd&clickBeacon=71b0c170-00d5-11f2-920d-bfcadcc74351%7E3&requestid=20261226113833674081305164&token=31850C%7CMIXED&pt=1&slot=1",
+   "source": "관심:에어프라이어 KAEK-ST0604S",
+   "danawa_pcode": "124469402",
+   "model": "KAEK-ST0604S",
+   "checked_at": "2026-12-26T11:38+09:00"
   },
   {
    "id": "6714055840",
@@ -52,48 +66,6 @@
    "danawa_pcode": "18155051",
    "model": "ECAM350.15.B",
    "checked_at": "2026-12-26T04:46+09:00"
-  },
-  {
-   "id": "9447629043",
-   "name": "국내산 LG 퓨리케어360 AS305DWWA 으뜸 호환 필터, 1개, AS305DWWA 필터",
-   "price": 37200,
-   "rocket": false,
-   "free_ship": true,
-   "category": "헬스/건강식품",
-   "image": "https://ads-partners.coupang.com/image1/tBLfEiYSwwY0tJtrtJZ6Ijxvh66pMXQbVP2ZG-6GI6NyrfD8NUT71krVe4tQIj5xcKnWSXEuhrMTwjjEyB0CncVJXSzuhEREuoenYHT26dUH1MtHB6GRrj0OsEt5XxyfyWVtJh8E5b9_iD29k1wSuiKUhwywPivTm4oASPchkeCSt7Zb0KOSg4qWtYbRs5oSm-BObTGH59K3RnGxeTFKRkB3fcyAjvmt9DJIPDq2GDUqGOhmFYUpSfG-q6Im9vKhB2YbvS-UPYbCW_6naPelvS5ebkX3MJf-DeJYjsGYa3-4IdlKmBlQsTsfO3Dgw1Aj_kcApQsKxmJ75dtRxtGBIJbPUJdFGy80iQ6FHo3_MFcCIQtAzZlZeWfmcJ0zIuJwlrzmJ6jwTuSo5gbZOsXkZl7H01gkoSeSK-2AUZengVHFxMCotLTtXQbhPscKWovbSY-kS4FEBDYwU5ZB56zzH1T9oKkzj_YBqV7tF-Hj7Mb0ytQ6EhcjeH6UC1IUP5BlCiQTyQTQxOiIs_rUJNxmNY1uUha1NSCtm01Sf5oFIg==",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9447629043&itemId=28018835503&vendorItemId=94976024225&traceid=V0-153-3f879dc1aaaa13cf&clickBeacon=14fde8d0-0068-11f2-8254-34ae5d8112b5%7E3&requestid=20261225223542972215808606&token=31850C%7CMIXED&pt=1&slot=2",
-   "source": "관심:LG 퓨리케어 AS305DWWA",
-   "danawa_pcode": "123436513",
-   "model": "AS305DWWA",
-   "checked_at": "2026-12-25T22:35+09:00"
-  },
-  {
-   "id": "8690572432",
-   "name": "LG전자 LG퓨리케어 AS305DWWA 무빙휠 포함 25년최신형",
-   "price": 849000,
-   "rocket": false,
-   "free_ship": true,
-   "category": "가전디지털",
-   "image": "https://ads-partners.coupang.com/image1/gH8lqDBByLPPqcSSgFq-gF4txNCCMM0u5LI3KxjhTxjQrVdxl6snCksO4C9Fj7cw-mDP1k9gl5TwWxInxcHZqUpbUzDhTgzLTP6tRA7pRwKzKZRxGFQ9XPejZRzV4jGeYV-KCIeyBDsQyywVPzD1QKGBRijozsQBajXIvD4NQwiK-okYE6r43AVdCtkcY6OURXpJ30YKB8wLZhz5BqR0OZmXiXeMUNK-gnnNUtNvNxnKA9thudtUX8Xk6ECZCh5Ffns2ud6RF5B-4UKqxIwhS40e5KCUNbySZ9PD19tutK5189ApscZEWEDgD1NDoogJf9sydocXLU17cy6WST6Es6Rz0CzChwYHHhQYbAKJV0fNhPVYEoS0P7uHbMz8NJstz93hssSdFLO-hiiwqmIrsCZSiPwspXu1OMANZIjx6uSQCZsnz1XS8tYr8KUcYY4zpiS8MWzRbeMVZI5HRpa4NxK15ymoq9bywh-b13mY2FWG04-EgQPvMWyGPcAou6BmSlRz-92w2arDO6Uj4JdskMNEa-Ftb89EOE3bSqNyaTKDToVfx7RuEnvk5DE=",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=8690572432&itemId=25231696967&vendorItemId=96176576459&traceid=V0-153-1a2ecfda08a9fcb6&requestid=20261225223542972215808606&token=31850C%7CMIXED&pt=0&slot=3",
-   "source": "관심:LG 퓨리케어 AS305DWWA",
-   "danawa_pcode": "123436513",
-   "model": "AS305DWWA",
-   "checked_at": "2026-12-25T22:35+09:00"
-  },
-  {
-   "id": "9425919826",
-   "name": "LG 퓨리케어 360 공기청정기 Hit AS156HWWC",
-   "price": 305000,
-   "rocket": false,
-   "free_ship": true,
-   "category": "가전디지털",
-   "image": "https://ads-partners.coupang.com/image1/3tyg2YJcZINTCTwv3t4DH-JNG3zwF6T5L7qH-xUpEEeOleUEFrM-IjKypn7PjpZaejbGOGxBdrFmeZuHK33Eiq3yLoQz_Huf2LdYBO0qpqsPVma2p4fuc9nAkXqPhfrIDxHW0KOR6cVXX2WI_2BP3qakfUwE1xWXbEQ1PFXD_epOqA15RHKMkeR1qLFgI1H7PavwUe1GBNwvoYPPD0ADWF0yKeBzRMyvYRZoVgX5Zsuuf3DFOOogNz2Vs190e2ulBGd2Gc7bOzYxGgRhwxGVvHSUvndRn9lGNtQ4ypaaxqvB3Pd6dIjkEcgWMaOy5YJ-t2rP6SH24UKv1M-ZWv0heJKO64gYOt97qBmsIqwc_zXPYFtB62wYMDwClETvzRh_vV7FXzjGh_3GQlgppFdSRhXWb0iI9P5zCocVVjyEUwrnVCu31-tDuKDlen9VVP-nopsMBkEGTkixUi-BVGSlUbW0otMSf3ulIcNCbWKhXY8221HeAYPc9Ka78svBqAqLrO8kJR-F0EUkWTVj917Z2WL4gSD7dLrIw0eVjtVYxABnN6CNLR90QqtfH2x35Q==",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9425919826&itemId=28953913656&vendorItemId=96317565460&traceid=V0-153-c2947ea3fcd8eb1b&requestid=20261225223545441044464651&token=31850C%7CMIXED&pt=0&slot=3",
-   "source": "관심:LG 퓨리케어 AS156HWWC",
-   "danawa_pcode": "123436549",
-   "model": "AS156HWWC",
-   "checked_at": "2026-12-25T22:35+09:00"
   }
  ]
 }
