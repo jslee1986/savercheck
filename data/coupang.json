@@ -1,6 +1,18 @@
 {
- "collected_at": "2026-12-27T03:01+09:00",
+ "collected_at": "2026-12-27T06:42+09:00",
  "items": [
+  {
+   "id": "9412165022",
+   "name": "BRAUN NEW 시리즈 5 전기면도기",
+   "price": 99000,
+   "rocket": true,
+   "free_ship": false,
+   "category": "가전디지털",
+   "image": "https://thumbnail2.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/410593030196830-5b5fa9a4-3a27-4ee8-9d8c-88ae995fbf0e.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9412165022&itemId=27967275550&vendorItemId=94925221429&traceid=V0-143-76f0fc3a72234558&pt=0&slot=1",
+   "source": "골드박스",
+   "checked_at": "2026-12-27T06:42+09:00"
+  },
   {
    "id": "9811735867",
    "name": "뉴발란스키즈 에센셜 롱 다운점퍼",
@@ -9,21 +21,9 @@
    "free_ship": false,
    "category": "패션의류",
    "image": "https://t4a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/11/09/15/9/779a8a65-33b4-4ad1-9411-563a57debdd6.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9811735867&itemId=29384266163&vendorItemId=96295857252&traceid=V0-143-f79a0ff2b339f282&pt=0&slot=1",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9811735867&itemId=29384266163&vendorItemId=96295857252&traceid=V0-143-f79a0ff2b339f282&pt=0&slot=3",
    "source": "골드박스",
-   "checked_at": "2026-12-27T03:01+09:00"
-  },
-  {
-   "id": "9412165022",
-   "name": "BRAUN NEW 시리즈 5 전기면도기",
-   "price": 99000,
-   "rocket": true,
-   "free_ship": false,
-   "category": "가전디지털",
-   "image": "https://t3a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/410593030196830-5b5fa9a4-3a27-4ee8-9d8c-88ae995fbf0e.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9412165022&itemId=27967275550&vendorItemId=94925221429&traceid=V0-143-76f0fc3a72234558&pt=0&slot=2",
-   "source": "골드박스",
-   "checked_at": "2026-12-27T03:01+09:00"
+   "checked_at": "2026-12-27T06:42+09:00"
   },
   {
    "id": "9132127024",
@@ -32,10 +32,22 @@
    "rocket": true,
    "free_ship": false,
    "category": "패션잡화",
-   "image": "https://thumbnail15.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/23444672551548-e5691497-0faa-4538-8b02-feb16c0672ab.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9132127024&itemId=26872361854&vendorItemId=93287548517&traceid=V0-143-c90d1475f420f570&pt=0&slot=14",
+   "image": "https://thumbnail9.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/74314892792505-3a015560-c0d6-4d65-a9c8-9b04600e7c60.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9132127024&itemId=26872361856&vendorItemId=93287548515&traceid=V0-143-c90d1475f420f570&pt=0&slot=12",
    "source": "골드박스",
-   "checked_at": "2026-12-27T03:01+09:00"
+   "checked_at": "2026-12-27T06:42+09:00"
+  },
+  {
+   "id": "9731609023",
+   "name": "레노버 2026 아이디어패드 슬림 3 15AHP10 라이젠7 라이젠 100 시리즈",
+   "price": 999000,
+   "rocket": true,
+   "free_ship": false,
+   "category": "가전디지털",
+   "image": "https://thumbnail9.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/09/11/11/6/439938ea-85d5-44b6-968b-971f9c8786ed.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9731609023&itemId=29121511691&vendorItemId=96045850075&traceid=V0-143-7fc39bb0acedc58a&pt=0&slot=15",
+   "source": "골드박스",
+   "checked_at": "2026-12-27T06:42+09:00"
   },
   {
    "id": "9702361485",
