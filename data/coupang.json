@@ -1,18 +1,6 @@
 {
- "collected_at": "2026-12-26T11:38+09:00",
+ "collected_at": "2026-12-26T14:43+09:00",
  "items": [
-  {
-   "id": "8574506645",
-   "name": "락앤락 튼튼한 빨래건조대",
-   "price": 37710,
-   "rocket": true,
-   "free_ship": false,
-   "category": "생활용품",
-   "image": "https://t1a.coupangcdn.com/thumbnails/remote/512x512ex/image/1025_amir_coupang_oct_80k/07f7/e8d9099d762eba35d90c34e8f4252263aad56b85eb73e4df2426a23d94fc.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=8574506645&itemId=8483389965&vendorItemId=75770913139&traceid=V0-143-482157f856d97ae5&pt=0&slot=5",
-   "source": "골드박스",
-   "checked_at": "2026-12-26T11:38+09:00"
-  },
   {
    "id": "9811735867",
    "name": "뉴발란스키즈 에센셜 롱 다운점퍼",
@@ -20,10 +8,52 @@
    "rocket": true,
    "free_ship": false,
    "category": "패션의류",
-   "image": "https://t5c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/11/09/15/4/c95f54fd-27fb-4271-a452-03ad4c7c3133.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9811735867&itemId=29384266176&vendorItemId=96295857242&traceid=V0-143-f79a0ff2b339f282&pt=0&slot=11",
+   "image": "https://t1c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/11/09/15/4/c95f54fd-27fb-4271-a452-03ad4c7c3133.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9811735867&itemId=29384266180&vendorItemId=96295857247&traceid=V0-143-f79a0ff2b339f282&pt=0&slot=10",
    "source": "골드박스",
-   "checked_at": "2026-12-26T11:38+09:00"
+   "checked_at": "2026-12-26T14:43+09:00"
+  },
+  {
+   "id": "8955812055",
+   "name": "LG 코드제로 오브제컬렉션 A7 Core 흡입 전용 A720WA",
+   "price": 619000,
+   "rocket": false,
+   "free_ship": true,
+   "category": "가전디지털",
+   "image": "https://ads-partners.coupang.com/image1/-OmeV4o3KVOcK3eH-A_Mdsg0rYJIWXLmV4bYvcF26pqXlZiU-1_d_Pvo2otK1Nrx74L4zgNMeSeamsEaUeg2Jwu5LebkGSn8pR3lrl1K5FgR7XGcg9tNTATKv-iJq_mGn6AZJLA56a7HB21zuoJmA4iLAJgn-PylLfGGYwCMUaI0uyWhr5sA4tz62t8Eqs3YE6g68Q52CgUu7tUERngH9QuqhYRgCGFZcbp963Qt4UCaspSvFT2qriTOn7xHhrc6htlO9ET1v6houSe4FwRL5VN_1CPjVoUTwehgJ61AE48orkEIcGJ_kH4Credt2cP0N3k32lcRBe7eHFbep47kT_HqzwG8Tev2PCa4Xu9EIu6ngYlbm2eITRudGuDvGpEJF8i3o2d33WtJQNpwyvHeW62zOIULD5Cu08LrDPO3pY3Q7uBjeeTZf7lZkucftx6o0s8tsKreshpnv0pcmdEEmdU9HbKBn9xAsja1Yeg7-SA5pDz4k0slSrMVNhWSmt5AUL7ER1fP5sUDqMWrIyQ-9dVywbdSsDwoWJh9YHvn0MQaVsL2hG2Fv2DVwCCA",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=8955812055&itemId=26201247436&vendorItemId=95195535302&traceid=V0-153-9d4dfae7f09d35ee&requestid=20261226144305758081303376&token=31850C%7CMIXED&pt=0&slot=3",
+   "source": "관심:LG 코드제로 A720WA",
+   "danawa_pcode": "123774957",
+   "model": "A720WA",
+   "checked_at": "2026-12-26T14:43+09:00"
+  },
+  {
+   "id": "9724972673",
+   "name": "LG전자 코드제로 A5 A520HC 흡입전용+컴팩트타워포함 에센스화이트 / W",
+   "price": 567730,
+   "rocket": false,
+   "free_ship": true,
+   "category": "가전디지털",
+   "image": "https://ads-partners.coupang.com/image1/qKkn0KFycLbAGqzpqCZ4B_UtbnH4K1fds7grUyTpy7xq9oxbSxzbsxnLc8BIu0sz7h4SogBj5oI7wmYEBI-lXF1aOUrdxlcW20rG3J8y2nMfKvkaQvyGqpYI_Yj3hJr9BUHgjvDFsFNaHsRjKn-HC8z_6ip_6q6uVy8yXahlY-MiitfBjEsF-p2-B9HqBEkBEPakpiLmPpoN_gp-6btifUVsicEnBE_evfRHQM5t0Xe2zm_Ma-aIXghXtUCxB0ye6ZVrlwe3cNvVuGaKB6kLDsfcigskQnIiDkWEswTHBaup47SkOVTszSuVG5Jg4qUnMIMGVD6dOR5yYtx4YeNF2LQd6wUPYjCAq3CybCu19WforjHYlCt-n1aw-wUvtsG_MqqF1yyMEZLsAbXUcJa_UFlkO1Kx7sHbNeDOrD8_bwlasfDvhnW52BdTkmJ2fsSHCG-IJpPWt9ROfV1_38PZBTZU4-L-ZjZF9OKHYjKUdYgVwa-XGWo6-yElO-A8PmX0oqwVmzrHAhR9DDAhc6QwF1uJjAg8nS6uk-vbZ6cfkPsONidr-Vyy7NXaUOoG",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9724972673&itemId=29102321874&vendorItemId=96085517310&traceid=V0-153-36b0a187f719c7a1&requestid=20261226144310717220133845&token=31850C%7CMIXED&pt=0&slot=3",
+   "source": "관심:LG 코드제로 A520HC",
+   "danawa_pcode": "124298640",
+   "model": "A520HC",
+   "checked_at": "2026-12-26T14:43+09:00"
+  },
+  {
+   "id": "9866449239",
+   "name": "우리비즈 삼성 비스포크 AI 스팀 로봇청호환 소모품 세트 울트라 플러스 VR90F01AAG VR90F01AAH VR70F00AGG VR90F01SAG VR7MD VR80F01SDG, 1세트, 소모품 기본9세트",
+   "price": 42000,
+   "rocket": true,
+   "free_ship": false,
+   "category": "가전디지털",
+   "image": "https://ads-partners.coupang.com/image1/ZWsNLuyaPuteBjWgZZK9a2DrdC5tasSVAAeqR24cBHXyR46dwLWkZUDhMmdUab1oGqh_7pMjGcPcmSm45Hv4zOLSdmpZ47ORcGNxEVckTeHoR1BRKjWISKMokOkX9_4BFIlb1e-x5PVY7lSJWbxj6HGMEiJelB7hEJfWNjug-EQ1pJ6PckFubX7jZn3dU4V-Bp9ml2GZUNAigxLJY4pR80QpvQ3szA0KOBqIzFyyQ9t6i49hm-GtSfH55EyVOJ8jw9OFkM2hiUhkaH0TMF8Szcg2yLFy59BukfMttck4JzqY40RJgJMjUwz9tbh0afHNqcsiDxReEtPUcubOmfG4pSVDvHPnFG4-8aT1kzuKL9xK9kq2eC9A5mNtFoxEeSkN9JGUmUWw3HJqEOok7UO_wsOQuektirixPRhiaTmAIW8AvapXYEfVXz8oUGMqYgJCjGp-P8I_VHPMxKXmBFYGT9WMHkOPyQED_JLJlZkdQJ5CPIzmqumPYS2rS01JAALvN9_ohZwz1dqemjFs116c9RvcZyG0mHuLNNgX4mY1-I1ENRc3PwzU64_1sd_yhmNGbBDHLR2FUNIrxi5f80-8s8pKwN6EkvwlPIz2_AUcdw==",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9866449239&itemId=29554210905&vendorItemId=96459673165&traceid=V0-153-825c9c84a5c91cb1&clickBeacon=3f3b2090-00ef-11f2-b094-64bb6006fe17%7E3&requestid=20261226144315922220135080&token=31850C%7CMIXED&pt=1&slot=1",
+   "source": "관심:삼성 로봇청소기 VR90F01AAG",
+   "danawa_pcode": "108229415",
+   "model": "VR90F01AAG",
+   "checked_at": "2026-12-26T14:43+09:00"
   },
   {
    "id": "9753794706",
