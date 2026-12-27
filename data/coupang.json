@@ -1,53 +1,91 @@
 {
- "collected_at": "2026-12-27T06:42+09:00",
+ "collected_at": "2026-12-27T10:26+09:00",
  "items": [
   {
-   "id": "9412165022",
-   "name": "BRAUN NEW 시리즈 5 전기면도기",
-   "price": 99000,
-   "rocket": true,
-   "free_ship": false,
-   "category": "가전디지털",
-   "image": "https://thumbnail2.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/410593030196830-5b5fa9a4-3a27-4ee8-9d8c-88ae995fbf0e.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9412165022&itemId=27967275550&vendorItemId=94925221429&traceid=V0-143-76f0fc3a72234558&pt=0&slot=1",
-   "source": "골드박스",
-   "checked_at": "2026-12-27T06:42+09:00"
-  },
-  {
-   "id": "9811735867",
-   "name": "뉴발란스키즈 에센셜 롱 다운점퍼",
-   "price": 210250,
+   "id": "9798130553",
+   "name": "예일키즈 아동용 스몰 아치 로고 기모 셋업 YJCRSUZ43543",
+   "price": 45900,
    "rocket": true,
    "free_ship": false,
    "category": "패션의류",
-   "image": "https://t4a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/11/09/15/9/779a8a65-33b4-4ad1-9411-563a57debdd6.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9811735867&itemId=29384266163&vendorItemId=96295857252&traceid=V0-143-f79a0ff2b339f282&pt=0&slot=3",
+   "image": "https://thumbnail3.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/10/30/14/3/35797081-f0ef-416c-8d19-25126fb3f503.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9798130553&itemId=29338745456&vendorItemId=96252280023&traceid=V0-143-90b4c28a0ef46674&pt=0&slot=2",
    "source": "골드박스",
-   "checked_at": "2026-12-27T06:42+09:00"
+   "checked_at": "2026-12-27T10:26+09:00"
   },
   {
-   "id": "9132127024",
-   "name": "지티스 양면 기내용 여행용 목베개",
-   "price": 35170,
+   "id": "6978508540",
+   "name": "휘슬러 인덕션 스낵냄비 3종 세트",
+   "price": 91900,
    "rocket": true,
    "free_ship": false,
-   "category": "패션잡화",
-   "image": "https://thumbnail9.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/74314892792505-3a015560-c0d6-4d65-a9c8-9b04600e7c60.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9132127024&itemId=26872361856&vendorItemId=93287548515&traceid=V0-143-c90d1475f420f570&pt=0&slot=12",
+   "category": "주방용품",
+   "image": "https://thumbnail9.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/7400678011426-eff6e65a-2074-4181-9132-2ac7ed7c39bf.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=6978508540&itemId=17039688567&vendorItemId=84214550214&traceid=V0-143-69026cd41c4b57e1&pt=0&slot=3",
    "source": "골드박스",
-   "checked_at": "2026-12-27T06:42+09:00"
+   "checked_at": "2026-12-27T10:26+09:00"
   },
   {
-   "id": "9731609023",
-   "name": "레노버 2026 아이디어패드 슬림 3 15AHP10 라이젠7 라이젠 100 시리즈",
-   "price": 999000,
+   "id": "9373762249",
+   "name": "다이슨 에어랩 코안다2x 멀티 스타일러 앤 드라이어",
+   "price": 756600,
    "rocket": true,
    "free_ship": false,
    "category": "가전디지털",
-   "image": "https://thumbnail9.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/09/11/11/6/439938ea-85d5-44b6-968b-971f9c8786ed.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9731609023&itemId=29121511691&vendorItemId=96045850075&traceid=V0-143-7fc39bb0acedc58a&pt=0&slot=15",
+   "image": "https://t2c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/07/29/10/5/a21af902-5d93-4200-bb98-8d7ab6a0618e.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9373762249&itemId=28917391760&vendorItemId=95849122856&traceid=V0-143-b4d96eed39b4fe92&pt=0&slot=17",
    "source": "골드박스",
-   "checked_at": "2026-12-27T06:42+09:00"
+   "checked_at": "2026-12-27T10:26+09:00"
+  },
+  {
+   "id": "9785447536",
+   "name": "다이슨 디지털 슬림 청소기",
+   "price": 310820,
+   "rocket": true,
+   "free_ship": false,
+   "category": "가전디지털",
+   "image": "https://thumbnail1.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/10/21/11/8/4f7f6ece-127e-473a-832e-9bad9b975ed9.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9785447536&itemId=29297342513&vendorItemId=96213159193&traceid=V0-143-fbd9d226d0f4fe7b&pt=0&slot=18",
+   "source": "골드박스",
+   "checked_at": "2026-12-27T10:26+09:00"
+  },
+  {
+   "id": "8404056929",
+   "name": "라로슈포제 NEW 시카플라스트밤 B5+ 100ml x 2p + 토너 50ml + 밤 3ml x 2p 세트",
+   "price": 71620,
+   "rocket": true,
+   "free_ship": false,
+   "category": "뷰티",
+   "image": "https://thumbnail8.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/1103093583843818-2544efcd-9a9f-46fe-9214-53061be40302.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=8404056929&itemId=16917531739&vendorItemId=84095447509&traceid=V0-143-5028fabc707ba77e&pt=0&slot=22",
+   "source": "골드박스",
+   "checked_at": "2026-12-27T10:26+09:00"
+  },
+  {
+   "id": "8803730672",
+   "name": "레이디가구 소노 패브릭 3인용 소파 방문설치",
+   "price": 430000,
+   "rocket": true,
+   "free_ship": true,
+   "category": "가구/홈인테리어",
+   "image": "https://t2a.coupangcdn.com/thumbnails/remote/512x512ex/image/rs_quotation_api/2ugm7jsx/8e357bf587984fa9a01ab8bd8b1c4d71.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=8803730672&itemId=25637782141&vendorItemId=93158992349&traceid=V0-143-0f0caf5032c0fb70&pt=0&slot=25",
+   "source": "골드박스",
+   "checked_at": "2026-12-27T10:26+09:00"
+  },
+  {
+   "id": "7442148926",
+   "name": "쿠쿠 2기압 트윈프레셔 마스터셰프 6인용 압력밥솥 CRP-LHTR0610FW",
+   "price": 342050,
+   "rocket": false,
+   "free_ship": true,
+   "category": "가전디지털",
+   "image": "https://ads-partners.coupang.com/image1/JVu3CI7ynX2ZMlsDJdYuHB_6V-1Dps5j8ayW7sY-bBwY_uCGEI4QsaFNlGQn6XNaLHvvWRpOPMrymHhAUcr5hLX07Sg8vJrqH2hoJ0ugSLULj3NYYG4LX-AkyD0Vv145hWTp-T_7DwlUwY6vCHlMTN6CPG1F98d4xdEPBFeJ_ilnPiRxlQH0k-t5Gu-i5Rld4fhhM6rzHSez67aHyTvK0Evma2jn6ny-xRBhkYzXAT1faVvWDAk46PT-s3COpFQusRAKLGo5rDFeMC4eVXd3JLMHJpIjSN9y5t5rCsb6b6ufsJvSeqUWl-1IS2Ykx4Ci6MvkCLOwtFGMJtDWAjWD-Hvc66hwboYQyyYCcXseaLecFEO_u1kFSPcNo5tyd5zPAac3aQbX2257lGKI3m4QxwXOEkOLInlsVfwMCzqu0m5wYnoCcBLzX5aDjBjNdSF5FkW0x-XqOKxxGJBxWi6rZLzGOdvxDJlSOL5brubAVGzzBKl7MxjsWaBNGP0zuzScoLZfuKeSM_jb0QG8yVXu_VaEctk6mzqQMghd5VrRVfUeBSWgmk1L9wu5wditNA==",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=7442148926&itemId=19354767549&vendorItemId=95454742536&traceid=V0-153-ef6f51be42c32d79&requestid=20261227102621892129532968&token=31850C%7CMIXED&pt=0&slot=3",
+   "source": "관심:쿠쿠 CRP-LHTR0610FW",
+   "danawa_pcode": "9401703",
+   "model": "CRP-LHTR0610FW",
+   "checked_at": "2026-12-27T10:26+09:00"
   },
   {
    "id": "9702361485",
@@ -104,48 +142,6 @@
    "danawa_pcode": "106702613",
    "model": "SM-R540",
    "checked_at": "2026-12-27T03:01+09:00"
-  },
-  {
-   "id": "9866449239",
-   "name": "우리비즈 삼성 비스포크 AI 스팀 로봇청호환 소모품 세트 울트라 플러스 VR90F01AAG VR90F01AAH VR70F00AGG VR90F01SAG VR7MD VR80F01SDG, 1세트, 소모품 기본9세트",
-   "price": 42000,
-   "rocket": true,
-   "free_ship": false,
-   "category": "가전디지털",
-   "image": "https://ads-partners.coupang.com/image1/-hJ0k236umlE0UGf-q5M4ssV6-Jrq0lbKm8YP17EIf6pYu7qNk7dpsk7Swzivpc8RKl9WqOB54-USC1SRwlOiK1kS0zExTL_6SMaULXqgrOOOXwwUBblMquBqlhzHK9BNe_o-6oOfhti4xYryFadAlf5tt9fzII8CGkfVVX3FVvMhA_r9RfrRDZPn89wwJxAVJChqVILniYNj8qDxZnuIabjlMf_Ye-Gm2MREbxVYyDsPOyW7TBzdsTCi2K4d144MHGYxs7-JoQ3N6vZY9bIRHGv2M6BCEgE3DbngMIKbI3u8mmZ42dCufuU_hFaoWJXhMnYM05FZ2YPY1ZQ66DVfek5N3wV5bhSpm1h6k1kF9AHHMfjZ7NL-UJaVxkiq42tG0PZx4zrLM1RieL4Tgmlqe5sbN-f1VC9YQBIkw1ajRPkNG9ELA8CqDCFc-sHZg8mPr2RDtxSm6bOrLCAdssexI-p70NJNEQHh4G668keSL97W0cNYb2E-Av07Ocib6CepEjYtQlPA-Gncdi_Nn_9GZviCRSO3KPUyGISxXRKPleC",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9866449239&itemId=29554210905&vendorItemId=96459673165&traceid=V0-153-825c9c84a5c91cb1&clickBeacon=48f53e40-012b-11f2-8641-ec424604b5ac%7E3&requestid=20261226215302037297458173&token=31850C%7CMIXED&pt=1&slot=1",
-   "source": "관심:삼성 로봇청소기 VR90F01SAG",
-   "danawa_pcode": "108367196",
-   "model": "VR90F01SAG",
-   "checked_at": "2026-12-26T21:53+09:00"
-  },
-  {
-   "id": "9792374801",
-   "name": "정품 삼성 2026 제트봇 비스포크 AI 물걸레포 VR90F01SAG, 1세트, 물걸레패드(4매입)",
-   "price": 36000,
-   "rocket": false,
-   "free_ship": false,
-   "category": "가전디지털",
-   "image": "https://ads-partners.coupang.com/image1/rObDyc2snU-xCkBerOr5F8aG5vrJ8xnmf9pKrBWtNReE7u4bR7_yq8BpnPbj9xRT2RXsDX8-iipzKm_jPfetaHls-J8-qySXyKlkWgx-iYcFM5ROIPcTCfNPuZiogPkEnMnRHWdqo5vhFgFoIIIhVoGX3KnuZCEE0OmKexjOp9LbCpe7qDiZAg33AflpEBgNS68hTdUuuJ4O_PrV9oUMFr1p6PqFhCr5_4_6gIZdOEIkKBYV8C499q2cJ-15kvKmp-M1cmynb9ZYfTjhuB4-MFOoMnDE5rrbNTHhWu5jIWQU5YZ-yw5OKhi_I_r3bhRPSbhC4mVZLAtRchEWo7wj4dDqbf9n1uIRzcI3cg43PkxF3gBfmpo_zGJm_CmK79bS-ldt3nZhmSYprRqLvd3UQ8HDnQh3OiDFy95QavW029vvVQwkHMDFjbN2II0Wi15wNrDHZ7B8pwOD5dg74yoFeExqIN3jWo91ewZRwrHqdt8W2VgpVqP9rR-OqNQjMo2p_aVePjpry3LCcS8aqgstbxd2n9oq6ljPwFuPInmvzl-9Hovw2Gxa9C7FbXi_jNwVGdRvpNP_s3OB87OMoYsA3p3cNg==",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9792374801&itemId=29318850577&vendorItemId=96233786236&traceid=V0-153-52d0ec1315f4de2c&clickBeacon=48f53e40-012b-11f2-ba8f-620ba14f7ba4%7E3&requestid=20261226215302037297458173&token=31850C%7CMIXED&pt=1&slot=2",
-   "source": "관심:삼성 로봇청소기 VR90F01SAG",
-   "danawa_pcode": "108367196",
-   "model": "VR90F01SAG",
-   "checked_at": "2026-12-26T21:53+09:00"
-  },
-  {
-   "id": "9072150510",
-   "name": "실시간통역 우애스크 익스펜션 에어팟4 번역기 (MXP63KH/A) AI 동시통역 이어폰",
-   "price": 262200,
-   "rocket": false,
-   "free_ship": true,
-   "category": "가전디지털",
-   "image": "https://ads-partners.coupang.com/image1/ZaEO77W6LFR0xJeuZccyK6nq7r4q8-R0afJh0CPDmt6uNeWGLDmuUKsDhvovAk0H2opDanL0OvzmVe4Cvpw7ul62_-3q2_Coe4V8zkpqiovSOV1IwbOS3XZg6XXM1XJ-bFS1t_P1y2PUv20FIZee2tQTvJGihj-5YZns0-TtHoLPHwyM79-xwLJsAVp5vdqV0DOrsglUjrwIuo82NYq5qrVckfgGCTQj5nUOmsg-4rljWaTFD3B2mBj-jyozL5UYQhKEnQi5zxn6QHMoizbUNey3lOylL4KO52rREOhJVdfS032SSYjGQLJ5DkGs6b0iz90M2NDXGaeFgBpRxYyRPkzFAA9oOSWBfTaanh8ClrWtC9Exrq3SpxiJ11RZr-L9Txc-sViPsdo4YIrEY2YtJ9DODEYhP8pXp0QkiTbyFYgGZq5AzbpOJlnnKWqXdFlX4x86T9TVagozm1tM0OvIejHKE1FUX18LAnGcqHnisCGfFQTqQYggBdZUwrwnR4DmWRK0stT2SRvzBnZqmOgzVYZmFXdw9VrTEgLNgoHaJV7JXYHiDupB9yhY3s-K",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9072150510&itemId=26643948017&vendorItemId=93616600880&traceid=V0-153-626f5f41a4469e2d&requestid=20261226215306867024443955&token=31850C%7CMIXED&pt=0&slot=3",
-   "source": "관심:에어팟4 MXP63KH/A",
-   "danawa_pcode": "65920016",
-   "model": "MXP63KH/A",
-   "checked_at": "2026-12-26T21:53+09:00"
   }
  ]
 }
