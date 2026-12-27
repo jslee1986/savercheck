@@ -1,41 +1,65 @@
 {
- "collected_at": "2026-12-27T17:43+09:00",
+ "collected_at": "2026-12-28T01:03+09:00",
  "items": [
   {
-   "id": "8423516929",
-   "name": "불스원 차량용 QUICK 점프스타터 보조배터리 12V",
-   "price": 73720,
-   "rocket": true,
-   "free_ship": false,
-   "category": "자동차용품",
-   "image": "https://thumbnail8.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/fba1/e9b31eec527fa92c2ebc189c50a5f5898ed2005c0ae758a3dd30fc6faef8.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=8423516929&itemId=24366928052&vendorItemId=91382192498&traceid=V0-143-757c737189350807&pt=0&slot=11",
-   "source": "골드박스",
-   "checked_at": "2026-12-27T17:43+09:00"
-  },
-  {
-   "id": "8404056929",
-   "name": "라로슈포제 NEW 시카플라스트밤 B5+ 100ml x 2p + 토너 50ml + 밤 3ml x 2p 세트",
-   "price": 71620,
-   "rocket": true,
-   "free_ship": false,
-   "category": "뷰티",
-   "image": "https://thumbnail11.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/1103093583843818-2544efcd-9a9f-46fe-9214-53061be40302.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=8404056929&itemId=16917531739&vendorItemId=84095447509&traceid=V0-143-5028fabc707ba77e&pt=0&slot=15",
-   "source": "골드박스",
-   "checked_at": "2026-12-27T17:43+09:00"
-  },
-  {
    "id": "9373762249",
-   "name": "다이슨 에어랩 코안다2x 멀티 스타일러 앤 드라이어",
-   "price": 756600,
+   "name": "다이슨 NEW 에어랩 코안다2x 멀티 스타일러",
+   "price": 749000,
    "rocket": true,
    "free_ship": false,
    "category": "가전디지털",
-   "image": "https://thumbnail3.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/07/29/10/5/a21af902-5d93-4200-bb98-8d7ab6a0618e.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9373762249&itemId=28917391760&vendorItemId=95849122856&traceid=V0-143-b4d96eed39b4fe92&pt=0&slot=20",
+   "image": "https://thumbnail1.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/10/26/10/8/bb977c5f-6365-4923-9b78-a1a88a07ae62.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9373762249&itemId=29318524627&vendorItemId=96233455963&traceid=V0-143-b4d96eed39b4fe92&pt=0&slot=1",
    "source": "골드박스",
-   "checked_at": "2026-12-27T17:43+09:00"
+   "checked_at": "2026-12-28T01:03+09:00"
+  },
+  {
+   "id": "6513619561",
+   "name": "제니베이커리 스마트 베어 클래식 2 믹스 쿠키",
+   "price": 42180,
+   "rocket": false,
+   "free_ship": false,
+   "category": "식품",
+   "image": "https://thumbnail9.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/f089/a08663b4b419d16c21817e3980582f2cb90dcaedc3813ab171205df6a183.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=6513619561&itemId=15166191369&vendorItemId=82387578196&traceid=V0-143-0b13e0292947e5e2&pt=0&slot=7",
+   "source": "골드박스",
+   "checked_at": "2026-12-28T01:03+09:00"
+  },
+  {
+   "id": "7278837071",
+   "name": "페츠모아 냄새잡는 요술 배변패드 엣지 레몬향",
+   "price": 55500,
+   "rocket": true,
+   "free_ship": false,
+   "category": "반려/애완용품",
+   "image": "https://t3c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/13977558268929-ccb1dcf2-330d-4552-bd11-b9e734e6dfdf.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=7278837071&itemId=27839740031&vendorItemId=83069084279&traceid=V0-143-3633a1f072fe2e73&pt=0&slot=12",
+   "source": "골드박스",
+   "checked_at": "2026-12-28T01:03+09:00"
+  },
+  {
+   "id": "8248049594",
+   "name": "브랜든 이불 압축 파우치 2매세트",
+   "price": 68000,
+   "rocket": true,
+   "free_ship": false,
+   "category": "생활용품",
+   "image": "https://thumbnail1.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/74710963369748-df1e9e7e-7286-4b8a-9fc0-618c79751a3d.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=8248049594&itemId=23741774700&vendorItemId=90766371833&traceid=V0-143-ff3c3bef4143bc56&pt=0&slot=20",
+   "source": "골드박스",
+   "checked_at": "2026-12-28T01:03+09:00"
+  },
+  {
+   "id": "5391887629",
+   "name": "알텐바흐 헥사 통5중 스텐 궁중팬",
+   "price": 52000,
+   "rocket": true,
+   "free_ship": false,
+   "category": "주방용품",
+   "image": "https://thumbnail10.coupangcdn.com/thumbnails/remote/512x512ex/image/1025_amir_coupang_oct_80k/07d0/5d4bbcb79d051ed1b934a8609237a987a6a67e85ce0ef1c83b3ad6fc6960.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=5391887629&itemId=8043971134&vendorItemId=75332578023&traceid=V0-143-65c1b4c3894999f9&pt=0&slot=23",
+   "source": "골드박스",
+   "checked_at": "2026-12-28T01:03+09:00"
   },
   {
    "id": "6714055840",
@@ -64,62 +88,6 @@
    "danawa_pcode": "18155051",
    "model": "ECAM350.15.B",
    "checked_at": "2026-12-27T17:43+09:00"
-  },
-  {
-   "id": "9447629043",
-   "name": "국내산 LG 퓨리케어360 AS305DWWA 으뜸 호환 필터, 1개, AS305DWWA 필터",
-   "price": 37200,
-   "rocket": false,
-   "free_ship": true,
-   "category": "헬스/건강식품",
-   "image": "https://ads-partners.coupang.com/image1/7S032GuTg03k5byw7WdrovpEkeb4u2C5STNYFrM_4_z4C-nJMrlxtQvGgQ2vP4aol8dSkhuNHEt-ErCoH5wcxnAbCakg6qBdJG10GqTVCR0y3a6Sj1iKz92oi_AWEswst48pA9iGChf05sXqIUwVNw-c_iZeEoRRNcgPrA3eXfq2HFW-95nOGnYUiJWLjpuHfVW7Jich0S2VaFGqSfMc1eKvMnxCn9iXQPNl9jIywbp2vGRJJFf2nxYRtil1YhmQLwvWBjIIyYUMw7iDViYTBy8y3-xQrhSqlaiGWNpeM6YDWMf_6ZDXAO04s7qsQVsDJfpvU40KTYqTe5cz38JFx-uLfFs3KkHz9iQtxmxWGY9qdIo6_7hddYcYRwhJThG5zJncDgPBzsjVXBxT_szeETmSxnF_ALwLybX5ASslkGwYFF7mVgXVhsvSZ8M_9FtDdD4WwJGb6hIMMhvmr2si5rbQJ08MhDXhj4usUdq0WcJuIquUt88mfi9QkkDMyogsJzRwgHIvOShNkCy-OpODripaTIekyDvfm9sA6HJz0w==",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9447629043&itemId=28018835503&vendorItemId=94976024225&traceid=V0-153-3f879dc1aaaa13cf&clickBeacon=81b50e50-0198-11f2-b011-c808c8792721%7E3&requestid=20261227105452334178711778&token=31850C%7CMIXED&pt=1&slot=2",
-   "source": "관심:LG 퓨리케어 AS305DWWA",
-   "danawa_pcode": "123436513",
-   "model": "AS305DWWA",
-   "checked_at": "2026-12-27T10:55+09:00"
-  },
-  {
-   "id": "8690572432",
-   "name": "LG전자 LG퓨리케어 AS305DWWA 무빙휠 포함 25년최신형",
-   "price": 849000,
-   "rocket": false,
-   "free_ship": true,
-   "category": "가전디지털",
-   "image": "https://ads-partners.coupang.com/image1/k2WabqkNYaPRmwU4kxW4uEL9iAkowvq1h_Ob7NI9-y_XvUTpfGDXJZ3_Tcs5JUZAyZLiurl1wTAS4yDEVWt5y5e1w_pgXTyi-vRe7Zj6-NEJPQOVANIojnLMs24WqVYjDBU0Ncmdz8PGKoLjaPJPwk88aAfXVWu1a431lLeuj5XB3gnlEQWcU5uv_9TGeW60pD4gMuRizRpPfzFa_xSRvgmCdfbXX14_fO9RFw0Y_g1vLL_6RYhSNNRdT34qYpZjmNT-X2myWtGFpVjpqTFbl_xgV-u17hy0Fy59cphFAjgdD0sQyfvYlVY1p0v2lg_bCLp9Smaqx8BYI3p-ADqqewpZ_FJpBuTLfm4K9bmQ76tboxlYIqkVE7F36wPrVFzT4HwyiVm2AvClodxWPs6oJIj749MeKX7M10I8kEhmeFOLBX4uoQDMmZ5htBgYatSFmvWfVumrvDH8Cs9vwTi1ZTuU95Xu_W2My_I7FzMMNcRt-3vrWHO4bFOrnGw2dki2iGfXnumQIOj37kTxlDTRnNA1BrcJQ2Lpkh8WJJgmA90V9X-7bg-op2n2M_3B",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=8690572432&itemId=25231696967&vendorItemId=96176576459&traceid=V0-153-1a2ecfda08a9fcb6&requestid=20261227105452334178711778&token=31850C%7CMIXED&pt=0&slot=3",
-   "source": "관심:LG 퓨리케어 AS305DWWA",
-   "danawa_pcode": "123436513",
-   "model": "AS305DWWA",
-   "checked_at": "2026-12-27T10:55+09:00"
-  },
-  {
-   "id": "9813343228",
-   "name": "[하우스필터] LG 엘지 퓨리케어 360 공기청정기 필터 스페셜, 1개, AS186HWWL",
-   "price": 30800,
-   "rocket": false,
-   "free_ship": false,
-   "category": "헬스/건강식품",
-   "image": "https://ads-partners.coupang.com/image1/94PAS-y2tW1pFEXp98Fi4NO7AN0M7TnB11xk_MphA4NKYOssOriA9NugguL92aY7_rIY9xs7WUQgWBeOUTCnNjffXXl75npkAIjLQEoqofcwcpUWdi3nerMLS-Had3k82pMCqIYvCGqekVoY6P-9zEeYh-cqgyQTY2246ONYwZDueBWABz6C7BCbiNtDErhUpOfOESmevo_SWVf6PlFhKWDjsqT32OBkoSTGv2kHdWiO5LAaXEuCtbvabwLD1YfywKD68oX0j-Bw-dGn66O5-xH-i6jdQAhKIHmt_EtnxJEhnCXBlhutNndK2nVwIlLh5LnrrrgmrEiO5398-tHmOyPjxlGa03VARZoweunUO8aBgJtVFTsbcZr7pG3oLDAjSHuzBZxbYtd6xy2tzWG0_xyZsFTtRFdiT4pAgQZBFi8z83i9WF1u0WUt7RBhh9df8J8GZm9fJm5eWk0EGv_cGIDHKWYEb--0-zeEtGxZUuXvQwNSIf2bSs1NNbBbbIRoXcv8XkSiMY0-BOiJ73hFoAfDbUkMe6EvnAH0IjlhbznNoQ==",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9813343228&itemId=29389660246&vendorItemId=96301007804&traceid=V0-153-014f23f92f7be2b4&clickBeacon=849b8c70-0198-11f2-a72d-9f45052e1563%7E3&requestid=20261227105457226312969919&token=31850C%7CMIXED&pt=1&slot=2",
-   "source": "관심:LG 퓨리케어 AS186HWWL",
-   "danawa_pcode": "123436887",
-   "model": "AS186HWWL",
-   "checked_at": "2026-12-27T10:55+09:00"
-  },
-  {
-   "id": "7442148926",
-   "name": "쿠쿠 2기압 트윈프레셔 마스터셰프 6인용 압력밥솥 CRP-LHTR0610FW",
-   "price": 342050,
-   "rocket": false,
-   "free_ship": true,
-   "category": "가전디지털",
-   "image": "https://ads-partners.coupang.com/image1/JVu3CI7ynX2ZMlsDJdYuHB_6V-1Dps5j8ayW7sY-bBwY_uCGEI4QsaFNlGQn6XNaLHvvWRpOPMrymHhAUcr5hLX07Sg8vJrqH2hoJ0ugSLULj3NYYG4LX-AkyD0Vv145hWTp-T_7DwlUwY6vCHlMTN6CPG1F98d4xdEPBFeJ_ilnPiRxlQH0k-t5Gu-i5Rld4fhhM6rzHSez67aHyTvK0Evma2jn6ny-xRBhkYzXAT1faVvWDAk46PT-s3COpFQusRAKLGo5rDFeMC4eVXd3JLMHJpIjSN9y5t5rCsb6b6ufsJvSeqUWl-1IS2Ykx4Ci6MvkCLOwtFGMJtDWAjWD-Hvc66hwboYQyyYCcXseaLecFEO_u1kFSPcNo5tyd5zPAac3aQbX2257lGKI3m4QxwXOEkOLInlsVfwMCzqu0m5wYnoCcBLzX5aDjBjNdSF5FkW0x-XqOKxxGJBxWi6rZLzGOdvxDJlSOL5brubAVGzzBKl7MxjsWaBNGP0zuzScoLZfuKeSM_jb0QG8yVXu_VaEctk6mzqQMghd5VrRVfUeBSWgmk1L9wu5wditNA==",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=7442148926&itemId=19354767549&vendorItemId=95454742536&traceid=V0-153-ef6f51be42c32d79&requestid=20261227102621892129532968&token=31850C%7CMIXED&pt=0&slot=3",
-   "source": "관심:쿠쿠 CRP-LHTR0610FW",
-   "danawa_pcode": "9401703",
-   "model": "CRP-LHTR0610FW",
-   "checked_at": "2026-12-27T10:26+09:00"
   }
  ]
 }
