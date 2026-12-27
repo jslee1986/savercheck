@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-27T10:26+09:00",
+ "collected_at": "2026-12-27T10:55+09:00",
  "items": [
   {
    "id": "9798130553",
@@ -8,10 +8,10 @@
    "rocket": true,
    "free_ship": false,
    "category": "패션의류",
-   "image": "https://thumbnail3.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/10/30/14/3/35797081-f0ef-416c-8d19-25126fb3f503.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9798130553&itemId=29338745456&vendorItemId=96252280023&traceid=V0-143-90b4c28a0ef46674&pt=0&slot=2",
+   "image": "https://t2a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/10/30/14/3/35797081-f0ef-416c-8d19-25126fb3f503.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9798130553&itemId=29338745456&vendorItemId=96252280023&traceid=V0-143-90b4c28a0ef46674&pt=0&slot=1",
    "source": "골드박스",
-   "checked_at": "2026-12-27T10:26+09:00"
+   "checked_at": "2026-12-27T10:55+09:00"
   },
   {
    "id": "6978508540",
@@ -20,22 +20,10 @@
    "rocket": true,
    "free_ship": false,
    "category": "주방용품",
-   "image": "https://thumbnail9.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/7400678011426-eff6e65a-2074-4181-9132-2ac7ed7c39bf.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=6978508540&itemId=17039688567&vendorItemId=84214550214&traceid=V0-143-69026cd41c4b57e1&pt=0&slot=3",
+   "image": "https://t2c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/7400678011426-eff6e65a-2074-4181-9132-2ac7ed7c39bf.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=6978508540&itemId=17039688567&vendorItemId=84214550214&traceid=V0-143-69026cd41c4b57e1&pt=0&slot=2",
    "source": "골드박스",
-   "checked_at": "2026-12-27T10:26+09:00"
-  },
-  {
-   "id": "9373762249",
-   "name": "다이슨 에어랩 코안다2x 멀티 스타일러 앤 드라이어",
-   "price": 756600,
-   "rocket": true,
-   "free_ship": false,
-   "category": "가전디지털",
-   "image": "https://t2c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/07/29/10/5/a21af902-5d93-4200-bb98-8d7ab6a0618e.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9373762249&itemId=28917391760&vendorItemId=95849122856&traceid=V0-143-b4d96eed39b4fe92&pt=0&slot=17",
-   "source": "골드박스",
-   "checked_at": "2026-12-27T10:26+09:00"
+   "checked_at": "2026-12-27T10:55+09:00"
   },
   {
    "id": "9785447536",
@@ -44,10 +32,22 @@
    "rocket": true,
    "free_ship": false,
    "category": "가전디지털",
-   "image": "https://thumbnail1.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/10/21/11/8/4f7f6ece-127e-473a-832e-9bad9b975ed9.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9785447536&itemId=29297342513&vendorItemId=96213159193&traceid=V0-143-fbd9d226d0f4fe7b&pt=0&slot=18",
+   "image": "https://thumbnail15.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/10/21/11/8/4f7f6ece-127e-473a-832e-9bad9b975ed9.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9785447536&itemId=29297342513&vendorItemId=96213159193&traceid=V0-143-fbd9d226d0f4fe7b&pt=0&slot=16",
    "source": "골드박스",
-   "checked_at": "2026-12-27T10:26+09:00"
+   "checked_at": "2026-12-27T10:55+09:00"
+  },
+  {
+   "id": "9373762249",
+   "name": "다이슨 에어랩 코안다2x 멀티 스타일러 앤 드라이어",
+   "price": 756600,
+   "rocket": true,
+   "free_ship": false,
+   "category": "가전디지털",
+   "image": "https://thumbnail11.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/07/29/10/5/a21af902-5d93-4200-bb98-8d7ab6a0618e.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9373762249&itemId=28917391760&vendorItemId=95849122856&traceid=V0-143-b4d96eed39b4fe92&pt=0&slot=18",
+   "source": "골드박스",
+   "checked_at": "2026-12-27T10:55+09:00"
   },
   {
    "id": "8404056929",
@@ -56,22 +56,52 @@
    "rocket": true,
    "free_ship": false,
    "category": "뷰티",
-   "image": "https://thumbnail8.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/1103093583843818-2544efcd-9a9f-46fe-9214-53061be40302.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=8404056929&itemId=16917531739&vendorItemId=84095447509&traceid=V0-143-5028fabc707ba77e&pt=0&slot=22",
+   "image": "https://t4c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/1103093583843818-2544efcd-9a9f-46fe-9214-53061be40302.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=8404056929&itemId=16917531739&vendorItemId=84095447509&traceid=V0-143-5028fabc707ba77e&pt=0&slot=21",
    "source": "골드박스",
-   "checked_at": "2026-12-27T10:26+09:00"
+   "checked_at": "2026-12-27T10:55+09:00"
   },
   {
-   "id": "8803730672",
-   "name": "레이디가구 소노 패브릭 3인용 소파 방문설치",
-   "price": 430000,
-   "rocket": true,
+   "id": "9447629043",
+   "name": "국내산 LG 퓨리케어360 AS305DWWA 으뜸 호환 필터, 1개, AS305DWWA 필터",
+   "price": 37200,
+   "rocket": false,
    "free_ship": true,
-   "category": "가구/홈인테리어",
-   "image": "https://t2a.coupangcdn.com/thumbnails/remote/512x512ex/image/rs_quotation_api/2ugm7jsx/8e357bf587984fa9a01ab8bd8b1c4d71.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=8803730672&itemId=25637782141&vendorItemId=93158992349&traceid=V0-143-0f0caf5032c0fb70&pt=0&slot=25",
-   "source": "골드박스",
-   "checked_at": "2026-12-27T10:26+09:00"
+   "category": "헬스/건강식품",
+   "image": "https://ads-partners.coupang.com/image1/7S032GuTg03k5byw7WdrovpEkeb4u2C5STNYFrM_4_z4C-nJMrlxtQvGgQ2vP4aol8dSkhuNHEt-ErCoH5wcxnAbCakg6qBdJG10GqTVCR0y3a6Sj1iKz92oi_AWEswst48pA9iGChf05sXqIUwVNw-c_iZeEoRRNcgPrA3eXfq2HFW-95nOGnYUiJWLjpuHfVW7Jich0S2VaFGqSfMc1eKvMnxCn9iXQPNl9jIywbp2vGRJJFf2nxYRtil1YhmQLwvWBjIIyYUMw7iDViYTBy8y3-xQrhSqlaiGWNpeM6YDWMf_6ZDXAO04s7qsQVsDJfpvU40KTYqTe5cz38JFx-uLfFs3KkHz9iQtxmxWGY9qdIo6_7hddYcYRwhJThG5zJncDgPBzsjVXBxT_szeETmSxnF_ALwLybX5ASslkGwYFF7mVgXVhsvSZ8M_9FtDdD4WwJGb6hIMMhvmr2si5rbQJ08MhDXhj4usUdq0WcJuIquUt88mfi9QkkDMyogsJzRwgHIvOShNkCy-OpODripaTIekyDvfm9sA6HJz0w==",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9447629043&itemId=28018835503&vendorItemId=94976024225&traceid=V0-153-3f879dc1aaaa13cf&clickBeacon=81b50e50-0198-11f2-b011-c808c8792721%7E3&requestid=20261227105452334178711778&token=31850C%7CMIXED&pt=1&slot=2",
+   "source": "관심:LG 퓨리케어 AS305DWWA",
+   "danawa_pcode": "123436513",
+   "model": "AS305DWWA",
+   "checked_at": "2026-12-27T10:55+09:00"
+  },
+  {
+   "id": "8690572432",
+   "name": "LG전자 LG퓨리케어 AS305DWWA 무빙휠 포함 25년최신형",
+   "price": 849000,
+   "rocket": false,
+   "free_ship": true,
+   "category": "가전디지털",
+   "image": "https://ads-partners.coupang.com/image1/k2WabqkNYaPRmwU4kxW4uEL9iAkowvq1h_Ob7NI9-y_XvUTpfGDXJZ3_Tcs5JUZAyZLiurl1wTAS4yDEVWt5y5e1w_pgXTyi-vRe7Zj6-NEJPQOVANIojnLMs24WqVYjDBU0Ncmdz8PGKoLjaPJPwk88aAfXVWu1a431lLeuj5XB3gnlEQWcU5uv_9TGeW60pD4gMuRizRpPfzFa_xSRvgmCdfbXX14_fO9RFw0Y_g1vLL_6RYhSNNRdT34qYpZjmNT-X2myWtGFpVjpqTFbl_xgV-u17hy0Fy59cphFAjgdD0sQyfvYlVY1p0v2lg_bCLp9Smaqx8BYI3p-ADqqewpZ_FJpBuTLfm4K9bmQ76tboxlYIqkVE7F36wPrVFzT4HwyiVm2AvClodxWPs6oJIj749MeKX7M10I8kEhmeFOLBX4uoQDMmZ5htBgYatSFmvWfVumrvDH8Cs9vwTi1ZTuU95Xu_W2My_I7FzMMNcRt-3vrWHO4bFOrnGw2dki2iGfXnumQIOj37kTxlDTRnNA1BrcJQ2Lpkh8WJJgmA90V9X-7bg-op2n2M_3B",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=8690572432&itemId=25231696967&vendorItemId=96176576459&traceid=V0-153-1a2ecfda08a9fcb6&requestid=20261227105452334178711778&token=31850C%7CMIXED&pt=0&slot=3",
+   "source": "관심:LG 퓨리케어 AS305DWWA",
+   "danawa_pcode": "123436513",
+   "model": "AS305DWWA",
+   "checked_at": "2026-12-27T10:55+09:00"
+  },
+  {
+   "id": "9813343228",
+   "name": "[하우스필터] LG 엘지 퓨리케어 360 공기청정기 필터 스페셜, 1개, AS186HWWL",
+   "price": 30800,
+   "rocket": false,
+   "free_ship": false,
+   "category": "헬스/건강식품",
+   "image": "https://ads-partners.coupang.com/image1/94PAS-y2tW1pFEXp98Fi4NO7AN0M7TnB11xk_MphA4NKYOssOriA9NugguL92aY7_rIY9xs7WUQgWBeOUTCnNjffXXl75npkAIjLQEoqofcwcpUWdi3nerMLS-Had3k82pMCqIYvCGqekVoY6P-9zEeYh-cqgyQTY2246ONYwZDueBWABz6C7BCbiNtDErhUpOfOESmevo_SWVf6PlFhKWDjsqT32OBkoSTGv2kHdWiO5LAaXEuCtbvabwLD1YfywKD68oX0j-Bw-dGn66O5-xH-i6jdQAhKIHmt_EtnxJEhnCXBlhutNndK2nVwIlLh5LnrrrgmrEiO5398-tHmOyPjxlGa03VARZoweunUO8aBgJtVFTsbcZr7pG3oLDAjSHuzBZxbYtd6xy2tzWG0_xyZsFTtRFdiT4pAgQZBFi8z83i9WF1u0WUt7RBhh9df8J8GZm9fJm5eWk0EGv_cGIDHKWYEb--0-zeEtGxZUuXvQwNSIf2bSs1NNbBbbIRoXcv8XkSiMY0-BOiJ73hFoAfDbUkMe6EvnAH0IjlhbznNoQ==",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9813343228&itemId=29389660246&vendorItemId=96301007804&traceid=V0-153-014f23f92f7be2b4&clickBeacon=849b8c70-0198-11f2-a72d-9f45052e1563%7E3&requestid=20261227105457226312969919&token=31850C%7CMIXED&pt=1&slot=2",
+   "source": "관심:LG 퓨리케어 AS186HWWL",
+   "danawa_pcode": "123436887",
+   "model": "AS186HWWL",
+   "checked_at": "2026-12-27T10:55+09:00"
   },
   {
    "id": "7442148926",
