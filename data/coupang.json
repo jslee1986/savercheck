@@ -1,18 +1,6 @@
 {
- "collected_at": "2026-12-29T11:20+09:00",
+ "collected_at": "2026-12-29T13:25+09:00",
  "items": [
-  {
-   "id": "8771465367",
-   "name": "르몽스 먼지없는 알러지케어 차렵이불 세트",
-   "price": 47690,
-   "rocket": true,
-   "free_ship": false,
-   "category": "가구/홈인테리어",
-   "image": "https://t1a.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/741d/13666785df3d5919bc437c304b81847b1f5186f43ac82207cea5e3d42977.png",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=8771465367&itemId=25514751793&vendorItemId=92507577588&traceid=V0-143-26350f957ef6e2be&pt=0&slot=1",
-   "source": "골드박스",
-   "checked_at": "2026-12-29T11:20+09:00"
-  },
   {
    "id": "9698921190",
    "name": "밀레 아동 볼패딩",
@@ -20,10 +8,22 @@
    "rocket": true,
    "free_ship": false,
    "category": "패션의류",
-   "image": "https://thumbnail4.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/583810028683923-be5314ce-8b6a-478b-be22-3dcbfb28f70d.png",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9698921190&itemId=29012415051&vendorItemId=95940499017&traceid=V0-143-b10401745a3fa58e&pt=0&slot=3",
+   "image": "https://t5c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2614208305703-350ac2fa-8b46-4f90-a637-d22766e11af7.png",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9698921190&itemId=29012415046&vendorItemId=95940499016&traceid=V0-143-b10401745a3fa58e&pt=0&slot=1",
    "source": "골드박스",
-   "checked_at": "2026-12-29T11:20+09:00"
+   "checked_at": "2026-12-29T13:25+09:00"
+  },
+  {
+   "id": "8771465367",
+   "name": "르몽스 먼지없는 알러지케어 차렵이불 세트",
+   "price": 57280,
+   "rocket": true,
+   "free_ship": false,
+   "category": "가구/홈인테리어",
+   "image": "https://t2a.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/76c7/27a65ab6543bdd11be03cab138db78e1ac21a1aaf17a87a4ebd34c83564c.png",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=8771465367&itemId=25514751802&vendorItemId=92507577543&traceid=V0-143-26350f957ef6e2be&pt=0&slot=2",
+   "source": "골드박스",
+   "checked_at": "2026-12-29T13:25+09:00"
   },
   {
    "id": "8512780172",
@@ -32,10 +32,10 @@
    "rocket": true,
    "free_ship": false,
    "category": "가전디지털",
-   "image": "https://t3c.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/0af1/d536772530fd1da31e755745e73c37075f89e5a7789741fa65d53ed39165.jpg",
+   "image": "https://t3a.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/0af1/d536772530fd1da31e755745e73c37075f89e5a7789741fa65d53ed39165.jpg",
    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=8512780172&itemId=24642326004&vendorItemId=91660516933&traceid=V0-143-3fadca46c083cd99&pt=0&slot=9",
    "source": "골드박스",
-   "checked_at": "2026-12-29T11:20+09:00"
+   "checked_at": "2026-12-29T13:25+09:00"
   },
   {
    "id": "6792297030",
@@ -44,22 +44,10 @@
    "rocket": true,
    "free_ship": false,
    "category": "주방용품",
-   "image": "https://t5a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/546431400333345-045c410e-d40c-491b-bf2c-8a11e3401ea1.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=6792297030&itemId=23109719793&vendorItemId=89360447838&traceid=V0-143-7c5a22bf730aa718&pt=0&slot=11",
+   "image": "https://t2a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/546431400333345-045c410e-d40c-491b-bf2c-8a11e3401ea1.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=6792297030&itemId=23109719793&vendorItemId=89360447838&traceid=V0-143-7c5a22bf730aa718&pt=0&slot=12",
    "source": "골드박스",
-   "checked_at": "2026-12-29T11:20+09:00"
-  },
-  {
-   "id": "7743497051",
-   "name": "까르엠가구 올리브 아쿠아텍스 패브릭 3인용 소파 방문설치",
-   "price": 349000,
-   "rocket": true,
-   "free_ship": true,
-   "category": "가구/홈인테리어",
-   "image": "https://thumbnail15.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/1799195552631639-9f2d3e81-3321-46db-8c1c-cb812d60b751.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=7743497051&itemId=20841497370&vendorItemId=94233659481&traceid=V0-143-0406d87cd56582eb&pt=0&slot=12",
-   "source": "골드박스",
-   "checked_at": "2026-12-29T11:20+09:00"
+   "checked_at": "2026-12-29T13:25+09:00"
   },
   {
    "id": "6764152921",
@@ -68,10 +56,22 @@
    "rocket": true,
    "free_ship": false,
    "category": "가구/홈인테리어",
-   "image": "https://thumbnail10.coupangcdn.com/thumbnails/remote/512x512ex/image/rs_quotation_api/mraalood/f81a104f1c8a4a86af847693f2835cd9.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=6764152921&itemId=29430184618&vendorItemId=96340004526&traceid=V0-143-6c0e4a5f8d9d17f6&pt=0&slot=15",
+   "image": "https://t3a.coupangcdn.com/thumbnails/remote/512x512ex/image/rs_quotation_api/0zwkbjya/e50e27ce50bc40eb9606f3219d6acac7.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=6764152921&itemId=29430184614&vendorItemId=96340004525&traceid=V0-143-6c0e4a5f8d9d17f6&pt=0&slot=17",
    "source": "골드박스",
-   "checked_at": "2026-12-29T11:20+09:00"
+   "checked_at": "2026-12-29T13:25+09:00"
+  },
+  {
+   "id": "7743497051",
+   "name": "까르엠가구 올리브 아쿠아텍스 패브릭 3인용 소파 방문설치",
+   "price": 349000,
+   "rocket": true,
+   "free_ship": true,
+   "category": "가구/홈인테리어",
+   "image": "https://thumbnail8.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/1799195552631639-9f2d3e81-3321-46db-8c1c-cb812d60b751.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=7743497051&itemId=20841497370&vendorItemId=94233659481&traceid=V0-143-0406d87cd56582eb&pt=0&slot=18",
+   "source": "골드박스",
+   "checked_at": "2026-12-29T13:25+09:00"
   },
   {
    "id": "7772401928",
@@ -80,10 +80,10 @@
    "rocket": true,
    "free_ship": false,
    "category": "도서/음반",
-   "image": "https://t2a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/227420768710179-ae1d27bd-d616-49ca-b8e4-03465d37ea2f.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=7772401928&itemId=20986811016&vendorItemId=88472652287&traceid=V0-143-1b6731bb836d4d40&pt=0&slot=16",
+   "image": "https://thumbnail3.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/227420768710179-ae1d27bd-d616-49ca-b8e4-03465d37ea2f.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=7772401928&itemId=20986811016&vendorItemId=88472652287&traceid=V0-143-1b6731bb836d4d40&pt=0&slot=19",
    "source": "골드박스",
-   "checked_at": "2026-12-29T11:20+09:00"
+   "checked_at": "2026-12-29T13:25+09:00"
   },
   {
    "id": "8710015911",
@@ -92,10 +92,52 @@
    "rocket": true,
    "free_ship": false,
    "category": "뷰티",
-   "image": "https://t3c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2025/04/11/12/0/cf620b9c-308d-4c1a-af18-0b101c09953a.png",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=8710015911&itemId=25295094691&vendorItemId=92290440977&traceid=V0-143-f860e735ae21e489&pt=0&slot=22",
+   "image": "https://t1c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2025/04/11/12/0/cf620b9c-308d-4c1a-af18-0b101c09953a.png",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=8710015911&itemId=25295094691&vendorItemId=92290440977&traceid=V0-143-f860e735ae21e489&pt=0&slot=24",
    "source": "골드박스",
-   "checked_at": "2026-12-29T11:20+09:00"
+   "checked_at": "2026-12-29T13:25+09:00"
+  },
+  {
+   "id": "8690572432",
+   "name": "LG전자 LG퓨리케어 AS305DWWA 무빙휠 포함 25년최신형",
+   "price": 849000,
+   "rocket": false,
+   "free_ship": true,
+   "category": "가전디지털",
+   "image": "https://ads-partners.coupang.com/image1/JweC-H_uUE5wBopXJ6susXPLDim5OdkkL81Y7KLLPpjv72tbHHPPDQn60-yQQR7POHvUSRaZKiPARly1fNakzmki-swKGgE2-hbwSiiWsy6agxW6E7vsVnPZghXj7qDDwNo2TrX0SPINUCSxkAr43tOqdIzXos8eePESYFH7JWdR4f-qwyU-5nY2UrUZBfERnJn4fGUg03UnQZLWcpkAxLZ6kP68hF_JbVmkA_jNQhrOdv-GVm2u6cs6gyogdpHltEV440DLJrAXkWvkl-qX-nU5g0zj6QX4PJcXrAzHLkQP2N7vUhe2oKGRDogllOC8VxdLwVbb_4pAT2VU5mOZmipgqLYSNy2uD1q9r5Y7CobeFDb4C4MBZAjQNG_n1S16rnWmldYqRG8UU1A_ZURkUYSE5wGbLd4fS2jPj5wHN4iUVnUXIDKY08s73n8rZfF7IcUS0aAfD866hd6PeW-YYGBkKdf_uv6ADnmM6htfBFNKRIGmo9JhCVnx98PD0Q8jYRF5fSBopf-EUPSo_pSxy1TZ1yMkjVoXme8fXCU9NIVRNEVxSOPCMWEDiK1_",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=8690572432&itemId=25231696967&vendorItemId=96176576459&traceid=V0-153-1a2ecfda08a9fcb6&requestid=20261229132522193104942985&token=31850C%7CMIXED&pt=0&slot=3",
+   "source": "관심:LG 퓨리케어 AS305DWWA",
+   "danawa_pcode": "123436513",
+   "model": "AS305DWWA",
+   "checked_at": "2026-12-29T13:25+09:00"
+  },
+  {
+   "id": "9425919826",
+   "name": "LG 퓨리케어 360 공기청정기 Hit AS156HWWC",
+   "price": 314950,
+   "rocket": false,
+   "free_ship": true,
+   "category": "가전디지털",
+   "image": "https://ads-partners.coupang.com/image1/FhHVa2kRFkjbDFjyFnkeJH9NAuwJIVP9UtIfGIYS1JSyebPojb6pA7YcRBS3ziutBgG56dHFaI5dd7m23kjaJpzZrO3dkIYPaBVON5CdQ4DrE4kqeTzobzl733PO8kMNcH3nWtALttHJobdQL3RKtthmceDz8HyK468NfDSehN6ltaka7cc5LaryBPuiZSgRWycKk8wKmR98FsEKgb5GDtwLE30YwIRID7bSxj8iA2WzxRY8cXI4iGNPNhy4FyF78BvpPPY1ujUPwpj7Z58DWNeGWcb3qZ8c5u3zYNY-XjZ5azTcn8mLskQKnXn4MeKpgoFHmWeDkmYWOVemUTIOChCXrq2k1g4QA4Z2Z-U4VG9TkEcgyDhSbBZnFwDjs_WfDVQ5byLKCGRdQjvKDeV5RN2tJ14u6mKYCfVFWtAwrUERrWFs7a22c5a9JNEI_TeScf4JJCg4kxTkR37K0JF3_zy0mG4Wx01VGD7PYDaqbhXU3Aaqvt7_u4i2MuALcOt8jXOI-fOoPTa2n12wNLUxgSjcTpKAsCwCpJfn3JbJl3KX5s9ZpBA9SA-u0Dg8YA==",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9425919826&itemId=28953913656&vendorItemId=95283512304&traceid=V0-153-c2947ea3fcd8eb1b&requestid=20261229132524621290993987&token=31850C%7CMIXED&pt=0&slot=3",
+   "source": "관심:LG 퓨리케어 AS156HWWC",
+   "danawa_pcode": "123436549",
+   "model": "AS156HWWC",
+   "checked_at": "2026-12-29T13:25+09:00"
+  },
+  {
+   "id": "9813343228",
+   "name": "[하우스필터] LG 엘지 퓨리케어 360 공기청정기 필터 스페셜, 1개, AS186HWWL",
+   "price": 30800,
+   "rocket": false,
+   "free_ship": false,
+   "category": "가전디지털",
+   "image": "https://ads-partners.coupang.com/image1/OQ3zzaVSrkITex-MOQLRF359qPw8ham29qEP_l7v-fMXwlx-ovdnkILVy2Tycw8ijR-mb92Tvx2HRIIHRqHaCuTinxVQpqLshvABTucPXTvAxWHK6P4b-1poGPiN1VFeWZAHtFeVy1_wLQUGS3an6bI-VKl6WQKh5IEIUH_cE2jqyMvfZ0N47j-u0q6HzbB1dG-afN9es4C14sDK9T5N49YO6YKIilgfdfC2xuzKjrUVWUzq_lrpj_6gYWIlJu4EJQUecVMuHm9c5jsiEt_d1qV0Ids96OStG8Wz6kgR7KNfnQnp4Nfk2co2Ua6myoYfPo-ywO7VSODbYLE7jskp--j6N2k5HY7iaB3r7FYP4kf5FRdOzqEhvkYPSwmV58YdEKyYRbco53wrbRuOFeDlXbVdTaQoCUETuAppwSx9QiaGNl0D0bNG5lIZhSynBRjAOuvu-KogNun9rHKNf-YAVzeYTvQa-Wef1a-NVX0YipwggeZGRfp2fk1PdEEEyDw3RKdxcbXm3nLUSPsmvD_fY26kOtqtJ2XzNvCbBm2wnzv4",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9813343228&itemId=29389660246&vendorItemId=96301007804&traceid=V0-153-014f23f92f7be2b4&clickBeacon=dfa8c7b0-033f-11f2-966f-3759de7722c4%7E3&requestid=20261229132527074069997731&token=31850C%7CMIXED&pt=1&slot=2",
+   "source": "관심:LG 퓨리케어 AS186HWWL",
+   "danawa_pcode": "123436887",
+   "model": "AS186HWWL",
+   "checked_at": "2026-12-29T13:25+09:00"
   },
   {
    "id": "7442148926",
