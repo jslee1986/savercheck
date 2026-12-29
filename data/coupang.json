@@ -1,41 +1,17 @@
 {
- "collected_at": "2026-12-29T13:25+09:00",
+ "collected_at": "2026-12-29T19:48+09:00",
  "items": [
-  {
-   "id": "9698921190",
-   "name": "밀레 아동 볼패딩",
-   "price": 35800,
-   "rocket": true,
-   "free_ship": false,
-   "category": "패션의류",
-   "image": "https://t5c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2614208305703-350ac2fa-8b46-4f90-a637-d22766e11af7.png",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9698921190&itemId=29012415046&vendorItemId=95940499016&traceid=V0-143-b10401745a3fa58e&pt=0&slot=1",
-   "source": "골드박스",
-   "checked_at": "2026-12-29T13:25+09:00"
-  },
   {
    "id": "8771465367",
    "name": "르몽스 먼지없는 알러지케어 차렵이불 세트",
-   "price": 57280,
+   "price": 47690,
    "rocket": true,
    "free_ship": false,
    "category": "가구/홈인테리어",
-   "image": "https://t2a.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/76c7/27a65ab6543bdd11be03cab138db78e1ac21a1aaf17a87a4ebd34c83564c.png",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=8771465367&itemId=25514751802&vendorItemId=92507577543&traceid=V0-143-26350f957ef6e2be&pt=0&slot=2",
+   "image": "https://t5c.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/741d/13666785df3d5919bc437c304b81847b1f5186f43ac82207cea5e3d42977.png",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=8771465367&itemId=25514751793&vendorItemId=92507577588&traceid=V0-143-26350f957ef6e2be&pt=0&slot=3",
    "source": "골드박스",
-   "checked_at": "2026-12-29T13:25+09:00"
-  },
-  {
-   "id": "8512780172",
-   "name": "틴도우 강력한 8000pa 스마트 물걸레 로봇청소기+자동충전  2.0",
-   "price": 131560,
-   "rocket": true,
-   "free_ship": false,
-   "category": "가전디지털",
-   "image": "https://t3a.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/0af1/d536772530fd1da31e755745e73c37075f89e5a7789741fa65d53ed39165.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=8512780172&itemId=24642326004&vendorItemId=91660516933&traceid=V0-143-3fadca46c083cd99&pt=0&slot=9",
-   "source": "골드박스",
-   "checked_at": "2026-12-29T13:25+09:00"
+   "checked_at": "2026-12-29T19:48+09:00"
   },
   {
    "id": "6792297030",
@@ -44,46 +20,34 @@
    "rocket": true,
    "free_ship": false,
    "category": "주방용품",
-   "image": "https://t2a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/546431400333345-045c410e-d40c-491b-bf2c-8a11e3401ea1.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=6792297030&itemId=23109719793&vendorItemId=89360447838&traceid=V0-143-7c5a22bf730aa718&pt=0&slot=12",
+   "image": "https://thumbnail4.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/546431400333345-045c410e-d40c-491b-bf2c-8a11e3401ea1.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=6792297030&itemId=23109719793&vendorItemId=89360447838&traceid=V0-143-7c5a22bf730aa718&pt=0&slot=5",
    "source": "골드박스",
-   "checked_at": "2026-12-29T13:25+09:00"
+   "checked_at": "2026-12-29T19:48+09:00"
   },
   {
-   "id": "6764152921",
-   "name": "아망떼 소울메이트 장모 극세사 침대패드",
-   "price": 63200,
+   "id": "8512780172",
+   "name": "틴도우 강력한 8000pa 스마트 물걸레 로봇청소기+자동충전  2.0",
+   "price": 131560,
+   "rocket": true,
+   "free_ship": false,
+   "category": "가전디지털",
+   "image": "https://thumbnail10.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/0af1/d536772530fd1da31e755745e73c37075f89e5a7789741fa65d53ed39165.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=8512780172&itemId=24642326004&vendorItemId=91660516933&traceid=V0-143-3fadca46c083cd99&pt=0&slot=11",
+   "source": "골드박스",
+   "checked_at": "2026-12-29T19:48+09:00"
+  },
+  {
+   "id": "8826372281",
+   "name": "엠비코 우든 와이드 서랍장",
+   "price": 59900,
    "rocket": true,
    "free_ship": false,
    "category": "가구/홈인테리어",
-   "image": "https://t3a.coupangcdn.com/thumbnails/remote/512x512ex/image/rs_quotation_api/0zwkbjya/e50e27ce50bc40eb9606f3219d6acac7.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=6764152921&itemId=29430184614&vendorItemId=96340004525&traceid=V0-143-6c0e4a5f8d9d17f6&pt=0&slot=17",
+   "image": "https://t3c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/283910273846358-97c1cf77-6dd8-4b37-ba36-207fd86bea41.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=8826372281&itemId=25720461982&vendorItemId=92709204512&traceid=V0-143-aae9a1a822be10d8&pt=0&slot=15",
    "source": "골드박스",
-   "checked_at": "2026-12-29T13:25+09:00"
-  },
-  {
-   "id": "7743497051",
-   "name": "까르엠가구 올리브 아쿠아텍스 패브릭 3인용 소파 방문설치",
-   "price": 349000,
-   "rocket": true,
-   "free_ship": true,
-   "category": "가구/홈인테리어",
-   "image": "https://thumbnail8.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/1799195552631639-9f2d3e81-3321-46db-8c1c-cb812d60b751.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=7743497051&itemId=20841497370&vendorItemId=94233659481&traceid=V0-143-0406d87cd56582eb&pt=0&slot=18",
-   "source": "골드박스",
-   "checked_at": "2026-12-29T13:25+09:00"
-  },
-  {
-   "id": "7772401928",
-   "name": "아띠래빗 첫 놀이 학습책 마이 퍼니북 헝겁책",
-   "price": 43900,
-   "rocket": true,
-   "free_ship": false,
-   "category": "도서/음반",
-   "image": "https://thumbnail3.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/227420768710179-ae1d27bd-d616-49ca-b8e4-03465d37ea2f.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=7772401928&itemId=20986811016&vendorItemId=88472652287&traceid=V0-143-1b6731bb836d4d40&pt=0&slot=19",
-   "source": "골드박스",
-   "checked_at": "2026-12-29T13:25+09:00"
+   "checked_at": "2026-12-29T19:48+09:00"
   },
   {
    "id": "8710015911",
@@ -92,10 +56,74 @@
    "rocket": true,
    "free_ship": false,
    "category": "뷰티",
-   "image": "https://t1c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2025/04/11/12/0/cf620b9c-308d-4c1a-af18-0b101c09953a.png",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=8710015911&itemId=25295094691&vendorItemId=92290440977&traceid=V0-143-f860e735ae21e489&pt=0&slot=24",
+   "image": "https://thumbnail1.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2025/04/11/12/0/cf620b9c-308d-4c1a-af18-0b101c09953a.png",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=8710015911&itemId=25295094691&vendorItemId=92290440977&traceid=V0-143-f860e735ae21e489&pt=0&slot=16",
    "source": "골드박스",
-   "checked_at": "2026-12-29T13:25+09:00"
+   "checked_at": "2026-12-29T19:48+09:00"
+  },
+  {
+   "id": "6764152921",
+   "name": "아망떼 소울메이트 장모 극세사 침대패드",
+   "price": 44020,
+   "rocket": true,
+   "free_ship": false,
+   "category": "가구/홈인테리어",
+   "image": "https://thumbnail11.coupangcdn.com/thumbnails/remote/512x512ex/image/rs_quotation_api/q0q96rvw/80e3a43de9e648229af7e5b313640211.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=6764152921&itemId=29430184604&vendorItemId=96340004524&traceid=V0-143-6c0e4a5f8d9d17f6&pt=0&slot=18",
+   "source": "골드박스",
+   "checked_at": "2026-12-29T19:48+09:00"
+  },
+  {
+   "id": "6113370508",
+   "name": "프로베스트 고양이 그린 전연령 기능성 사료",
+   "price": 50900,
+   "rocket": true,
+   "free_ship": false,
+   "category": "반려/애완용품",
+   "image": "https://thumbnail11.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/94128554632613-34794e47-a8ec-4084-aa04-7beae9fb6a25.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=6113370508&itemId=24336927535&vendorItemId=3116434328&traceid=V0-143-e0f1b931e20b6918&pt=0&slot=21",
+   "source": "골드박스",
+   "checked_at": "2026-12-29T19:48+09:00"
+  },
+  {
+   "id": "5391887777",
+   "name": "알텐바흐 인덕션 헥사 통5중 스텐 프라이팬",
+   "price": 38000,
+   "rocket": true,
+   "free_ship": false,
+   "category": "주방용품",
+   "image": "https://t5a.coupangcdn.com/thumbnails/remote/512x512ex/image/1025_amir_coupang_oct_80k/7be5/8b6eee1da3a3375199bfda97eb139d177d505c806e1ea1d1414cc7fe2d5b.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=5391887777&itemId=8043971585&vendorItemId=75332578565&traceid=V0-143-e4fccfe841e56531&pt=0&slot=24",
+   "source": "골드박스",
+   "checked_at": "2026-12-29T19:48+09:00"
+  },
+  {
+   "id": "6714055840",
+   "name": "드롱기 전자동 에스프레소 커피메이커 ECAM22.110.B, ECAM22.110.B",
+   "price": 508500,
+   "rocket": true,
+   "free_ship": false,
+   "category": "주방용품",
+   "image": "https://ads-partners.coupang.com/image1/0MUnmrAUqFUirqdW0CP53R_AQ-f6K88tr4EzaGN6C02GlOe7eOKnwyFuoNf0RkvOvyJSvc-qbw9M2HyOUpi_XKYb1kAHqnNk5EPZa81uJBDjMKug6kkHJiXxJY_4pMykhs3qFTmyx-MeRUYhUUAA6ajJ0F3bbTcB9f-MkBLbRBWoKVFKh_vInXko6TEkaf0HTCUqRe9K8jb8Pk7A_JK2LM8y3RKmHcWQY29QKPYKtwNrU2b-17e441GuiExcNCTgtcIownv318rn8wFsXdhGfg021NpPOmcZ2hQi_vvwZMXiQG5GlLBXET1TICRpADcqU2rmcXeciLQiQBQr4SL8T6Sa8-_aeZabQI7W78WAbQVM97no-Ai8cgs-PqkZkNiL1aJLcH_NhGdrSc4Ddae0noKzN66RKwqXs9wI30B1oiTbtXnOTSvYJJ4lhzLe3abm5x1jWSDEDxV44jlyMA5C4WNE7ZXlT2O5FQPKjAG8j34Suza_YRopm-fH2R4wq80IUgnk4ijqeUrM-wW2LCQ-6mSGQ8gG7Y6f",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=6714055840&itemId=15596625884&vendorItemId=93446566546&traceid=V0-153-270f21b0b86d33ff&clickBeacon=63190df0-0375-11f2-9e4b-2c2972f5ebfd%7E3&requestid=20261229194830937140105479&token=31850C%7CMIXED&pt=1&slot=1",
+   "source": "관심:드롱기 ECAM22.110.B",
+   "danawa_pcode": "4808917",
+   "model": "ECAM22.110.B",
+   "checked_at": "2026-12-29T19:48+09:00"
+  },
+  {
+   "id": "9452921570",
+   "name": "드롱기 디나미카 터치패널 에스프레소 전자동 커피머신 KRECAM350.15.B, 블랙, KRECAM350.15.B",
+   "price": 679000,
+   "rocket": true,
+   "free_ship": false,
+   "category": "가전디지털",
+   "image": "https://ads-partners.coupang.com/image1/6eutCriBRdA-rzJC6cIN3gifoMR-hpFOy4GrDvWzQfj43lobm7PywoHfM8XID2R02jQROKK-pagMyYU9mVj1IbfBo6cXsU3TXaN-FzX9FYaNiH8CeUIWzXqtLvDShP7RFejAlYGriTQ-vUYpEuXJlsyMtL-SXzvRpPcgMHiWYpQ66rj9BASoqtjdYDVnpA9n8ukudyOGat7SZDf6Oo3a-0oAW5D-1hFx4p1dmL3D-aCNsA_Irg8PlE98RkQUr2vqSg9yhQwLnHEMqnLSYMD0kiC4k1xEVcm3NEFvMl3O0vyp56zWU4Bwnqfb2RGuarg1xLgXLqeEyLJNiEZAeKx3XBXw26bgvn9Fl_uD5iUza4Z8KTuk_doUGb5B1U7j5BWY6C1Xjtls4DzhmmMNQC4j9IICxzVOaQ7dWFcyCCP0EFv_9EUMpswyoS474J-J9rMqKiE4nsAyz5BxNsc3ymXFwLPN0WzpYz6WhK8rFTXisGtCMqsH46RTJCcVHZB-DikNgIku7-IRM5QCanTLPjSDy_27eDUBbqrdRtRcWfn3aH_wZTxuwDTwEcGL7ZWpOrtsIotNSxNwjzDchSBbGPBUDcYydQ==",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9452921570&itemId=28122882511&vendorItemId=95078659113&traceid=V0-153-61ea12d74227e1bb&clickBeacon=64999370-0375-11f2-ac34-e17d37441dbd%7E3&requestid=20261229194833504088634051&token=31850C%7CMIXED&pt=1&slot=1",
+   "source": "관심:드롱기 ECAM350.15.B",
+   "danawa_pcode": "18155051",
+   "model": "ECAM350.15.B",
+   "checked_at": "2026-12-29T19:48+09:00"
   },
   {
    "id": "8690572432",
@@ -152,34 +180,6 @@
    "danawa_pcode": "9401703",
    "model": "CRP-LHTR0610FW",
    "checked_at": "2026-12-29T11:20+09:00"
-  },
-  {
-   "id": "9886692911",
-   "name": "LG 모니터 어댑터 일체형 블랙 27G610A 27GP750 32G600A 27GS60F",
-   "price": 47890,
-   "rocket": false,
-   "free_ship": false,
-   "category": "가전디지털",
-   "image": "https://ads-partners.coupang.com/image1/Aj_D03D3MF3uGPRzArPTF6RDb7xkO5vnq9-L-scf6ec2njjjpX5QJ9gWsOtlxYbEbG41KCiO_S5AN-hWsxJP2d6UYUTNHcz88xluzXyVT530QHoE2SAlk8noaQj_lRzYUKjctLtApNvrukgHH994EVyi6TwJq-99HiHIFmW27K9i9xNNkDqBTmJZDsxPrvqM1VwBesqi-7HMjeczm2gEu-rSvZpP7PoDMHjBCzRdhVOz1g8vgFfU85F4UP9_c4nOMUI174iHB32g_R6mf9GN8ovnpCF3CrouXVq1FK9IhETS2mMuVCDZhHAbjCTUnow-aZt58XiQ1eS-qO9yFugfYldpMZ8xZXGZXo61m92dHaO03fAclKn8FwK5WVEiR-XR2FXnUe9wCAvfRMyaO4xVIF3MMrcA7N-LIlUEvS2S9ezoHyq4PXLKFuu5zQXxS4EaOWmKm1HTfRjDoQ58DOnLC1b55KOoy0OBdYTQ1MOS6aP0Pj0lW97BpqpGuyrvLuZomQElUuMMpJ-EUCi2eX4WI0xKBq3HdwaTOgoTiwHPgrlztvRUs8WNtbnBNHu4",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9886692911&itemId=29622807242&vendorItemId=96524316128&traceid=V0-153-a0f23444e9d037b5&requestid=20261229035601434140105928&token=31850C%7CMIXED&pt=0&slot=3",
-   "source": "관심:모니터 27G610A",
-   "danawa_pcode": "97307420",
-   "model": "27G610A",
-   "checked_at": "2026-12-29T03:56+09:00"
-  },
-  {
-   "id": "9642434429",
-   "name": "쿠쿠 6인용 IH전기압력밥솥 6인용 올스테인리스, 그레이스 화이트, CRP-DHASNL0615FGW",
-   "price": 290870,
-   "rocket": false,
-   "free_ship": true,
-   "category": "주방용품",
-   "image": "https://ads-partners.coupang.com/image1/THwPpILjK5pfXf_vTEIHrSP-IpXGQ_Uez6pfIn-ptLuGKhs8MBgzSz5TgKm6IDlC1aTHz6vC9unxHLP5KILlfL9K9f0bzB7EMzCudmAil0G6xbGFvYQXxWU6a76Var9_6OwNRNT6azNmugRdSQQHOL5Jr2kGelVups47c5TBcpr85XzYROshmLBa1oBtfEGuRqlRwnaXfDzM-hJ44UEfnnQSMfxwbaMRSOKAMA8SueoaNQIFiLziVkHOqWDbDwbOQKfAzVChv3BrXaVTmoR5yjyd427vdsM_PPzgNRX9SqKdSi2-WEYtmkbmLPFjjNEWcOIE3DtQfrikD4u7gUQzG-ELpc6buVOnlI477Qu3NeXJhJeatUkZElTNMVWsUF8UB4KEnOs-qDyjfzUzFl-deteRKH3iZJ-sWbQqj7zvCA-Kfzirm3bEngopl5MDTFdkr5tXQ9qYxxx5sb24NTQXnBlHWxnI24Cvzl1zsyFRbZ_MTURIyZdwyOuGHvYdeICfqAPItloTJYVm1yThqstkvojbokt06bkC_8KbwFfBCeGehqY=",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9642434429&itemId=28812718856&vendorItemId=96087294918&traceid=V0-153-3febf7f871da78e3&clickBeacon=54bdfb10-02f0-11f2-9315-ba25e9f8cc38%7E3&requestid=20261229035603848204051117&token=31850C%7CMIXED&pt=1&slot=1",
-   "source": "관심:쿠쿠 CRP-DHASNL0615FGW",
-   "danawa_pcode": "123670007",
-   "model": "CRP-DHASNL0615FGW",
-   "checked_at": "2026-12-29T03:56+09:00"
   }
  ]
 }
