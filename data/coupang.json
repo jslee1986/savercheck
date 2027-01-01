@@ -1,5 +1,5 @@
 {
- "collected_at": "2027-01-01T12:15+09:00",
+ "collected_at": "2027-01-01T17:08+09:00",
  "items": [
   {
    "id": "8266336555",
@@ -8,10 +8,10 @@
    "rocket": true,
    "free_ship": false,
    "category": "주방용품",
-   "image": "https://thumbnail12.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/311842535806587-16613cc6-7376-4fb9-82cf-0791a12f08b1.jpg",
+   "image": "https://t1a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/311842535806587-16613cc6-7376-4fb9-82cf-0791a12f08b1.jpg",
    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=8266336555&itemId=23819134979&vendorItemId=86952821688&traceid=V0-143-4245c592e535ffd8&pt=0&slot=3",
    "source": "골드박스",
-   "checked_at": "2027-01-01T12:15+09:00"
+   "checked_at": "2027-01-01T17:08+09:00"
   },
   {
    "id": "9673782597",
@@ -20,34 +20,46 @@
    "rocket": true,
    "free_ship": false,
    "category": "패션잡화",
-   "image": "https://thumbnail8.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/07/30/17/7/aaa58fdf-f8ec-4b7b-8298-dd6aef0c7bf3.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9673782597&itemId=28924820256&vendorItemId=95856359035&traceid=V0-143-84b5cbbb11cc57b6&pt=0&slot=8",
+   "image": "https://thumbnail1.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/07/30/17/9/422d6e5f-109d-4673-a691-903a66fc37a0.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9673782597&itemId=28924820286&vendorItemId=95856359046&traceid=V0-143-84b5cbbb11cc57b6&pt=0&slot=5",
    "source": "골드박스",
-   "checked_at": "2027-01-01T12:15+09:00"
+   "checked_at": "2027-01-01T17:08+09:00"
   },
   {
-   "id": "9711509586",
-   "name": "와이드뷰 4K UHD QLED 스마트 TV + 와이드무빙뷰 삼탠바이미 V3 세트",
-   "price": 459000,
+   "id": "7043744791",
+   "name": "퍼리든 리르안 옷장 2400 A세트 2단 행거형 800 + 3단 서랍형 800 + 1단 행거 선반형 800 장롱세트 방문설치",
+   "price": 456000,
+   "rocket": true,
+   "free_ship": true,
+   "category": "가구/홈인테리어",
+   "image": "https://thumbnail14.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/1294068995215452-42cdc897-d458-49e3-aa05-7acb64295384.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=7043744791&itemId=17427211738&vendorItemId=88836700213&traceid=V0-143-4943cfb0e25b4561&pt=0&slot=11",
+   "source": "골드박스",
+   "checked_at": "2027-01-01T17:08+09:00"
+  },
+  {
+   "id": "9648198897",
+   "name": "루미닉 대용량 보이는 에어프라이어 5L",
+   "price": 39790,
    "rocket": true,
    "free_ship": false,
    "category": "가전디지털",
-   "image": "https://thumbnail12.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2025/04/11/16/7/0d4773da-2371-42d3-b063-3ac888cea6b9.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9711509586&itemId=29056757056&vendorItemId=92291655109&traceid=V0-143-c8e1a1cdead4f6e3&pt=0&slot=14",
+   "image": "https://thumbnail5.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/09/08/17/7/7e3cc2ee-0ee7-4279-b550-0a6abd28342d.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9648198897&itemId=28835272701&vendorItemId=96031438474&traceid=V0-143-27e0b93a7e438ab6&pt=0&slot=15",
    "source": "골드박스",
-   "checked_at": "2027-01-01T12:15+09:00"
+   "checked_at": "2027-01-01T17:08+09:00"
   },
   {
-   "id": "7547160350",
-   "name": "파르페by알레르망 국내 제조 알러지케어 페이드 다운필 차렵이불 세트",
-   "price": 90090,
+   "id": "8087867523",
+   "name": "쿠첸 전기압력밥솥 10인용",
+   "price": 153990,
    "rocket": true,
    "free_ship": false,
-   "category": "가구/홈인테리어",
-   "image": "https://t5a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/3618281578804-2fb6915c-c383-4721-84ed-7b4fd1b78a8d.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=7547160350&itemId=19992518495&vendorItemId=87090318611&traceid=V0-143-e6cb9b1d0484d072&pt=0&slot=18",
+   "category": "가전디지털",
+   "image": "https://t1a.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/ad4e/e03cc60688ad5eeb85325f02431238155c9dc62d7cc4f70c79737a35a34c.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=8087867523&itemId=17596000478&vendorItemId=84762362320&traceid=V0-143-4fca4d4de5286dcf&pt=0&slot=16",
    "source": "골드박스",
-   "checked_at": "2027-01-01T12:15+09:00"
+   "checked_at": "2027-01-01T17:08+09:00"
   },
   {
    "id": "7458015806",
@@ -56,10 +68,64 @@
    "rocket": true,
    "free_ship": false,
    "category": "가전디지털",
-   "image": "https://t4c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/168388765356850-24184328-04c2-4020-a88d-2b2a1d8dea20.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=7458015806&itemId=19432769379&vendorItemId=86543981490&traceid=V0-143-c01cc94b939b6cb9&pt=0&slot=21",
+   "image": "https://t5c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/168388765356850-24184328-04c2-4020-a88d-2b2a1d8dea20.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=7458015806&itemId=19432769379&vendorItemId=86543981490&traceid=V0-143-c01cc94b939b6cb9&pt=0&slot=17",
    "source": "골드박스",
-   "checked_at": "2027-01-01T12:15+09:00"
+   "checked_at": "2027-01-01T17:08+09:00"
+  },
+  {
+   "id": "7547160350",
+   "name": "파르페by알레르망 국내 제조 알러지케어 페이드 다운필 차렵이불 세트",
+   "price": 90090,
+   "rocket": true,
+   "free_ship": false,
+   "category": "가구/홈인테리어",
+   "image": "https://thumbnail14.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/43907458821929-5ff04588-742c-45f7-b350-31a0539605bd.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=7547160350&itemId=24825064358&vendorItemId=91832387954&traceid=V0-143-e6cb9b1d0484d072&pt=0&slot=26",
+   "source": "골드박스",
+   "checked_at": "2027-01-01T17:08+09:00"
+  },
+  {
+   "id": "9724972673",
+   "name": "LG전자 코드제로 A5 A520HC 흡입전용+컴팩트타워포함 에센스화이트 / W",
+   "price": 567730,
+   "rocket": false,
+   "free_ship": true,
+   "category": "가전디지털",
+   "image": "https://ads-partners.coupang.com/image1/KjEViyyrpZv0ji95KlrAbvRDpZPlTrpgfCWiIULkl31HblZhF5GacyqqyNyvk2aHg8JLaOAjkUCZVVx87G0Eacu4BFFhhTahXx-G7ZS6AhUIMBKRjoAxGmkd3eObnMal7dVP7f5uNULQ62VxJMtH6rop86NkQkvwsUk-T7RoZo8dddiI2kuv2417qveKUbpnVAAOoJgWdFSseN3ObfGTIZ-L3yTV8vgo2EYZuU7z8-yV3whWmKcibaiwAM3M7uLTRZTr_XXjgNKU2Pk9uNqcfjCnkd7Pjrg5iKApwXu2kBJh8LyzFi87Zc7mcTC5NeOtZYQbbAb0DGZQWm6w8KqsNIsMnFELcnBVyqKAyTfYWElFLJga_CP_2N_zZdYSw1ideJJtCQVaeQ5H53oSQgSzltYeVuztKz-i_vj4CHSxxNuesiBMIiHtieYfAGudZ4C6dtpgwB8_BYFKBnLNy6LidF26voJzdIMF9zOUvW12t4_aGDKHD8WZkSCd80IZ8B_HQhTRg7suBBhmWQqCaKGVfBBVSRGSwqgThqxNmGb-RTrYEKoXnhnzTsc=",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9724972673&itemId=29102321874&vendorItemId=96085517310&traceid=V0-153-36b0a187f719c7a1&requestid=20270101170816085144027947&token=31850C%7CGM&pt=0&slot=1",
+   "source": "관심:LG 코드제로 A520HC",
+   "danawa_pcode": "124298640",
+   "model": "A520HC",
+   "checked_at": "2027-01-01T17:08+09:00"
+  },
+  {
+   "id": "9866449239",
+   "name": "우리비즈 삼성 비스포크 AI 스팀 로봇청호환 소모품 세트 울트라 플러스 VR90F01AAG VR90F01AAH VR70F00AGG VR90F01SAG VR7MD VR80F01SDG, 1세트, 소모품 기본9세트",
+   "price": 42000,
+   "rocket": true,
+   "free_ship": false,
+   "category": "가전디지털",
+   "image": "https://ads-partners.coupang.com/image1/IENsOqe4dYdSlm5VIN-E3vAI5S6_24RWIglzs67EQ3Ghzlq2CBz6kFPBg7OQ1e51OSnoF5DwcVZITLJYdHr8vIf5R9_RbNTqjc-F806KvL1PctBnhEb3maC-kNLxYY6--N7vzcqCh5N8SL0I1mApYaYTLQ9h_ADo02ijtT2AEKP2nVIafnfTC2PTp9Yvd6SAy719efrVQugQwkUbyPgp0cw3eu00eDMDHcwFW5S2oRJWRnHAXADw-OMFoxF_SsGFv2SE69t6DKFkxMNlphCPus54uIVHmAO9p_DLLqWC0c7uAbhjmiFikdl5kyIWBmJtqkPqIkYeBdw-qbbqTRZgGRhNj38qcE2N0JzuvZCUwOnsgItCAOtTZq74EA1v6p8fhtroeRT0X0jlkRIPrxF1A_SNIC8pj7GZKN7fN9Tnpmwbrcx4V-yyUWJg4FcglKVqgmEW48lS0TdW4Hmy_Tthdh5vcGXWGUeU9Fo-v9wb6-V1BHUU9CbyFJlSBBvcoeL_wKx5iQKW0es1D1p_xfEv1ZWBL9e5Zsp2utloOvaDngt0",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9866449239&itemId=29554210905&vendorItemId=96459673165&traceid=V0-153-825c9c84a5c91cb1&clickBeacon=83c5f030-05ba-11f2-a88e-cdf2df255ab9%7E3&requestid=20270101170823424321711673&token=31850C%7CMIXED&pt=1&slot=1",
+   "source": "관심:삼성 로봇청소기 VR90F01SAG",
+   "danawa_pcode": "108367196",
+   "model": "VR90F01SAG",
+   "checked_at": "2027-01-01T17:08+09:00"
+  },
+  {
+   "id": "9792374801",
+   "name": "정품 삼성 2026 제트봇 비스포크 AI 물걸레포 VR90F01SAG, 1세트, 물걸레패드(4매입)",
+   "price": 36000,
+   "rocket": false,
+   "free_ship": false,
+   "category": "가전디지털",
+   "image": "https://ads-partners.coupang.com/image1/Prif1uE1scZgyRH3Pko0Gd8LqrnE50PpmKn8yQjTreHIOzd_kY1I25cSEXKEIiMg9MYPazxAnoKuv0VkJ_imLqO8oj5F05w-p5B1mwfiNseZXNK8hILDLGN8zayorujdMQ2p5LYKoOgqPbsWBS-FDpw-Iea5N_2XdeJoann9k12jlIj4aHxbPn7uKDFxfIUKojQuxMn8bRdDRNG2IgL69tclbjAz1fVswG-zbH-QgWaa7FAkNmpNSCgAxINos-cJ7t5Y7qAJ6TJwBjTTejY_uk2f-IC5imKoLRvfq0PUBB9CC2kbXQVR9e9GX0Vip3gae4ieVXaG1JQ-Mxvxkq0iuTYNfPzh7iGNl7uPc9hKHXVQSBzuv5mIlCihwEJ5UXIaj-Kcl8ZtubRuTkZz5dz3w_drzoA2qOQpqlRMP3O_TrFWr1xwtnBp3wTAK_A6GWnuIKvof2iFg7JL2Y0Jp-LqIOCofSVz-HHbRabIkSur1U5ceEKFM6FO3u4KRoQgryAWso3iUQMm2Ls-TuGU8napmWIpYUomN0NKSlhXXzKaJvc=",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9792374801&itemId=29318850577&vendorItemId=96233786236&traceid=V0-153-52d0ec1315f4de2c&clickBeacon=83c5f030-05ba-11f2-8109-e84dbf275d20%7E3&requestid=20270101170823424321711673&token=31850C%7CMIXED&pt=1&slot=2",
+   "source": "관심:삼성 로봇청소기 VR90F01SAG",
+   "danawa_pcode": "108367196",
+   "model": "VR90F01SAG",
+   "checked_at": "2027-01-01T17:08+09:00"
   },
   {
    "id": "9753794706",
@@ -116,20 +182,6 @@
    "danawa_pcode": "108365732",
    "model": "AV20F11",
    "checked_at": "2027-01-01T09:23+09:00"
-  },
-  {
-   "id": "9452921570",
-   "name": "드롱기 디나미카 터치패널 에스프레소 전자동 커피머신 KRECAM350.15.B, 블랙, KRECAM350.15.B",
-   "price": 679000,
-   "rocket": true,
-   "free_ship": false,
-   "category": "가전디지털",
-   "image": "https://ads-partners.coupang.com/image1/H1bMV9FkEPo1z_EJHxvOj9Tp_6VXRrljJclDDHwB81zD6jFLemU1ju-SGJm82wPFRirXLI4exgGcuQwmJbJJArHJEMMUqZxvM-vVQrLw_h2_P0d8LPIfRIyrsYqKOR2Tp1rirPX2vjv4x4V4ZCNnLJdiuj-H7NlP4pl4E1Nrh_cyS1ptJ-vnDIHOhgljz79pgBx8yNnf0sbe5kTkC9SBjFTvHDomDdaovjHSG1Aoml1njfAs2Kh4xiyLwnjJ1zA2KHIFU2xAbFbwBzjTz7J9aKdN0llhx8Rsgd3PRyJNFtsEnb1NHMYc2FvfH2AFl1iif_HJ6nTklgCafV_cZB0zRN8YwLfd4LelW2Z3eE4t-EKgUVJhq9xRzH2TWvbljP8_pQyrEgWrTvbE49pyIWtHnGOEKU2FAjPyBki4823gzn-ltqKv20IdsbOucNbsNcWYAJoW8QD_u0bwxS38bKYWBSJyPzYCbAjPobyR4_D2RvHTt_TrPlrFo7mpsiwSsR0KmeXZ4VucHmKGRNrrzXVvR7DMcPDFAbpwKsiHyCAbFznBFesAxbEf736dAcvT4ht0_PJKXR56VibPMUoD2lKA2abERA==",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9452921570&itemId=28122882511&vendorItemId=95078659113&traceid=V0-153-61ea12d74227e1bb&clickBeacon=7839c4b0-0549-11f2-8e00-013a7c2a67a7%7E3&requestid=20270101033910905169764694&token=31850C%7CMIXED&pt=1&slot=1",
-   "source": "관심:드롱기 ECAM350.15.B",
-   "danawa_pcode": "18155051",
-   "model": "ECAM350.15.B",
-   "checked_at": "2027-01-01T03:39+09:00"
   }
  ]
 }
