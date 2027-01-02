@@ -1,29 +1,81 @@
 {
- "collected_at": "2027-01-02T12:23+09:00",
+ "collected_at": "2027-01-02T20:22+09:00",
  "items": [
   {
-   "id": "9715279193",
-   "name": "한성컴퓨터 4K UHD QLED 이동형 스마트 TV 스탠드 세트",
-   "price": 469000,
+   "id": "9472393490",
+   "name": "포유디지탈 아이뮤즈 뮤패드 Go M1 안드로이드 태블릿PC RAM 6GB",
+   "price": 228000,
    "rocket": true,
    "free_ship": false,
    "category": "가전디지털",
-   "image": "https://thumbnail4.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/227675110151544-528679e7-9bb6-43be-812e-d37b0c7ecad0.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9715279193&itemId=29070274457&vendorItemId=95996479277&traceid=V0-143-3c739c3c47946ca1&pt=0&slot=9",
+   "image": "https://t3c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/04/02/14/2/3337626f-ce51-45e5-bd0e-e978d233a902.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9472393490&itemId=28195250726&vendorItemId=95149653966&traceid=V0-143-8214b6874bc8536b&pt=0&slot=10",
    "source": "골드박스",
-   "checked_at": "2027-01-02T12:23+09:00"
+   "checked_at": "2027-01-02T20:22+09:00"
+  },
+  {
+   "id": "5111828813",
+   "name": "보로탈코 크레마 벨루탄테 바디크림",
+   "price": 31780,
+   "rocket": false,
+   "free_ship": false,
+   "category": "뷰티",
+   "image": "https://thumbnail13.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/76a7/3a51f03f361618ca65ab2fe416ac36681350c45a489d8fb021380ef47f22.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=5111828813&itemId=28275291622&vendorItemId=95826662924&traceid=V0-143-f8cac7f8212c9c37&pt=0&slot=12",
+   "source": "골드박스",
+   "checked_at": "2027-01-02T20:22+09:00"
   },
   {
    "id": "8502482099",
-   "name": "실바트 인덕션 까리노 프라이팬",
-   "price": 37900,
+   "name": "실바트 인덕션 IH 까리노 프라이팬",
+   "price": 33900,
    "rocket": true,
    "free_ship": false,
    "category": "주방용품",
-   "image": "https://thumbnail5.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2024/07/08/17/6/8ffa1708-4d27-4c04-bade-c52b7107e412.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=8502482099&itemId=23597206957&vendorItemId=90623041443&traceid=V0-143-d81b4a67391b2470&pt=0&slot=11",
+   "image": "https://thumbnail12.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2024/07/08/17/4/d4360069-d37f-472a-890b-9dca4b290fa6.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=8502482099&itemId=23597266390&vendorItemId=90623100128&traceid=V0-143-d81b4a67391b2470&pt=0&slot=14",
    "source": "골드박스",
-   "checked_at": "2027-01-02T12:23+09:00"
+   "checked_at": "2027-01-02T20:22+09:00"
+  },
+  {
+   "id": "7504161723",
+   "name": "타포 4MP 고화질 회전형 듀얼 안테나 WiFi CCTV 실외용 유선",
+   "price": 84270,
+   "rocket": true,
+   "free_ship": false,
+   "category": "가전디지털",
+   "image": "https://thumbnail11.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/552773472779283-ae141622-24eb-4eec-9548-0f0c6c4540a9.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=7504161723&itemId=19649119497&vendorItemId=86820137366&traceid=V0-143-fc9b87cbeb0e6609&pt=0&slot=15",
+   "source": "골드박스",
+   "checked_at": "2027-01-02T20:22+09:00"
+  },
+  {
+   "id": "9425919826",
+   "name": "LG 퓨리케어 360 공기청정기 Hit AS156HWWC",
+   "price": 315900,
+   "rocket": false,
+   "free_ship": true,
+   "category": "가전디지털",
+   "image": "https://ads-partners.coupang.com/image1/MSd6Qtey8GhZMf78McTNkHpj6r9DPUyDKuJNHw0LKJsjScQQoSpb3LRqUNacEiKnTuu0RhcgiPlrPoC2nErAdvzP1JUoWyn2pvtfAjmavD7bpQkvCyUD9sHVJnTiwrEo-vm50mycOP_4BhpX0m2H_8_FdfuSjSQt7HI7xZIF6BGYYTQ8qkqtSccrmd1Ykld9iPBWMQ4y2PD14Ca_B29kPBAvkd1p88doAqdRI3QeIeyaiC2QstZWXchYDY5mMd_ZbgEhFQY8ratL_D7uif4qizwsz2-XC2qjT-Wu_QfEFh29NxK1x8TsqWe2ayO3ljqN2yaVJKPM-wRFqpKh4tEYCcwUjgTl1ocxWVjAAaKd2PoQV8R-rU-3PBpyf2RnSPXKUokT9WQ348__CxYT_l53euY_jrDQ0cJLCTdt4oG2YdojHvrSGPjfGJUZ64qKOBGwk1vFCjsVT15vDtMc9KAi9n5pJY0fIEYqTJpaSsYSdiHDHLxD9Bot-U2g4AHJNmH2R3YR5MsQvKdgz8F9b-gFMk1XlhszjtvF6vCOeP-BvVO3Pz95RUWfutrxaJk=",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9425919826&itemId=28953913656&vendorItemId=94924699812&traceid=V0-153-c2947ea3fcd8eb1b&requestid=20270102202217953024447604&token=31850C%7CMIXED&pt=0&slot=3",
+   "source": "관심:LG 퓨리케어 AS156HWWC",
+   "danawa_pcode": "123436549",
+   "model": "AS156HWWC",
+   "checked_at": "2027-01-02T20:22+09:00"
+  },
+  {
+   "id": "7298125487",
+   "name": "LG전자 퓨리케어 360 공기청정기 AS186HWWL",
+   "price": 384000,
+   "rocket": false,
+   "free_ship": true,
+   "category": "가전디지털",
+   "image": "https://ads-partners.coupang.com/image1/npPgAs4jmFt07RXDntgBvYprhSd6VE_eMvZMux5uJSoAbTjc2y5icUtNyIfsYwT978V6doUBA_JIJPU2ckEYEU20ghM0Qt6Ayk7gWbqEz1-rmx5wGEWh0dbk3x2UbcAFEpDm-WrY2UugkGVPLTccfB5-HmPCT4FosDwQ8Q_8Z-sVSVlPO9tXE5Gvvz8VpmpYYye3Miy5vGnkFoZGp3L5wVuxSZNuzHr-YotyprKUryKE9prIuhqReu-S7neaO1UJZgs01T_Bl37dKACkoB4hldWtDw3LJd17AMPXT-aBxKBAL32qv1TuveIQeLLqSOoYcSX7_FRnP5d_JPFSqrCbODqtsaIeJZfxnM6VMIy9BWrbUAPZ_KjB3I875U-BhXlwniGuFmVx08rNGAox3DtWMV-NhJVBCTprnCx9u9CQMSf3klteqSzG_a3gVnY9zzo6sE6RLW8YL_SfmeyQXEYB6OGgEMO1za5AdejMaDbg6gtOw4qiUyceL01AR9I0-2GV3_TJ_GGTY50eSgVKpCGuyOEu1_htK7_wrtQiqktYW30YLPVXq_Ngc4HS4yUN",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=7298125487&itemId=29298681196&vendorItemId=96227711874&traceid=V0-153-18e29e0ce2b36ab3&requestid=20270102202220584225907657&token=31850C%7CMIXED&pt=0&slot=3",
+   "source": "관심:LG 퓨리케어 AS186HWWL",
+   "danawa_pcode": "123436887",
+   "model": "AS186HWWL",
+   "checked_at": "2027-01-02T20:22+09:00"
   },
   {
    "id": "7442148926",
@@ -66,34 +118,6 @@
    "danawa_pcode": "97307420",
    "model": "27G610A",
    "checked_at": "2027-01-02T11:55+09:00"
-  },
-  {
-   "id": "9779817165",
-   "name": "삼성전자 갤럭시 버즈 온 블루투스 이어폰, 블랙, SM-U600N",
-   "price": 297000,
-   "rocket": true,
-   "free_ship": false,
-   "category": "가전디지털",
-   "image": "https://ads-partners.coupang.com/image1/w-7UfkntnWeUfrBfw8JqVOCH9BEZPdOx64XK3oKgwVB9Dxh1yMceK2d8jShMkzfVYQhfNzCvXrWSs_eSnaRQwK86tst6QnpZ3ZcbsylseqWi-WF6YHGgc4SSWExM-T3RiIIYQNEPRkAfb641-l90Fct56WkCaNXVs4XcyeZe4zqufKwwiIbTcmu477eyHjE2kDY1V2ygmBgjMdN5dQa9LyogFr8stLu6hYSZ_5smvdUnZsH70krZ6VbSaf3m4zIzWt-96J43c1iL4LXLBzTIlTU8v_OncaK_uogWiemJRO_2fSOulrET53Pr3U2oXmKoQ7ofTr44kk_UuptJ0UvtB8EAS_6a-fC0VYSF44jSU68tZtlhclmQ_jW-YKtEb4Eb_Vh5Q2PWTy1zLCkSzciODRdLNzgS5-kdjeZjlTiH24Lf1P4nNk-r3YRmoy70wcxu6lhi-cf9jZsH03wg_wHbIWcjj1tlMmaIUIDJHT3mF9fLxukxVyq4msfNd7DzRghYPDqBH89mjs8ViAw=",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9779817165&itemId=29278242465&vendorItemId=96194986212&traceid=V0-153-096c107769207613&clickBeacon=65fcf790-0634-11f2-bb9c-5b5c28d985b0%7E3&requestid=20270102074051951044463258&token=31850C%7CMIXED&pt=1&slot=1",
-   "source": "관심:갤럭시 버즈 온 SM-U600",
-   "danawa_pcode": "124480907",
-   "model": "SM-U600",
-   "checked_at": "2027-01-02T07:41+09:00"
-  },
-  {
-   "id": "9072150510",
-   "name": "실시간통역 우애스크 익스펜션 에어팟4 번역기 (MXP63KH/A) AI 동시통역 이어폰",
-   "price": 262200,
-   "rocket": false,
-   "free_ship": true,
-   "category": "가전디지털",
-   "image": "https://ads-partners.coupang.com/image1/apKG8B3Tx0LBXE7javkVfbvqExW8Kb5qC5tMl4K8KgtNmaK_cRhFCBU20nDJjQiGy90uH3UGHthKrXCi0Ckd7rKpsJDzcc-qky7_LrQwVwBUFtT0dUqK_NRfhun3Xhc7RrC56qdAfYn6nbcqjaGx0VPz2JYiSI6mN-wREDDQ1VnRD3RJGAnRE7EDKW8DVkoYtXZ3y8MdZibq3qFLF1UjPSi2bq52ZFGrQtbb_wfmLLk9CzQvCxFTwxT28mcEKo-t9Wo35x5We4vg2CdO0HYCu2Q01MiZGO2nnxb730CTqGZSsulvd6OV1VZLbs6pcEqGjBB0B1cQUfeUxkHMDt8gecxkjIyTk2dKPm-zcRcVHhT6c52Zc7RpDY-cQDbW3RhpnxhFaQRO8rFoGz7GHUt0jOPAxGCgdlOj1q8TboXYDZ4c-ka6OAzP6WyU8ClOG_MS5RSab5gFqnrE92qIoCnhQT5u6XJw1VXVRaq0xORvntzgWlBEiT3JGMiE5wTA6DI5uSMprgWT4R1SQJa2MqCGyjRjQtAC6SonYchj4hhvrcUppUOUzkD1nDkljHs=",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8331009&subid=savercheck&pageKey=9072150510&itemId=26643948017&vendorItemId=93616600880&traceid=V0-153-626f5f41a4469e2d&requestid=20270102013856926225907408&token=31850C%7CMIXED&pt=0&slot=3",
-   "source": "관심:에어팟4 MXP63KH/A",
-   "danawa_pcode": "65920016",
-   "model": "MXP63KH/A",
-   "checked_at": "2027-01-02T01:39+09:00"
   }
  ]
 }
